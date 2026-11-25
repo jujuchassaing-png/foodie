@@ -1,0 +1,2236 @@
+[
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "i": [
+          "375 g de farine",
+          "1 L de lait",
+          "5 œufs",
+          "2 c.à.s de sucre (ou vanillé)",
+          "30 g de beurre fondu",
+          "sel"
+        ],
+        "t": ""
+      },
+      {
+        "i": [
+          "beurre salé pour la cuisson",
+          "1 c.à.s de rhum brun, si tu aimes le goût dans la pâte"
+        ],
+        "t": "En plus"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "15 crêpes"
+      ]
+    ],
+    "name": "Crêpes",
+    "note": "",
+    "order": 10,
+    "saison": "Toutes",
+    "steps": [
+      "Mélange la farine, le sucre et le sel, puis ajoute les œufs au centre.",
+      "Verse le lait petit à petit en fouettant, puis ajoute le beurre fondu et le rhum.",
+      "Laisse reposer la pâte 30 minutes.",
+      "Fais fondre un peu de beurre salé dans une poêle chaude et verse une petite louche de pâte.",
+      "Cuis 1 minute de chaque côté."
+    ],
+    "sub": "",
+    "id": "r01"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "350 g de coquillettes",
+          "4 gros poireaux",
+          "200 g de fêta",
+          "2 citrons confits",
+          "10 cl de vin blanc (facultatif)",
+          "1 botte de basilic et de l'aneth",
+          "sel, poivre, huile d'olive"
+        ],
+        "t": ""
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Cuisson",
+        "20 min"
+      ]
+    ],
+    "name": "Coquillettes aux poireaux",
+    "note": "",
+    "order": 20,
+    "saison": "Automne",
+    "steps": [
+      "Émince les poireaux en rondelles fines et lave-les bien.",
+      "Fais chauffer un filet d'huile d'olive dans une grande poêle et fais revenir les poireaux 10 min à feu moyen, avec du sel.",
+      "Si tu en as envie, déglace les poireaux avec un fond de vin blanc et laisse-le s'évaporer.",
+      "Pendant ce temps, fais cuire les coquillettes dans de l'eau bouillante salée, 2 min de moins que le temps indiqué. Garde un verre d'eau de cuisson.",
+      "Ajoute les coquillettes dans la poêle avec les poireaux et un peu d'eau de cuisson.",
+      "Laisse mijoter en remuant, jusqu'à ce que l'eau soit évaporée et que les pâtes soient bien enrobées.",
+      "Coupe les citrons confits en petits morceaux et émiette la fêta.",
+      "Hors du feu, ajoute les citrons confits, la fêta et les herbes.",
+      "Pour finir, ajoute un filet d'huile d'olive."
+    ],
+    "sub": "fêta, citron confit, herbes fraîches",
+    "id": "r02"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "4 cuisses de poulet",
+          "2 boîtes de pois chiches (800 g), bien égouttés",
+          "1 botte de carottes (environ 600 g), coupées en 2 dans la longueur",
+          "2 oignons, coupés en quartiers",
+          "2 citrons confits"
+        ],
+        "t": "Le poulet"
+      },
+      {
+        "i": [
+          "1 c.à.c de cumin",
+          "1 c.à.c de coriandre moulue",
+          "1 c.à.s de paprika",
+          "2 gousses d'ail râpées",
+          "4 c.à.s d'huile d'olive",
+          "1 c.à.c de sel"
+        ],
+        "t": "Mélange d'épices"
+      },
+      {
+        "i": [
+          "1 c.à.s de miel",
+          "1 c.à.c de harissa (facultatif)"
+        ],
+        "t": "Pour la fin"
+      },
+      {
+        "i": [
+          "200 g de yaourt grec",
+          "le jus de ½ citron",
+          "poivre",
+          "1 filet d'huile d'olive"
+        ],
+        "t": "Yaourt fouetté"
+      },
+      {
+        "i": [
+          "2 c.à.s de pistaches concassées",
+          "coriandre fraîche",
+          "1 c.à.s de zaatar"
+        ],
+        "t": "Au-dessus"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "40–45 min à 220 °C"
+      ]
+    ],
+    "name": "Poulet rôti",
+    "note": "En plat d'été, tu peux aussi mettre des tomates cerises.",
+    "order": 30,
+    "saison": "Toutes",
+    "steps": [
+      "## La marinade",
+      "Préchauffe le four à 220 °C.",
+      "Mélange les épices avec l'ail, l'huile d'olive et le sel, puis marine bien le poulet avec.",
+      "## La plaque",
+      "Mélange les pois chiches, les carottes et les oignons avec le reste de la marinade sur une grande plaque.",
+      "Pose le poulet par-dessus, côté peau vers le haut. Pas besoin de retourner pendant la cuisson.",
+      "Enfourne 40 à 45 min.",
+      "10 min avant la fin, arrose de miel (et de harissa si tu aimes) et ajoute les citrons confits coupés en morceaux.",
+      "## Le yaourt",
+      "Fouette le yaourt avec le jus de citron, le poivre et l'huile d'olive.",
+      "## Le dressage",
+      "Étale le yaourt fouetté dans un grand plat et dépose la plaque dessus.",
+      "Parsème de pistaches, de coriandre et de zaatar."
+    ],
+    "sub": "pois chiches, carottes et citron confit, tout sur une plaque",
+    "id": "r03"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "2 aubergines",
+          "4–6 figues",
+          "huile d'olive",
+          "sel"
+        ],
+        "t": "Aubergines et figues"
+      },
+      {
+        "i": [
+          "100 g de fêta",
+          "un peu de yaourt grec",
+          "½ citron (jus + zéste)"
+        ],
+        "t": "Fêta fouettée"
+      },
+      {
+        "i": [
+          "1 c.c. harissa",
+          "1 c.à.s miel",
+          "1 c.c. vinaigre de xérès",
+          "2 c.à.s d'huile d'olive"
+        ],
+        "t": "Sauce harissa-miel"
+      },
+      {
+        "i": [
+          "2 c.à.s de pistaches concassées",
+          "menthe ciselée",
+          "zaatar"
+        ],
+        "t": "Pour finir"
+      }
+    ],
+    "meta": [
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Cuisson",
+        "25 min à 200 °C"
+      ]
+    ],
+    "name": "Aubergines et figues rôties",
+    "note": "À servir avec du pita ou de la semoule.",
+    "order": 40,
+    "saison": "Automne",
+    "steps": [
+      "## Les aubergines",
+      "Préchauffe le four à 200 °C.",
+      "Coupe les aubergines en deux dans la longueur et incise la chair en croisillons.",
+      "Pose-les sur une plaque, côté chair vers le haut, avec un filet d'huile d'olive et du sel.",
+      "Enfourne 25 min, jusqu'à ce que la chair soit tendre et bien dorée.",
+      "Coupe les figues en deux et ajoute-les sur la plaque pour les 10 dernières minutes.",
+      "## La fêta fouettée",
+      "Mixe ou fouette la fêta avec le yaourt et le jus de citron, jusqu'à obtenir une crème.",
+      "## La sauce",
+      "Mélange la harissa, le miel, le vinaigre et l'huile d'olive.",
+      "## Le dressage",
+      "Étale la fêta fouettée dans le plat.",
+      "Dépose les aubergines et les figues dessus, puis arrose de sauce harissa-miel.",
+      "Ajoute les pistaches, la menthe, le zaatar et le zeste de citron, avec un dernier filet d'huile d'olive."
+    ],
+    "sub": "fêta fouettée, sauce harissa-miel, pistaches, menthe, zaatar",
+    "id": "r04"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "400 g de bœuf (faux-filet ou rumsteck)",
+          "1 œuf",
+          "3 c.à.c de fécule de maïs",
+          "sel, poivre",
+          "2 c.à.s d'huile neutre"
+        ],
+        "t": "Le bœuf"
+      },
+      {
+        "i": [
+          "4 c.à.s de vinaigre de riz",
+          "3 c.à.s de sauce soja",
+          "1 c.à.s de miel",
+          "1 c.à.s de concentré de tomates",
+          "1 pincée de piment d'Espelette",
+          "1 c.à.c d'huile de sésame"
+        ],
+        "t": "La sauce"
+      },
+      {
+        "i": [
+          "riz",
+          "coriandre fraîche",
+          "graines de sésame"
+        ],
+        "t": "Pour servir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "2 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "10 min"
+      ]
+    ],
+    "name": "Bœuf sauté soja / sésame",
+    "note": "",
+    "order": 50,
+    "saison": "Toutes",
+    "steps": [
+      "## Le bœuf",
+      "Émince le bœuf en fines lamelles.",
+      "Mélange-le avec l'œuf, la fécule, le sel et le poivre, et laisse reposer 10 min.",
+      "## La sauce",
+      "Mélange le vinaigre, la sauce soja, le miel, le concentré de tomates, le piment et l'huile de sésame.",
+      "## La cuisson",
+      "Fais chauffer l'huile neutre dans une poêle très chaude.",
+      "Fais dorer le bœuf 2 à 3 min, en plusieurs fois si besoin, puis réserve.",
+      "Verse la sauce dans la poêle et fais-la réduire 2 min, jusqu'à ce qu'elle épaississe.",
+      "Remets la viande dans la poêle et enrobe-la bien de sauce.",
+      "## Le service",
+      "Sers sur du riz, avec de la coriandre et des graines de sésame."
+    ],
+    "sub": "à servir avec du riz, de la coriandre et du sésame",
+    "id": "r05"
+  },
+  {
+    "chap": 3,
+    "groups": [
+      {
+        "i": [
+          "½ potimarron (environ 500 g)",
+          "300 g de pois chiches (2 boîtes égouttées et séchées)",
+          "2 c.à.s d'huile d'olive",
+          "1 c.à.s de curry",
+          "sel"
+        ],
+        "t": "Le potimarron et les pois chiches"
+      },
+      {
+        "i": [
+          "240 g de chou rouge",
+          "½ oignon rouge",
+          "1 petit morceau de gingembre frais",
+          "le jus de ½ citron",
+          "1 pincée de sel"
+        ],
+        "t": "Le chou rouge"
+      },
+      {
+        "i": [
+          "3 c.à.s de tahini",
+          "4 à 5 c.à.s d'eau",
+          "1 pincée de sel"
+        ],
+        "t": "Sauce tahini"
+      },
+      {
+        "i": [
+          "persil frais",
+          "1 filet d'huile d'olive"
+        ],
+        "t": "Pour finir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "25 min à 200 °C"
+      ]
+    ],
+    "name": "Salade de potimarron rôti",
+    "note": "",
+    "order": 60,
+    "saison": "Automne",
+    "steps": [
+      "## Au four",
+      "Préchauffe le four à 200 °C.",
+      "Coupe le potimarron en cubes (avec la peau) et mélange-le avec les pois chiches, l'huile d'olive, le curry et du sel.",
+      "Enfourne 25 min, en remuant à mi-cuisson.",
+      "## Le chou",
+      "Émince le chou et l'oignon rouge, puis masse-les avec le citron, le gingembre râpé et une pincée de sel.",
+      "## La sauce",
+      "Délaie le tahini avec l'eau jusqu'à obtenir une sauce lisse.",
+      "## Le dressage",
+      "Dresse le chou, le potimarron et les pois chiches, puis nappe de sauce tahini et parsème de persil."
+    ],
+    "sub": "chou rouge, pois chiches croustillants, sauce tahini",
+    "id": "r06"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "i": [
+          "1 œuf",
+          "120 g de beurre noisette",
+          "40 g de vergeoise",
+          "30 g de sucre blanc",
+          "120 g de farine",
+          "½ sachet de levure",
+          "100 g de chocolat",
+          "sel"
+        ],
+        "t": ""
+      }
+    ],
+    "meta": [
+      [
+        "Cuisson",
+        "9 min à 180 °C"
+      ],
+      [
+        "Congélateur",
+        "30 min minimum"
+      ]
+    ],
+    "name": "Cookies",
+    "note": "",
+    "order": 70,
+    "saison": "Toutes",
+    "steps": [
+      "Fais fondre le beurre à feu moyen jusqu'à ce qu'il devienne noisette, puis laisse-le refroidir.",
+      "Mélange la farine, la levure, le sel, la vergeoise et le sucre blanc.",
+      "Ajoute le beurre noisette refroidi, puis l'œuf, et mélange jusqu'à obtenir une pâte homogène.",
+      "Coupe le chocolat en grosses pépites et ajoute-les à la pâte.",
+      "Très important : forme des boules et mets-les au congélateur 30 min minimum.",
+      "Cuis-les environ 9 min à 180 °C. Ils doivent sortir un peu sous-cuits : ils finissent de cuire hors du four."
+    ],
+    "sub": "",
+    "id": "r07"
+  },
+  {
+    "chap": 5,
+    "groups": [
+      {
+        "i": [
+          "2 grosses pommes de terre",
+          "1 filet d'huile d'olive",
+          "sel"
+        ],
+        "t": "Les pommes de terre"
+      },
+      {
+        "i": [
+          "100 g de Saint Môret",
+          "1 yaourt",
+          "4 radis, en petits dés",
+          "70 g de saumon fumé, coupé en lanières",
+          "1 c.à.s d'aneth ou de ciboulette ciselée",
+          "1 c.à.s de moutarde",
+          "le jus de ½ citron",
+          "poivre"
+        ],
+        "t": "Farce"
+      },
+      {
+        "i": [
+          "20 g de chapelure",
+          "15 g de parmesan râpé",
+          "1 c.à.s de persil haché",
+          "1 pincée de paprika",
+          "le zeste de 1 citron bio",
+          "1 c.à.s d'huile d'olive"
+        ],
+        "t": "Crumble"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "2 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "50 min à 200 °C"
+      ]
+    ],
+    "name": "Pommes de terre farcies",
+    "note": "",
+    "order": 80,
+    "saison": "Toutes",
+    "steps": [
+      "## Les pommes de terre",
+      "Préchauffe le four à 200 °C.",
+      "Lave les pommes de terre, frotte-les avec un filet d'huile d'olive et du sel.",
+      "Fais-les cuire entières, avec la peau, 50 min, jusqu'à ce qu'un couteau rentre sans résistance.",
+      "## Le crumble",
+      "Mélange la chapelure, le parmesan, le persil, le paprika, le zeste et l'huile d'olive.",
+      "Étale-le sur une plaque avec du papier sulfurisé et cuis-le 9 à 10 min, en remuant à mi-cuisson.",
+      "## La farce",
+      "Mélange le Saint Môret avec le yaourt, la moutarde, le jus de citron, les radis, le saumon fumé et les herbes.",
+      "## Le montage",
+      "Coupe les pommes de terre en 2 ou en 4, sans les séparer complètement.",
+      "Garnis de farce et parsème de crumble."
+    ],
+    "sub": "fromage frais, saumon fumé, crumble de chapelure et parmesan",
+    "id": "r08"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "1 yaourt grec",
+          "2 gousses d'ail râpées",
+          "1 c.à.c de garam masala",
+          "1 c.à.c de gingembre",
+          "le jus de 1 citron",
+          "1 c.à.c de sel"
+        ],
+        "t": "Mariné dans"
+      },
+      {
+        "i": [
+          "4 filets de poulet (environ 600 g), coupés en gros morceaux",
+          "1 oignon émincé",
+          "1 morceau de gingembre frais (2 cm), râpé",
+          "1 c.à.s d'huile neutre"
+        ],
+        "t": "Le poulet"
+      },
+      {
+        "i": [
+          "30 g de beurre",
+          "2 c.à.c de garam masala",
+          "1 c.à.c de curcuma",
+          "1 c.à.c de coriandre en poudre",
+          "1 c.à.c de cumin",
+          "1 c.à.c de sel",
+          "400 ml de coulis de tomates",
+          "10 cl d'eau",
+          "1 yaourt à la grecque"
+        ],
+        "t": "La sauce"
+      },
+      {
+        "i": [
+          "coriandre fraîche",
+          "riz ou naans"
+        ],
+        "t": "Pour servir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Marinade",
+        "3 h"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "30 min"
+      ]
+    ],
+    "name": "Poulet tikka masala",
+    "note": "",
+    "order": 90,
+    "saison": "Toutes",
+    "steps": [
+      "## La marinade",
+      "Mélange le yaourt avec l'ail, le garam masala, le gingembre, le jus de citron et le sel.",
+      "Ajoute le poulet, mélange bien et laisse mariner 3 h au frais.",
+      "## Le poulet",
+      "Fais chauffer l'huile dans une grande sauteuse et fais revenir l'oignon avec le gingembre 5 min.",
+      "Ajoute le poulet mariné et fais-le dorer jusqu'à ce qu'il soit cuit. Réserve.",
+      "## La sauce",
+      "Dans la même sauteuse, fais fondre le beurre avec les épices 1 min.",
+      "Verse le coulis de tomates et l'eau, puis laisse mijoter 10 min.",
+      "Baisse le feu au minimum, puis ajoute le yaourt en mélangeant.",
+      "## Le service",
+      "Remets le poulet dans la sauce et laisse mijoter 2 min.",
+      "Parsème de coriandre et sers avec du riz ou des naans."
+    ],
+    "sub": "mariné 3 h dans le yaourt et les épices",
+    "id": "r09"
+  },
+  {
+    "chap": 3,
+    "groups": [
+      {
+        "i": [
+          "2 poireaux, émincés",
+          "1 c.à.s d'huile d'olive",
+          "sel",
+          "le jus de ½ citron"
+        ],
+        "t": "Les poireaux"
+      },
+      {
+        "i": [
+          "2 grandes tranches de pain de campagne",
+          "150 g de labné ou de ricotta égouttée"
+        ],
+        "t": "La tartine"
+      },
+      {
+        "i": [
+          "2 c.à.s de pistaches concassées",
+          "1 pincée de piment",
+          "1 c.à.s de miel",
+          "menthe ou basilic",
+          "le jus de ½ citron vert",
+          "1 c.à.s d'huile d'olive"
+        ],
+        "t": "La sauce"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "2 tartines"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Poireaux",
+        "15 min à la poêle"
+      ]
+    ],
+    "name": "Tartine ricotta & poireaux",
+    "note": "Variante sans pain, en accompagnement : retire le pain et sers-la telle quelle avec la base ricotta / yaourt, ou juste de la fêta en topping.",
+    "order": 100,
+    "saison": "Automne",
+    "steps": [
+      "## Les poireaux",
+      "Fais chauffer l'huile d'olive dans une poêle et ajoute les poireaux avec une pincée de sel.",
+      "Fais-les rôtir 15 min à feu moyen, en remuant de temps en temps.",
+      "Termine avec le jus de citron.",
+      "## La sauce",
+      "Mélange les pistaches, le piment, le miel, l'huile d'olive, le jus de citron vert et la menthe ciselée.",
+      "## Le montage",
+      "Fais griller le pain.",
+      "Étale généreusement la ricotta ou le labné.",
+      "Dépose les poireaux, puis arrose de sauce."
+    ],
+    "sub": "pistaches, piment, miel & menthe",
+    "id": "r10"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "500 g de tomates cerises",
+          "4 c.à.s d'huile d'olive",
+          "3 gousses d'ail (facultatif)",
+          "quelques brins de romarin et de thym",
+          "1 c.à.c de sel",
+          "poivre",
+          "1 pincée de sucre, si les tomates ne sont pas hyper mûres"
+        ],
+        "t": ""
+      }
+    ],
+    "meta": [
+      [
+        "Préparation",
+        "5 min"
+      ],
+      [
+        "Cuisson",
+        "≈ 2 h à 120 °C"
+      ]
+    ],
+    "name": "Tomates confites",
+    "note": "Garde-les dans un bocal, couvertes d'huile d'olive, jusqu'à 1 semaine au frigo.",
+    "order": 110,
+    "saison": "Été",
+    "steps": [
+      "Préchauffe le four à 120 °C.",
+      "Coupe les tomates cerises en deux et pose-les sur une plaque, côté coupé vers le haut.",
+      "Arrose d'huile d'olive, puis ajoute le sel, le poivre et le sucre si besoin.",
+      "Ajoute l'ail en chemise et les herbes sur la plaque.",
+      "Enfourne environ 2 h, jusqu'à ce que les tomates soient réduites et bien caramélisées.",
+      "En fin de cuisson, monte le four à 200 °C pendant 5 à 10 min pour bien les griller. Surveille-les.",
+      "Sers avec des pâtes, une tartine, ou en accompagnement d'un poisson ou d'une viande."
+    ],
+    "sub": "au four, caramélisées, cuites très doucement",
+    "id": "r11"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "600 g de porc haché",
+          "3 c.à.s de pistaches concassées",
+          "le zeste de 1 citron",
+          "2 gousses d'ail râpées",
+          "1 petite botte de persil haché",
+          "1 c.à.c de cumin ou de zaatar",
+          "2 c.à.s de yaourt",
+          "2 c.à.s d'oignons caramélisés",
+          "1 c.à.c de sel",
+          "huile d'olive pour la cuisson"
+        ],
+        "t": "Boulettes"
+      },
+      {
+        "i": [
+          "1 boîte de pois chiches (400 g), égouttés",
+          "2 c.à.s de tahini",
+          "le jus de 1 citron",
+          "3 c.à.s de yaourt grec",
+          "3 c.à.s d'huile d'olive",
+          "1 c.à.c de cumin",
+          "sel"
+        ],
+        "t": "Houmous"
+      },
+      {
+        "i": [
+          "1 oignon rouge",
+          "persil",
+          "menthe",
+          "le jus de ½ citron",
+          "sel",
+          "1 c.à.c de sumac"
+        ],
+        "t": "Topping"
+      },
+      {
+        "i": [
+          "pitas",
+          "semoule"
+        ],
+        "t": "Pour servir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "25 min"
+      ],
+      [
+        "Cuisson",
+        "15 min"
+      ]
+    ],
+    "name": "Boulettes de porc à la pistache",
+    "note": "",
+    "order": 120,
+    "saison": "Toutes",
+    "steps": [
+      "## Les boulettes",
+      "Mélange tous les ingrédients des boulettes dans un saladier.",
+      "Forme des boulettes de la taille d'une noix.",
+      "Fais-les dorer dans une poêle avec de l'huile d'olive, 8 à 10 min en les retournant.",
+      "## Le houmous",
+      "Mixe les pois chiches avec le tahini, le citron, l'huile d'olive, le cumin et le sel.",
+      "Ajoute le yaourt et mixe de nouveau jusqu'à obtenir une crème lisse.",
+      "## La salade d'herbes",
+      "Émince l'oignon rouge et ciselle le persil et la menthe.",
+      "Mélange-les avec le citron, le sel et le sumac.",
+      "## Le service",
+      "Sers les boulettes avec le houmous, la salade d'herbes, des pitas et de la semoule !"
+    ],
+    "sub": "houmous, salade d'herbes, pitas et semoule",
+    "id": "r12"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "800 g de carottes",
+          "1 c.à.s de miel",
+          "1 c.à.c de cumin ou de ras el hanout",
+          "huile d'olive",
+          "sel, poivre"
+        ],
+        "t": "Carottes"
+      },
+      {
+        "i": [
+          "200 g de yaourt grec",
+          "½ bloc de fêta (100 g)",
+          "½ citron (jus)",
+          "1 c.à.c de cumin",
+          "poivre"
+        ],
+        "t": "Sauce yaourt-fêta"
+      },
+      {
+        "i": [
+          "2 citrons confits",
+          "ciboulette",
+          "persil",
+          "cacahuètes concassées (facultatif)"
+        ],
+        "t": "Pour dresser"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Cuisson",
+        "20 min"
+      ]
+    ],
+    "name": "Carottes rôties",
+    "note": "À servir avec du poulet, ou avec un couscous aux herbes.",
+    "order": 130,
+    "saison": "Automne",
+    "steps": [
+      "## Les carottes",
+      "Lave les carottes et coupe-les en deux dans la longueur, ou en gros bâtons.",
+      "Fais chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-fort.",
+      "Ajoute les carottes avec le sel et le cumin, et laisse-les colorer 10 min en les retournant.",
+      "Ajoute le miel, baisse le feu et laisse cuire 10 min de plus, jusqu'à ce que les carottes soient tendres et caramélisées.",
+      "## La sauce",
+      "Émiette la fêta dans un bol avec le yaourt, le jus de citron, le cumin et le poivre.",
+      "Mélange à la fourchette : pas besoin de la rendre trop lisse.",
+      "## Le dressage",
+      "Coupe les citrons confits en petits morceaux et hache les herbes.",
+      "Étale la sauce dans un plat et dépose les carottes dessus.",
+      "Parsème de citron confit, d'herbes et de cacahuètes, avec un filet d'huile d'olive."
+    ],
+    "sub": "citron confit, sauce yaourt-fêta, herbes",
+    "id": "r13"
+  },
+  {
+    "chap": 3,
+    "groups": [
+      {
+        "i": [
+          "2 grandes tranches de pain",
+          "150 g de ricotta",
+          "le jus et le zeste de ½ citron",
+          "300 g de butternut ou de potimarron",
+          "1 c.à.s d'huile d'olive",
+          "sel",
+          "2 c.à.s de pignons de pin"
+        ],
+        "t": "La tartine"
+      },
+      {
+        "i": [
+          "1 botte de basilic (environ 30 g)",
+          "30 g de parmesan",
+          "2 c.à.s de pignons",
+          "8 c.à.s d'huile d'olive",
+          "sel"
+        ],
+        "t": "Pesto"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "2 tartines"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Cuisson",
+        "25 min à 200 °C"
+      ]
+    ],
+    "name": "Tartine ricotta et butternut",
+    "note": "Les [tomates confites](#recette-r11) marchent aussi.",
+    "order": 140,
+    "saison": "Automne",
+    "steps": [
+      "## Le butternut",
+      "Préchauffe le four à 200 °C.",
+      "Coupe le butternut en fines tranches et mélange-les avec l'huile d'olive et du sel.",
+      "Fais-les rôtir 25 min, jusqu'à ce qu'elles soient dorées.",
+      "## Le pesto",
+      "Mixe le basilic, le parmesan, les pignons, l'huile d'olive et le sel.",
+      "## Le montage",
+      "Fais toaster les pignons à sec dans une poêle, quelques minutes.",
+      "Mélange la ricotta avec le jus et le zeste de citron.",
+      "Fais griller le pain, étale la ricotta, puis dépose le butternut.",
+      "Ajoute le pesto et les pignons toastés."
+    ],
+    "sub": "pesto basilic-pignons",
+    "id": "r14"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "600 g de poulet (filets ou hauts de cuisse), en morceaux",
+          "2 c.à.s de sauce soja",
+          "1 c.à.s d'huile d'olive"
+        ],
+        "t": "Le poulet"
+      },
+      {
+        "i": [
+          "1 oignon émincé",
+          "1 morceau de gingembre (3 cm), râpé",
+          "1 chili, émincé",
+          "2 c.à.s de curry",
+          "400 ml de lait de coco",
+          "20 cl de bouillon",
+          "le jus de 1 citron vert",
+          "coriandre"
+        ],
+        "t": "La sauce"
+      },
+      {
+        "i": [
+          "250 g de riz",
+          "2 carottes",
+          "1 brocoli",
+          "2 cébettes"
+        ],
+        "t": "Pour servir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "30 min"
+      ]
+    ],
+    "name": "Curry de poulet",
+    "note": "",
+    "order": 150,
+    "saison": "Hiver",
+    "steps": [
+      "## Le poulet",
+      "Fais chauffer l'huile d'olive dans une sauteuse et fais dorer le poulet avec la sauce soja, 5 min.",
+      "Réserve le poulet.",
+      "## La sauce",
+      "Dans la même sauteuse, fais revenir l'oignon, le gingembre et le chili 3 min.",
+      "Ajoute le curry, mélange 1 min, puis verse le lait de coco et le bouillon.",
+      "Laisse mijoter doucement 10 min.",
+      "Remets le poulet et laisse cuire encore 10 min.",
+      "Ajoute le jus de citron vert.",
+      "## Les légumes et le riz",
+      "Fais cuire le riz.",
+      "Coupe les carottes en rondelles et le brocoli en fleurettes, puis cuis-les à la vapeur 8 à 10 min.",
+      "## Le service",
+      "Sers le curry sur le riz avec les légumes, la cébette ciselée et la coriandre."
+    ],
+    "sub": "citron vert, lait de coco, gingembre, chili",
+    "id": "r15"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "500 g de bœuf haché (ou agneau)",
+          "½ oignon râpé",
+          "1 gousse d'ail râpée",
+          "3 c.à.s de chapelure",
+          "1 c.à.c de cumin",
+          "1 c.à.c de coriandre moulue",
+          "persil haché",
+          "sel, poivre"
+        ],
+        "t": "Boulettes"
+      },
+      {
+        "i": [
+          "1 oignon",
+          "2 gousses d'ail",
+          "1 boîte de tomates concassées (400 g)",
+          "1 c.à.c de paprika fumé",
+          "1 pincée de sucre",
+          "sel"
+        ],
+        "t": "Sauce tomate"
+      },
+      {
+        "i": [
+          "150 g d'orzo",
+          "2 courgettes",
+          "100 g de fêta",
+          "½ citron confit, haché fin",
+          "jus de ½ citron",
+          "huile d'olive",
+          "menthe ou persil"
+        ],
+        "t": "Salade d'orzo"
+      },
+      {
+        "i": [
+          "4 c.à.s de yaourt grec",
+          "½ gousse d'ail râpée",
+          "sel",
+          "filet de jus de citron"
+        ],
+        "t": "Yaourt à l'ail"
+      }
+    ],
+    "meta": [
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Cuisson",
+        "30 min"
+      ],
+      [
+        "Portions",
+        "3-4 personnes"
+      ]
+    ],
+    "name": "Boulettes sauce tomate",
+    "note": "En option : une cuillère d'huile pimentée sur le yaourt, ou des pistaches concassées sur la salade. Pour gagner du temps, lance les courgettes au four avant de préparer les boulettes : tout le reste se fait pendant qu'elles rôtissent.",
+    "order": 160,
+    "saison": "Été",
+    "steps": [
+      "## Les courgettes",
+      "Préchauffe le four à 220 °C.",
+      "Coupe les courgettes en demi-lunes épaisses. Mélange-les avec huile d'olive et sel.",
+      "Enfourne les courgettes 20 min, jusqu'à ce qu'elles soient bien dorées.",
+      "## Les boulettes",
+      "Mélange tous les ingrédients des boulettes. Forme des boulettes de la taille d'une noix.",
+      "Fais-les dorer à la poêle dans un peu d'huile, 5 min en les retournant. Réserve-les.",
+      "## La sauce tomate",
+      "Dans la même poêle, fais revenir l'oignon émincé 5 min. Ajoute l'ail et le paprika, 30 secondes.",
+      "Verse les tomates, le sucre et un peu de sel. Laisse mijoter 5 min.",
+      "Remets les boulettes dans la sauce. Laisse mijoter 10 min à feu doux.",
+      "## L'orzo",
+      "Cuis l'orzo 8 min dans l'eau bouillante salée. Égoutte-le et laisse-le tiédir.",
+      "Mélange l'orzo avec les courgettes, la fêta émiettée, le citron confit, le jus de citron, l'huile d'olive et les herbes.",
+      "## Le yaourt à l'ail",
+      "Mélange le yaourt avec l'ail, le sel et le citron.",
+      "## Le dressage",
+      "Étale le yaourt dans l'assiette. Dépose les boulettes et la sauce dessus, puis la salade à côté. Finis avec des herbes et un filet d'huile d'olive."
+    ],
+    "sub": "salade d'orzo, courgettes, fêta et citron confit, yaourt à l'ail",
+    "id": "r16"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "i": [
+          "200 g de chocolat",
+          "130 g de beurre demi-sel",
+          "4 œufs",
+          "100 g de sucre blanc",
+          "3 c.à.s de farine"
+        ],
+        "t": ""
+      }
+    ],
+    "meta": [
+      [
+        "Cuisson",
+        "10 min à 180 °C"
+      ]
+    ],
+    "name": "Gâteau au chocolat",
+    "note": "Fais bien attention à la cuisson car le gâteau continuera à cuire un petit peu hors du four: si tu utilises un moule à cake, tu peux cuire environ 15 min.",
+    "order": 170,
+    "saison": "Toutes",
+    "steps": [
+      "Fais fondre doucement le chocolat avec le beurre (vraiment pas fort ou au bain-marie).",
+      "Bats bien les œufs avec le sucre jusqu'à ce que le mélange blanchisse. Puis seulement, ajoute les cuillères de farine et bats de nouveau rapidement.",
+      "Rajoute le chocolat fondu au mélange et incorpore délicatement.",
+      "Cuis ton fondant 10 min à 180 degrés ou un peu plus si tu l'aimes plus cuit."
+    ],
+    "sub": "",
+    "id": "r17"
+  },
+  {
+    "chap": 3,
+    "groups": [
+      {
+        "i": [
+          "3 courgettes (environ 600 g), râpées",
+          "1 c.à.c de sel",
+          "150 g de fêta émiettée",
+          "4 oignons nouveaux, émincés",
+          "2 œufs",
+          "60 g de maïzena",
+          "le zeste de 1 citron",
+          "2 c.à.s de menthe fraîche ciselée",
+          "1 pincée de piment d'Espelette",
+          "poivre",
+          "huile d'olive pour la cuisson"
+        ],
+        "t": "Pancakes"
+      },
+      {
+        "i": [
+          "200 g de yaourt grec",
+          "le jus de 1 citron",
+          "2 c.à.s d'huile d'olive",
+          "1 c.à.s de menthe ciselée",
+          "sel"
+        ],
+        "t": "Sauce"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes (environ 12 pancakes)"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "15 min"
+      ]
+    ],
+    "name": "Pancakes de courgettes & féta",
+    "note": "",
+    "order": 180,
+    "saison": "Printemps",
+    "steps": [
+      "## Les courgettes",
+      "Râpe les courgettes, mélange-les avec le sel et laisse-les dégorger 10 min.",
+      "Essore-les très bien dans un torchon propre : c'est la clé pour que les pancakes soient croustillants.",
+      "## La pâte",
+      "Mélange les courgettes avec la fêta, les oignons nouveaux, le zeste de citron, la menthe et le piment.",
+      "Ajoute les œufs et la maïzena, poivre, et mélange jusqu'à obtenir une pâte épaisse.",
+      "## La sauce",
+      "Mélange le yaourt avec le jus de citron, l'huile d'olive, la menthe et une pincée de sel.",
+      "## La cuisson",
+      "Fais chauffer un filet d'huile d'olive dans une poêle à feu moyen.",
+      "Dépose des petits tas de pâte, aplatis-les légèrement et cuis 3 à 4 min de chaque côté, jusqu'à ce qu'ils soient bien dorés.",
+      "Pose-les sur du papier absorbant, puis sers-les chauds avec la sauce au yaourt."
+    ],
+    "sub": "sauce au yaourt",
+    "id": "r18"
+  },
+  {
+    "chap": 2,
+    "groups": [
+      {
+        "i": [
+          "250 g de farine",
+          "125 g de beurre (en morceaux, froid)",
+          "1 œuf",
+          "70 g de sucre glace",
+          "30 g de poudre d'amandes",
+          "sel"
+        ],
+        "t": ""
+      }
+    ],
+    "meta": [
+      [
+        "Repos de la pâte",
+        "30 min au frais"
+      ],
+      [
+        "Cuisson",
+        "25 min à 180 °C"
+      ]
+    ],
+    "name": "Pâte sablée",
+    "note": "Ne pas trop malaxer la pâte car sinon elle risque d'être élastique.\nTu peux aussi l'étaler avant de la mettre au frais pour plus de facilité (entre deux papiers cuisson).",
+    "order": 190,
+    "saison": "Toutes",
+    "steps": [
+      "Sabler les poudres (farine, sucre, poudre d'amandes et sel) avec le beurre entre les doigts. L'idée est d'obtenir une texture comme du sable.",
+      "Ajouter l'oeuf et former la pâte.",
+      "Laisser reposer la pâte au minimum 30 min au frigo avant de l'utiliser.",
+      "Etaler et cuire à blanc ou avec des fruits pendant environ 20-25 min à 180 dégrés."
+    ],
+    "sub": "pour toutes les tartes sucrées ou pour des petits sablés",
+    "id": "r19"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "i": [
+          "250 g de crème 35 %",
+          "30 g de miel (acacia)",
+          "1 gousse de vanille",
+          "40 g de chocolat 75 %",
+          "140 g de chocolat 50 %",
+          "70 g de chocolat 40 %"
+        ],
+        "t": "Chocolat"
+      },
+      {
+        "i": [
+          "125 g d'amandes",
+          "125 g de noisettes",
+          "125 g de sucre",
+          "gavottes écrasées"
+        ],
+        "t": "Praliné"
+      }
+    ],
+    "meta": [
+      [
+        "Pâte sablée",
+        "30 min de repos + 25 min à 180 °C"
+      ],
+      [
+        "Praliné",
+        "15 min à 160 °C"
+      ],
+      [
+        "Repos de la tarte",
+        "2 h au frais"
+      ]
+    ],
+    "name": "Tarte au chocolat",
+    "note": "",
+    "order": 200,
+    "saison": "Toutes",
+    "steps": [
+      "## La pâte",
+      "Prépare la [pâte sablée](#recette-r19) et laisse-la reposer 30 min au frais.",
+      "Étale la pâte dans un moule à tarte, pique le fond à la fourchette et remets 15 min au frais.",
+      "Cuis le fond de tarte 25 min à 180 °C, jusqu'à ce qu'il soit bien doré. Laisse refroidir complètement.",
+      "## Le praliné",
+      "Torréfie les amandes et les noisettes 15 min à 160 °C.",
+      "Fais un caramel à sec : chauffe le sucre dans une casserole, sans remuer, jusqu'à une belle couleur ambrée.",
+      "Verse le caramel sur les fruits secs, étale sur une plaque et laisse refroidir.",
+      "Mixe le tout longtemps, jusqu'à obtenir un praliné lisse.",
+      "Écrase les gavottes et mélange-les avec le praliné.",
+      "Étale le praliné croustillant sur le fond de tarte refroidi.",
+      "## La ganache",
+      "Hache les 3 chocolats et mets-les dans un saladier.",
+      "Chauffe la crème avec le miel et la vanille grattée, juste avant l'ébullition.",
+      "Verse la crème chaude sur le chocolat, attends 1 min, puis mélange doucement au centre jusqu'à obtenir une ganache lisse.",
+      "## Montage",
+      "Verse la ganache sur le praliné.",
+      "Laisse prendre au moins 2 h au frais, puis finis avec de la fleur de sel."
+    ],
+    "sub": "praliné croustillant, sur pâte sablée",
+    "id": "r20"
+  },
+  {
+    "chap": 5,
+    "groups": [
+      {
+        "i": [
+          "4 filets de poisson blanc (bar, turbot ou dorade), environ 150 g chacun",
+          "1 c.à.s d'huile d'olive pour le poisson"
+        ],
+        "t": ""
+      },
+      {
+        "i": [
+          "6 c.à.s de sauce soja",
+          "1 citron (zeste + jus)",
+          "1 morceau de gingembre de 3 cm",
+          "3 c.à.s d'huile d'olive",
+          "1 grosse botte de coriandre",
+          "4 cébettes"
+        ],
+        "t": "Sauce"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Cuisson",
+        "12 min"
+      ]
+    ],
+    "name": "Poisson sauce chinoise",
+    "note": "Mets vraiment beaucoup de sauce soja, c'est la base de la sauce. Beaucoup d'herbes, c'est aussi très important.",
+    "order": 210,
+    "saison": "Toutes",
+    "steps": [
+      "## Le poisson",
+      "Préchauffe le four à 180 °C.",
+      "Pose le poisson sur une plaque et huile-le.",
+      "Enfourne 10 à 12 minutes selon l'épaisseur.",
+      "## La sauce",
+      "Râpe le gingembre et émince les cébettes.",
+      "Ciselle la coriandre grossièrement.",
+      "Mélange la sauce soja, le zeste et le jus de citron.",
+      "Chauffe l'huile d'olive, puis verse-la sur le gingembre et les cébettes.",
+      "Ajoute la sauce soja au citron, puis la coriandre.",
+      "## Le dressage",
+      "Dresse le poisson et nappe-le généreusement de sauce."
+    ],
+    "sub": "sauce soja, gingembre, beaucoup de coriandre",
+    "id": "r21"
+  },
+  {
+    "chap": 3,
+    "groups": [
+      {
+        "i": [
+          "1 poulet entier cuit (rôti ou bouilli)"
+        ],
+        "t": "Le poulet"
+      },
+      {
+        "i": [
+          "le jus de 2 citrons",
+          "4 c.à.s d'huile d'olive",
+          "2 bâtons de citronnelle émincés très finement (ou 2 c.à.c de poudre)",
+          "1 morceau de gingembre (3 cm), râpé",
+          "3 échalotes hachées très finement",
+          "1 c.à.c de sel"
+        ],
+        "t": "La marinade"
+      },
+      {
+        "i": [
+          "1 grosse botte de coriandre hachée"
+        ],
+        "t": "Pour finir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Marinade",
+        "1–2 h"
+      ]
+    ],
+    "name": "Salade de poulet à la citronnelle",
+    "note": "",
+    "order": 220,
+    "saison": "Toutes",
+    "steps": [
+      "## Le poulet",
+      "Décortique le poulet : retire la peau et effiloche la chair en morceaux.",
+      "## La marinade",
+      "Mélange le citron, l'huile d'olive, la citronnelle, le gingembre, les échalotes et le sel.",
+      "Ajoute le poulet, mélange bien et laisse mariner 1 à 2 h au frais.",
+      "## Le service",
+      "Goûte et rectifie le citron et le sel.",
+      "Termine par la coriandre juste avant de servir."
+    ],
+    "sub": "poulet cuit, coriandre en quantité",
+    "id": "r22"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "i": [
+          "100 g de beurre",
+          "100 g de sucre",
+          "60 g de cassonade",
+          "3 œufs",
+          "270 g de farine",
+          "2 c.à.c de levure",
+          "1 pincée de sel",
+          "50 g d'huile neutre",
+          "100 g de crème entière liquide",
+          "un peu de vanille liquide",
+          "22 g de cacao tamisé"
+        ],
+        "t": ""
+      },
+      {
+        "i": [
+          "100 g de chocolat noir",
+          "20 g d'huile neutre",
+          "25 g de pralin"
+        ],
+        "t": "Glaçage"
+      }
+    ],
+    "meta": [],
+    "name": "Marbré vanille-chocolat",
+    "note": "Vraiment le meilleur gâteau pour le goûter, et ce glaçage est délicieux !",
+    "order": 230,
+    "saison": "Toutes",
+    "steps": [
+      "Préchauffe le four à 175 °C et beurre ton moule.",
+      "Crème le beurre avec les sucres, ajoute les œufs, puis mélange le tout.",
+      "Incorpore les ingrédients secs (farine, levure, sel), puis les humides (huile, crème, vanille) en deux fois.",
+      "Divise la pâte à peu près en deux et ajoute le cacao tamisé dans l'une.",
+      "Verse en alternant les deux pâtes plusieurs fois dans le moule, puis fais des petits dessins avec un couteau.",
+      "Cuis 45–55 min, en surveillant bien pour que le gâteau ne soit pas sec.",
+      "Verse le mélange chocolat fondu + huile + pralin et laisse figer avant de manger."
+    ],
+    "sub": "glaçage chocolat noir et pralin",
+    "id": "r23"
+  },
+  {
+    "chap": 5,
+    "groups": [
+      {
+        "i": [
+          "500 g de bar (très frais, ou décongelé)",
+          "2 avocats",
+          "1 oignon rouge",
+          "2 tomates"
+        ],
+        "t": "Le ceviche"
+      },
+      {
+        "i": [
+          "le jus de 2 oranges",
+          "le jus de 3 citrons verts",
+          "1 c.à.c de sel",
+          "poivre"
+        ],
+        "t": "La marinade"
+      },
+      {
+        "i": [
+          "1 botte de coriandre fraîche",
+          "3 c.à.s d'huile d'olive"
+        ],
+        "t": "Pour finir"
+      },
+      {
+        "i": [
+          "frites de patates douces"
+        ],
+        "t": "Pour servir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "25 min"
+      ],
+      [
+        "Marinade",
+        "15 min"
+      ]
+    ],
+    "name": "Ceviche de bar, sauce orange et citron vert",
+    "note": "Congèle le bar ou achète un bar de ligne frais chez ton poissonnier : la congélation aide aussi à la découpe. Marinade uniquement aux agrumes, mais tu peux ajouter du lait de coco pour quelque chose de plus crémeux.",
+    "order": 240,
+    "saison": "Toutes",
+    "steps": [
+      "## Le bar",
+      "Décongèle le bar si besoin, retire la peau et les arêtes.",
+      "Taille-le en dés d'environ 1 cm.",
+      "## Les légumes",
+      "Coupe les avocats, les tomates épépinées et l'oignon rouge en petits dés.",
+      "## La marinade",
+      "Mélange le jus d'orange, le jus de citron vert, le sel et le poivre.",
+      "Ajoute le bar et les légumes, mélange doucement et laisse mariner 15 min au frais.",
+      "## Le service",
+      "Ajoute l'huile d'olive et la coriandre ciselée.",
+      "Sers bien frais avec des frites de patates douces."
+    ],
+    "sub": "bar, avocat, tomates, coriandre",
+    "id": "r24"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "1 kg de légumes de saison (carottes, courgettes, patate douce, chou-fleur…)",
+          "4 c.à.s d'huile d'olive",
+          "1 c.à.s de ras el-hanout",
+          "1 c.à.s de zaatar",
+          "1 c.à.c de sel",
+          "100 g de fêta émiettée"
+        ],
+        "t": "Les légumes"
+      },
+      {
+        "i": [
+          "100 g d'épinards frais",
+          "1 grosse botte de coriandre",
+          "150 g de yaourt grec",
+          "le jus de 1 citron vert",
+          "3 c.à.s d'huile d'olive",
+          "1 pincée de sel"
+        ],
+        "t": "Sauce verte"
+      },
+      {
+        "i": [
+          "4 tranches de pain",
+          "2 c.à.s d'huile d'olive",
+          "fleur de sel"
+        ],
+        "t": "Croûtons"
+      },
+      {
+        "i": [
+          "un filet d'huile d'olive",
+          "le zéste de 1 citron",
+          "zaatar ou piment d'Espelette si tu en as"
+        ],
+        "t": "Pour finir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "30 min à 180 °C"
+      ]
+    ],
+    "name": "Légumes rôtis, sauce verte à la coriandre, fêta et croûtons",
+    "note": "",
+    "order": 250,
+    "saison": "Toutes",
+    "steps": [
+      "## Les légumes",
+      "Préchauffe le four à 180 °C.",
+      "Coupe les légumes en morceaux de taille régulière, pour qu'ils cuisent en même temps.",
+      "Mélange-les avec l'huile d'olive, le ras el-hanout, le zaatar et le sel.",
+      "Étale-les sur une plaque, sans les superposer, et enfourne environ 30 min, en les retournant à mi-cuisson.",
+      "## Les croûtons",
+      "Coupe le pain en dés et mélange-le avec l'huile d'olive et la fleur de sel.",
+      "Mets-le au four sur une autre plaque pour les 10 dernières minutes, jusqu'à ce qu'il soit doré et croustillant.",
+      "## La sauce verte",
+      "Mixe les épinards, la coriandre, le yaourt, le jus de citron vert, l'huile d'olive et le sel, jusqu'à obtenir une sauce lisse.",
+      "## Le dressage",
+      "Étale la sauce verte dans un grand plat ou dans les assiettes.",
+      "Dépose les légumes dessus, puis la fêta émiettée et les croûtons.",
+      "Termine avec un filet d'huile d'olive, le zéste de citron et le zaatar ou le piment d'Espelette."
+    ],
+    "sub": "sauce verte épinards-coriandre, fêta, croûtons grillés",
+    "id": "r25"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "i": [
+          "250 g de farine",
+          "125 g de beurre froid",
+          "90 g de sucre glace",
+          "1 œuf",
+          "1 pincée de sel"
+        ],
+        "t": "Pâte sablée"
+      },
+      {
+        "i": [
+          "200 g de chocolat blanc",
+          "100 g + 200 g de crème liquide entière",
+          "1 gousse de vanille"
+        ],
+        "t": "Ganache montée vanille (à faire la veille)"
+      },
+      {
+        "i": [
+          "150 g de figues",
+          "100 g de framboises",
+          "30 g de sucre",
+          "1 filet de jus de citron"
+        ],
+        "t": "Coulis figue-framboise"
+      },
+      {
+        "i": [
+          "6–8 figues",
+          "un peu de miel",
+          "1 filet d'huile d'olive"
+        ],
+        "t": "Figues rôties"
+      }
+    ],
+    "meta": [],
+    "name": "Tarte aux figues & framboises",
+    "note": "Super dessert effet waouh, et facile ! Tu peux aussi mettre seulement des framboises : c'est juste une bonne base de tarte avec un coulis de fruits, des fruits et une ganache à la vanille. La ganache se prépare la veille, mais ça ne prend pas trop de temps.",
+    "order": 260,
+    "saison": "Été",
+    "steps": [
+      "La veille, fais chauffer 100 g de crème avec la vanille. Verse sur le chocolat blanc, mélange, ajoute 200 g de crème froide, filme au contact et réserve une nuit au frais.",
+      "Sable la farine avec le beurre froid du bout des doigts. Ajoute le sucre glace, le sel, puis l'œuf. Rassemble sans trop travailler. Filme et mets 1 h au frais.",
+      "Étale la pâte, fonce ton cercle et pique le fond. Cuis à blanc 20–25 min à 170 °C, jusqu'à ce que ce soit bien doré. Laisse refroidir.",
+      "Coupe les figues en deux et dépose-les sur une plaque avec un peu de miel et d'huile d'olive. Rôtis 12–15 min à 180 °C. Réserve.",
+      "Mixe les figues et les framboises avec le sucre et le citron. Passe au tamis si tu veux un coulis lisse. Étale-le sur le fond de tarte refroidi.",
+      "Monte la ganache au batteur jusqu'à ce qu'elle soit ferme et aérienne. Poche-la en petits dômes sur toute la tarte.",
+      "Termine avec les figues rôties et des figues fraîches coupées. Ajoute un dernier filet de miel."
+    ],
+    "sub": "coulis figue-framboise, ganache montée vanille",
+    "id": "r26"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "300 g de farine",
+          "1 c.à.c de levure sèche",
+          "1 c.à.s de sucre",
+          "160 ml de lait tiède",
+          "1 c.à.s d'huile neutre"
+        ],
+        "t": "Les baos"
+      },
+      {
+        "i": [
+          "500 g d'échine de porc (ou poitrine)",
+          "3 c.à.s de sauce soja",
+          "3 c.à.s de sauce barbecue",
+          "1 c.à.s de vinaigre de riz",
+          "1 gousse d'ail",
+          "1 cm de gingembre",
+          "1 c.à.s de miel",
+          "200 ml d'eau ou de bouillon"
+        ],
+        "t": "Le porc effiloché"
+      },
+      {
+        "i": [
+          "cacahuètes concassées",
+          "coriandre fraîche"
+        ],
+        "t": "Les toppings"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "8 baos"
+      ],
+      [
+        "Préparation",
+        "30 min"
+      ],
+      [
+        "Repos de la pâte",
+        "1 h + 20 min"
+      ],
+      [
+        "Cuisson du porc",
+        "2–3 h"
+      ]
+    ],
+    "name": "Gua bao au porc effiloché",
+    "note": "",
+    "order": 270,
+    "saison": "Toutes",
+    "steps": [
+      "## Les baos",
+      "Mélange la farine, la levure, le sucre, le lait et l'huile dans un grand saladier.",
+      "Pétris 8 min, jusqu'à obtenir une pâte lisse et élastique.",
+      "Couvre et laisse lever 1 h, à température ambiante.",
+      "Divise la pâte en 8 boules et étale chacune en ovale.",
+      "Pose un petit carré de papier cuisson sur chaque ovale et plie-le en deux.",
+      "Laisse lever 20 min.",
+      "Fais cuire 8 min à la vapeur (panier vapeur idéalement).",
+      "## Le porc effiloché",
+      "Coupe le porc en gros morceaux et fais-le dorer dans une cocotte.",
+      "Ajoute l'ail, le gingembre, la sauce soja, la sauce barbecue, le vinaigre, le miel et l'eau.",
+      "Laisse mijoter à couvert le plus longtemps possible (2–3 h minimum), jusqu'à ce que la viande s'effiloche à la fourchette.",
+      "Effiloche le porc.",
+      "Fais réduire le jus de cuisson 5 min pour le glacer sur la viande. Tu peux aussi remettre un peu de sauce barbecue.",
+      "## Le montage",
+      "Garnis les baos chauds de porc, de cacahuètes concassées et de coriandre !"
+    ],
+    "sub": "pain vapeur, porc glacé, cacahuètes, coriandre",
+    "id": "r27"
+  },
+  {
+    "chap": 3,
+    "groups": [
+      {
+        "i": [
+          "250 g d'orzo",
+          "4 petites courgettes (environ 500 g)",
+          "2 c.à.s d'huile d'olive",
+          "sel, poivre",
+          "100 g de fêta (en option)"
+        ],
+        "t": "Salade"
+      },
+      {
+        "i": [
+          "1 botte de menthe",
+          "1 botte de basilic",
+          "1 citron confit",
+          "le jus de ½ citron",
+          "5 c.à.s d'huile d'olive"
+        ],
+        "t": "Sauce"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "15 min"
+      ]
+    ],
+    "name": "Salade d'orzo et de courgettes, citron confit, menthe et basilic",
+    "note": "Pas aussi frais qu'une salade de tomates, mais léger et quand même un peu consistant : parfait pour l'été. Le citron confit apporte un peu de sel et du goût. Tu peux ajouter de la fêta. À manger froid évidemment.",
+    "order": 280,
+    "saison": "Été",
+    "steps": [
+      "## L'orzo",
+      "Fais cuire l'orzo dans de l'eau bouillante salée, selon le temps indiqué sur le paquet.",
+      "Égoutte-le, passe-le sous l'eau froide, arrose-le d'un filet d'huile d'olive et laisse-le refroidir.",
+      "## Les courgettes",
+      "Coupe les courgettes en demi-lunes épaisses.",
+      "Fais-les dorer à la poêle avec l'huile d'olive, le sel et le poivre, 8 à 10 min à feu vif, sans trop les remuer.",
+      "Laisse-les tiédir.",
+      "## La sauce",
+      "Mixe la menthe, le basilic, le citron confit, le jus de citron et l'huile d'olive, jusqu'à obtenir une sauce verte.",
+      "## Le mélange",
+      "Mélange l'orzo, les courgettes et la sauce.",
+      "Ajoute la fêta émiettée si tu en as.",
+      "Mets au frais 30 min et sers bien froid."
+    ],
+    "sub": "orzo, courgettes rôties, sauce menthe-basilic",
+    "id": "r28"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "4 courgettes (environ 800 g)",
+          "3 c.à.s d'huile d'olive",
+          "1 c.à.s de miel",
+          "30 g de parmesan râpé",
+          "1 c.à.c de sel",
+          "poivre"
+        ],
+        "t": "Courgettes"
+      },
+      {
+        "i": [
+          "1 grosse botte de basilic (environ 40 g)",
+          "40 g de parmesan râpé",
+          "30 g de pignons",
+          "10 cl d'huile d'olive",
+          "sel, poivre",
+          "un peu d'eau si ton mixeur rame"
+        ],
+        "t": "Pesto rapide sans ail"
+      },
+      {
+        "i": [
+          "1 oignon rouge émincé",
+          "10 cl de vinaigre de cidre",
+          "5 cl d'eau"
+        ],
+        "t": "Pickles express"
+      },
+      {
+        "i": [
+          "80 g de roquette",
+          "2 burratas",
+          "2 c.à.s de pignons grillés",
+          "un filet d'huile d'olive",
+          "piment d'Espelette"
+        ],
+        "t": "Dans l'assiette"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "25 min à 200 °C"
+      ]
+    ],
+    "name": "Courgettes rôties au miel et au parmesan, pesto maison, burrata et roquette",
+    "note": "Trop facile et trop bon.",
+    "order": 290,
+    "saison": "Été",
+    "steps": [
+      "## Les courgettes",
+      "Préchauffe le four à 200 °C.",
+      "Coupe les courgettes en gros morceaux ou en demi-lunes épaisses.",
+      "Mélange-les avec l'huile d'olive, le miel, le sel, le poivre et le parmesan.",
+      "Étale-les sur une plaque et enfourne 25 min, jusqu'à ce qu'elles soient bien dorées et fondantes.",
+      "## Le pesto",
+      "Mixe le basilic, le parmesan, les pignons, l'huile d'olive, le sel et le poivre.",
+      "Ajoute un peu d'eau si ton mixeur rame.",
+      "## Les pickles",
+      "Fais chauffer le vinaigre de cidre avec l'eau, juste avant l'ébullition.",
+      "Verse-le sur l'oignon rouge émincé et laisse reposer 10 min.",
+      "## Le dressage",
+      "Fais griller les pignons à sec dans une poêle, quelques minutes.",
+      "Étale la roquette dans un plat ou dans les assiettes.",
+      "Dépose les courgettes tièdes, puis la burrata déchirée.",
+      "Ajoute le pesto, les pickles égouttés et les pignons grillés.",
+      "Termine avec un filet d'huile d'olive et du piment d'Espelette."
+    ],
+    "sub": "pesto sans ail, pickles d'oignons rouges, burrata",
+    "id": "r29"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "yaourt grec ou brebis",
+          "1 c.à.s de jus de citron",
+          "zeste de citron",
+          "sel",
+          "1 filet d'huile d'olive"
+        ],
+        "t": "Base yaourt"
+      },
+      {
+        "i": [
+          "1 botte d'asperges vertes",
+          "huile d'olive",
+          "sel",
+          "quelques épices"
+        ],
+        "t": "Asperges"
+      },
+      {
+        "i": [
+          "1 c.à.s de tahini",
+          "1 à 2 c.à.s d'eau tiède",
+          "1 c.à.c de pâte de citron confit",
+          "1 c.à.c de jus de citron",
+          "poivre"
+        ],
+        "t": "Sauce"
+      },
+      {
+        "i": [
+          "amandes torréfiées concassées (ou pignons)",
+          "radis finement tranchés (optionnel)",
+          "persil et aneth frais",
+          "zeste de citron",
+          "sumac",
+          "huile d'olive"
+        ],
+        "t": "Toppings"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "12 min à 200 °C"
+      ]
+    ],
+    "name": "Asperges rôties, yaourt citronné, tahini & citron confit, herbes et amandes",
+    "note": "Il y a beaucoup de toppings, mais ce sont eux qui font tout.",
+    "order": 300,
+    "saison": "Printemps",
+    "steps": [
+      "## Le yaourt",
+      "Mélange le yaourt avec le jus et le zeste de citron, une pincée de sel et un filet d'huile d'olive.",
+      "## Les asperges",
+      "Préchauffe le four à 200 °C.",
+      "Coupe la base des asperges et mélange-les avec un peu d'huile d'olive, quelques épices et du sel.",
+      "Fais-les rôtir 10–12 min, puis finis 1–2 min sous le grill pour les colorer.",
+      "## La sauce tahini",
+      "Mélange le tahini, l'eau tiède et le jus de citron pour obtenir une sauce assez liquide.",
+      "Ajoute le citron confit finement haché et un peu de poivre.",
+      "## Le dressage",
+      "Étale le yaourt dans une assiette et dépose les asperges chaudes dessus.",
+      "Arrose de sauce tahini.",
+      "Termine avec les radis en lamelles, les herbes, les amandes torréfiées ciselées, un peu de zeste de citron, une pincée de sumac et un filet d'huile d'olive."
+    ],
+    "sub": "yaourt citronné, sauce tahini, amandes, herbes",
+    "id": "r30"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "1 boîte de pois chiches",
+          "1 à 2 c.à.s d'huile d'olive",
+          "1 c.à.c de paprika",
+          "1 c.à.c de cumin",
+          "1 c.à.c de ras el hanout",
+          "sel"
+        ],
+        "t": "Pour les pois chiches"
+      },
+      {
+        "i": [
+          "4 hauts de cuisse désossés",
+          "1 à 2 c.à.s d'huile d'olive",
+          "1 c.à.c de ras el hanout",
+          "1 c.à.c de cumin",
+          "sel"
+        ],
+        "t": "Pour le poulet"
+      },
+      {
+        "i": [
+          "1 yaourt grec",
+          "1 belle c.à.s de tahini",
+          "jus d'½ citron",
+          "1 c.à.c de sumac",
+          "sel"
+        ],
+        "t": "Pour la sauce"
+      },
+      {
+        "i": [
+          "4 pains pita",
+          "½ oignon rouge émincé",
+          "coriandre fraîche"
+        ],
+        "t": "Pour le montage"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 pitas"
+      ],
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Marinade",
+        "30 min"
+      ],
+      [
+        "Cuisson",
+        "30 min à 230 °C"
+      ]
+    ],
+    "name": "Pitas poulet mariné, pois chiches croustillants, sauce au yaourt",
+    "note": "Délicieux pour un déj quand il fait beau mais qu'on veut se faire plaisir. Le sumac apporte un goût hyper parfumé, je le conseille.",
+    "order": 310,
+    "saison": "Toutes",
+    "steps": [
+      "## Les pois chiches",
+      "Préchauffe le four à 230 °C (chaleur tournante si possible).",
+      "Égoutte les pois chiches et sèche-les bien dans un torchon (important !).",
+      "Mélange-les avec l'huile, les épices et le sel.",
+      "Enfourne-les 30 min, en mélangeant à mi-cuisson.",
+      "## Le poulet",
+      "Mélange le poulet avec l'huile, les épices et le sel.",
+      "Laisse mariner 30 min au frais si tu peux.",
+      "Cuis le poulet 20–25 min à 230 °C, jusqu'à ce qu'il soit bien doré.",
+      "Coupe-le en lamelles.",
+      "## La sauce",
+      "Mélange tous les ingrédients de la sauce et ajuste le citron et le sel.",
+      "## Le montage",
+      "Réchauffe les pitas 3–4 min au four.",
+      "Garnis généreusement avec le poulet, les pois chiches, l'oignon rouge, la coriandre et la sauce au yaourt."
+    ],
+    "sub": "poulet aux épices, pois chiches croustillants, sauce yaourt-tahini",
+    "id": "r31"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "1 petit potimarron (environ 800 g)",
+          "3 c.à.s d'huile d'olive + 1 filet pour finir",
+          "2 burratas",
+          "400 g de pâtes",
+          "noix de muscade",
+          "parmesan",
+          "sel, poivre"
+        ],
+        "t": ""
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Cuisson",
+        "30 min à 200 °C"
+      ]
+    ],
+    "name": "Pâtes au potimarron rôti et burrata",
+    "note": "",
+    "order": 320,
+    "saison": "Automne",
+    "steps": [
+      "## Le potimarron",
+      "Préchauffe le four à 200 °C.",
+      "Coupe le potimarron en cubes (avec la peau), mélange-le avec l'huile d'olive et du sel, puis rôtis-le 30 minutes.",
+      "## La sauce",
+      "Mixe le potimarron avec la moitié de la burrata, du sel, du poivre et la noix de muscade.",
+      "Allonge avec un peu d'eau de cuisson des pâtes pour obtenir une sauce onctueuse.",
+      "## Les pâtes",
+      "Fais cuire les pâtes al dente et garde un verre d'eau de cuisson.",
+      "Mélange les pâtes avec la sauce.",
+      "## Le dressage",
+      "Dresse avec le reste de la burrata déchirée, un filet d'huile d'olive et du parmesan !"
+    ],
+    "sub": "sauce potimarron-burrata, parmesan",
+    "id": "r32"
+  },
+  {
+    "chap": 5,
+    "groups": [
+      {
+        "i": [
+          "4 dos de cabillaud (environ 150 g chacun)",
+          "1 c.à.s d'huile d'olive",
+          "sel"
+        ],
+        "t": "Le poisson"
+      },
+      {
+        "i": [
+          "2 oignons",
+          "1 c.à.s d'huile d'olive",
+          "1 morceau de gingembre de 3 cm",
+          "2 c.à.s de curry",
+          "400 ml de lait de coco",
+          "1 citron vert",
+          "sel"
+        ],
+        "t": "La soupe de curry"
+      },
+      {
+        "i": [
+          "riz",
+          "coriandre",
+          "cébette",
+          "cacahuètes (facultatif)"
+        ],
+        "t": "Pour servir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Cuisson",
+        "25 min"
+      ]
+    ],
+    "name": "Cabillaud rôti, soupe de curry coco",
+    "note": "",
+    "order": 330,
+    "saison": "Toutes",
+    "steps": [
+      "## Le poisson",
+      "Préchauffe le four à 200 °C.",
+      "Huile et sale les dos de cabillaud, puis rôtis-les 10 à 12 minutes.",
+      "## Le riz",
+      "Fais cuire le riz.",
+      "## La soupe de curry",
+      "Émince les oignons et fais-les revenir 5 minutes à l'huile.",
+      "Ajoute le gingembre râpé et le curry, puis mélange 1 minute.",
+      "Verse le lait de coco et laisse mijoter 10 minutes.",
+      "Ajoute le jus de citron vert et rectifie le sel.",
+      "## Le service",
+      "Sers le riz, le poisson et la soupe de curry, puis parsème de coriandre, de cébette et de cacahuètes si tu veux."
+    ],
+    "sub": "gingembre, citron vert, riz, coriandre",
+    "id": "r33"
+  },
+  {
+    "id": "r34",
+    "chap": 6,
+    "order": 340,
+    "saison": "Hiver",
+    "name": "Chili sin carne, riz au curcuma, fêta et herbes",
+    "sub": "haricots rouges et patate douce, riz doré, fêta émiettée, coriandre fraîche",
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "40 min"
+      ]
+    ],
+    "groups": [
+      {
+        "t": "Le chili",
+        "i": [
+          "2 c.à.s d'huile d'olive",
+          "1 gros oignon, émincé",
+          "3 gousses d'ail, hachées",
+          "1 poivron rouge, en dés",
+          "1 patate douce (environ 300 g), en dés de 1 cm",
+          "2 c.à.c de cumin moulu",
+          "2 c.à.c de paprika fumé",
+          "1 c.à.c de coriandre moulue",
+          "½ c.à.c de piment en poudre (ou plus)",
+          "2 c.à.s de concentré de tomate",
+          "1 boîte de tomates concassées (400 g)",
+          "1 boîte de haricots rouges (240 g égouttés)",
+          "1 boîte de pois chiches (240 g égouttés)",
+          "20 cl d'eau ou de bouillon de légumes",
+          "1 c.à.c de sel",
+          "poivre",
+          "le jus de ½ citron vert"
+        ]
+      },
+      {
+        "t": "Le riz au curcuma",
+        "i": [
+          "250 g de riz basmati",
+          "1 c.à.c de curcuma",
+          "1 c.à.s de beurre ou d'huile d'olive",
+          "1 c.à.c de sel",
+          "50 cl d'eau"
+        ]
+      },
+      {
+        "t": "Les herbes",
+        "i": [
+          "1 petite botte de coriandre fraîche",
+          "quelques brins de ciboulette ou de persil",
+          "1 petit oignon rouge, émincé finement",
+          "le jus de ½ citron vert",
+          "1 pincée de sel"
+        ]
+      },
+      {
+        "t": "Dans l'assiette",
+        "i": [
+          "150 g de fêta, émiettée",
+          "1 avocat (facultatif)",
+          "4 c.à.s de yaourt grec",
+          "un filet d'huile d'olive",
+          "piment d'Espelette"
+        ]
+      }
+    ],
+    "steps": [
+      "## Le chili",
+      "Fais chauffer l'huile d'olive dans une grande cocotte à feu moyen.",
+      "Ajoute l'oignon et le poivron avec une pincée de sel, et fais-les revenir 8 min, jusqu'à ce qu'ils soient tendres.",
+      "Ajoute l'ail, le cumin, le paprika, la coriandre moulue et le piment, et mélange 1 min, jusqu'à ce que ça embaume.",
+      "Ajoute le concentré de tomate et fais-le cuire 1 min en remuant.",
+      "Ajoute la patate douce, les tomates concassées, les haricots rouges, les pois chiches, l'eau, le sel et le poivre.",
+      "Porte à frémissement, couvre à moitié et laisse mijoter 25 min, en remuant de temps en temps, jusqu'à ce que la patate douce soit fondante et la sauce bien épaisse.",
+      "Écrase quelques haricots avec le dos de la cuillère pour épaissir encore la sauce.",
+      "Termine avec le jus de citron vert, puis goûte et rectifie l'assaisonnement.",
+      "## Le riz au curcuma",
+      "Rince le riz à l'eau froide jusqu'à ce que l'eau soit claire.",
+      "Fais fondre le beurre dans une casserole et ajoute le curcuma, 30 secondes.",
+      "Ajoute le riz, le sel et l'eau, et porte à ébullition.",
+      "Baisse à feu très doux, couvre et laisse cuire 12 min.",
+      "Coupe le feu, laisse reposer 5 min couvert, puis égrène à la fourchette.",
+      "## Les herbes",
+      "Mélange l'oignon rouge avec le jus de citron vert et une pincée de sel, et laisse mariner 10 min.",
+      "Hache grossièrement la coriandre et la ciboulette (ou le persil).",
+      "## Le dressage",
+      "Sers le riz dans des bols ou des assiettes creuses et verse le chili à côté ou dessus.",
+      "Ajoute la fêta émiettée, une cuillère de yaourt, l'oignon mariné et l'avocat en tranches.",
+      "Parsème généreusement d'herbes.",
+      "Termine avec un filet d'huile d'olive et du piment d'Espelette."
+    ],
+    "note": "Il est encore meilleur le lendemain : prépare-le la veille et réchauffe-le doucement. Il se congèle très bien, sans le riz ni les herbes."
+  }
+]
