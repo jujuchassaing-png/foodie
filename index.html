@@ -56,6 +56,7 @@ a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2.5px solid var(--ac);outline-offset:3px;border-radius:6px}
 .in{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.amp{font-family:var(--jo);font-weight:500;font-style:normal;font-variation-settings:normal;letter-spacing:0;font-size:.9em}
 .disp{font-family:var(--fr);font-weight:800;font-variation-settings:'SOFT' 100,'opsz' 144;letter-spacing:-.02em;line-height:.95}
 
 /* ---------- en-tête ---------- */
@@ -379,6 +380,7 @@ function fillList(){
   }).join('');
   if(!f.length) html = '<p class="empty">Aucune recette ne correspond. Essaie un ingrédient, comme « citron » ou « fêta ».</p>';
   $('list').innerHTML = html;
+  ampFix($('list'));
   $('found').textContent = filtering() ? plural(f.length)+(f.length>1?' trouvées':' trouvée') : '';
 }
 function footer(){
@@ -578,6 +580,15 @@ function importJson(){
 }
 
 /* ---------- navigation ---------- */
+function ampFix(root){
+  root.querySelectorAll('h1,h2,h3,strong,.pager a').forEach(el=>{
+    const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT); const ns=[]; let n;
+    while((n=w.nextNode())) if(n.nodeValue.includes('&') && !n.parentNode.classList.contains('amp')) ns.push(n);
+    ns.forEach(t=>{ const parts=t.nodeValue.split('&'); const fr=document.createDocumentFragment();
+      parts.forEach((x,i)=>{ if(i){ const s=document.createElement('span'); s.className='amp'; s.textContent='&'; fr.appendChild(s);} fr.appendChild(document.createTextNode(x)); });
+      t.parentNode.replaceChild(fr,t); });
+  });
+}
 let lastKey='';
 function route(){
   const h=(location.hash||'').replace(/^#/,''); let m,key;
@@ -592,6 +603,7 @@ function route(){
   else if(h==='guide'){ key=h; buildNav('guide'); viewGuide(); document.title='Tips · eats julaï'; }
   else if((m=h.match(/^chapitre-([1-7])$/))){ const c=CH[+m[1]-1]; key=h; buildNav(c.id); viewChapter(c); document.title=c.title+' · eats julaï'; }
   else { key='home'; buildNav(''); viewHome(); document.title='Mes recettes · eats julaï'; }
+  ampFix(main);
   if(key!==lastKey){ window.scrollTo(0,0); lastKey=key; }
 }
 window.addEventListener('hashchange', ()=>{ if(editing && location.hash!==editHash) editing=null; route(); });
