@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mes recettes · eats julaï</title>
-<meta name="description" content="Livre de recettes de saison : cuisine de marché, végétale, en sept chapitres.">
+<meta name="description" content="Livre de recettes eats julaï : des sauces aux desserts.">
 <meta name="theme-color" content="#f4eddf" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16120f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%8B%3C/text%3E%3C/svg%3E">
@@ -393,7 +393,7 @@ function viewHome(){
   const nowItems = m ? m.v.concat(m.f).slice(0,18).map(itemHtml).join('') : '';
   main.innerHTML = `<div class="in cn0">
     <section class="hero"><p class="sig">eats julaï</p><h1 class="disp">Mes <em>recettes</em></h1>
-      <p class="rsub"><b>${D.length} recettes</b> de cuisine de marché, végétale et de saison, rangées en sept chapitres.</p></section>
+      <p class="rsub"><b>${D.length} recettes</b>, des sauces aux desserts.</p></section>
     <nav class="som" aria-label="Sommaire">${CH.map(c=>`<a class="cn${c.n}" href="#chapitre-${c.n}"><small>Chapitre ${c.rn}</small><strong>${esc(c.title)}</strong><em>${D.filter(r=>r.ch===c).length}</em></a>`).join('')}
       <a class="ks x" href="#saisons"><small>Calendrier</small><strong>Saisons</strong><em>12</em></a>
       <a class="kg x" href="#guide"><small>Pense-bête</small><strong>Tips</strong><em>✦</em></a></nav>

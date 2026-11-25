@@ -1,6 +1,6 @@
 # eats julaï · livre de recettes
 
-Livre de recettes de saison en une seule page : `index.html` (aucune dépendance, aucun build).
+Livre de recettes en une seule page : `index.html` (aucune dépendance, aucun build).
 
 - **7 chapitres** et 34 recettes, recherche par nom ou ingrédient, filtre par saison, bouton « au hasard »
 - **Recette** : quantités ajustables au nombre de personnes, ingrédients et étapes à cocher, mode cuisine (l'écran reste allumé), impression propre
