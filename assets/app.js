@@ -362,6 +362,8 @@ try{ const t=localStorage.getItem('julai-theme'); if(t) document.documentElement
 /* ---------- démarrage : lecture de recipes.json ---------- */
 async function boot(){
   loadLocal();
+  /* version « un seul fichier » : les recettes sont déjà dans la page */
+  if(Array.isArray(window.RECIPES)){ BASE = window.RECIPES; prep(); route(); return; }
   try{
     const res = await fetch('recipes.json', {cache:'no-cache'});
     if(!res.ok) throw new Error(res.status);

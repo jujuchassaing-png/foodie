@@ -2232,5 +2232,180 @@
       "Termine avec un filet d'huile d'olive et du piment d'Espelette."
     ],
     "note": "Il est encore meilleur le lendemain : prépare-le la veille et réchauffe-le doucement. Il se congèle très bien, sans le riz ni les herbes."
+  },
+  {
+    "chap": 1,
+    "groups": [
+      {
+        "t": "Le houmous",
+        "i": [
+          "250 g de pois chiches secs",
+          "1 c.à.c de bicarbonate de soude",
+          "1,5 L d'eau",
+          "270 g de tahini clair",
+          "4 c.à.s de jus de citron",
+          "4 gousses d'ail écrasées",
+          "100 ml d'eau glacée",
+          "1 c.à.c ½ de sel"
+        ]
+      },
+      {
+        "t": "L'agneau kawarma",
+        "i": [
+          "150 g de collier ou d'épaule d'agneau",
+          "¼ c.à.c de poivre noir moulu",
+          "¼ c.à.c de poivre blanc moulu",
+          "1 c.à.c de piment de la Jamaïque (quatre-épices)",
+          "½ c.à.c de cannelle",
+          "1 pincée de noix de muscade",
+          "1 c.à.c de zaatar ou d'origan séché",
+          "1 c.à.s de vinaigre de vin blanc",
+          "1 c.à.s de menthe hachée",
+          "1 c.à.s de persil haché",
+          "1 c.à.c de sel",
+          "1 c.à.s de beurre",
+          "1 c.à.c d'huile d'olive"
+        ]
+      },
+      {
+        "t": "La sauce citron",
+        "i": [
+          "10 g de persil plat haché",
+          "1 piment vert haché",
+          "4 c.à.s de jus de citron",
+          "2 c.à.s de vinaigre de vin blanc",
+          "2 gousses d'ail écrasées",
+          "¼ c.à.c de sel"
+        ]
+      },
+      {
+        "t": "Au-dessus",
+        "i": [
+          "1 c.à.s de pignons de pin torréfiés",
+          "persil plat",
+          "huile d'olive"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "6 personnes"
+      ],
+      [
+        "Trempage",
+        "1 nuit"
+      ],
+      [
+        "Cuisson",
+        "40 min"
+      ]
+    ],
+    "name": "Houmous kawarma",
+    "note": "D'après Yotam Ottolenghi et Sami Tamimi, Jerusalem. Le houmous seul se garde 3 jours au frigo, couvert d'un filet d'huile.",
+    "order": 5,
+    "saison": "Toutes",
+    "steps": [
+      "## La veille",
+      "Fais tremper les pois chiches dans deux fois leur volume d'eau froide.",
+      "## Le houmous",
+      "Égoutte les pois chiches. Mets-les dans une casserole à feu vif avec le bicarbonate et remue 3 minutes.",
+      "Ajoute 1,5 L d'eau, porte à ébullition et laisse cuire 20 à 40 minutes en écumant : les pois chiches doivent s'écraser entre deux doigts, presque en purée.",
+      "Égoutte-les et mixe-les jusqu'à obtenir une pâte épaisse. Ajoute le tahini, le jus de citron, l'ail et le sel, puis verse l'eau glacée en filet, moteur en marche.",
+      "Mixe encore 5 minutes : c'est ce qui le rend lisse et aérien. Laisse reposer 30 minutes.",
+      "## L'agneau",
+      "Hache l'agneau au couteau, très finement. Mélange-le avec les épices, le zaatar, le vinaigre, les herbes et le sel. Laisse mariner 30 minutes.",
+      "Juste avant de servir, chauffe le beurre et l'huile dans une poêle à feu vif. Saisis l'agneau 2 à 3 minutes en remuant : il doit rester rosé.",
+      "## La sauce citron",
+      "Mélange le persil, le piment, le jus de citron, le vinaigre, l'ail et le sel.",
+      "## Le dressage",
+      "Étale le houmous en creusant un puits au centre. Verse l'agneau chaud dedans, arrose de sauce citron, puis parsème de pignons, de persil et d'un filet d'huile d'olive."
+    ],
+    "sub": "agneau épicé, sauce citron, pignons",
+    "id": "r35"
+  },
+  {
+    "chap": 1,
+    "groups": [
+      {
+        "t": "",
+        "i": [
+          "100 g de tahini clair",
+          "3 c.à.s de jus de citron",
+          "80 à 100 ml d'eau froide",
+          "¼ c.à.c de sel"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "1 petit bol"
+      ],
+      [
+        "Préparation",
+        "5 min"
+      ]
+    ],
+    "name": "Sauce tahini au citron",
+    "note": "Elle épaissit au frigo, où elle se garde 5 jours : détends-la avec un peu d'eau avant de servir. Parfaite sur les légumes rôtis, le poulet ou en dip.",
+    "order": 6,
+    "saison": "Toutes",
+    "steps": [
+      "Mélange le tahini, le jus de citron et le sel dans un bol.",
+      "Ajoute l'eau petit à petit en fouettant. La sauce va d'abord épaissir et faire des grumeaux : c'est normal, continue.",
+      "Arrête quand elle est lisse, crémeuse et nappante. Goûte et ajuste le citron et le sel."
+    ],
+    "sub": "sans ail",
+    "id": "r36"
+  },
+  {
+    "chap": 2,
+    "groups": [
+      {
+        "t": "",
+        "i": [
+          "2 oignons rouges",
+          "120 ml de vinaigre de cidre (ou de vin blanc)",
+          "120 ml d'eau",
+          "1 c.à.s de sucre",
+          "1 c.à.c de sel"
+        ]
+      },
+      {
+        "t": "En plus, si tu veux",
+        "i": [
+          "1 c.à.c de grains de poivre",
+          "1 feuille de laurier",
+          "quelques graines de coriandre"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "1 bocal"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Repos",
+        "30 min"
+      ]
+    ],
+    "name": "Oignons rouges pickles",
+    "note": "Ils se gardent 2 semaines au frigo. Ils deviennent rose vif et réveillent les tacos, salades, houmous et sandwichs.",
+    "order": 185,
+    "saison": "Toutes",
+    "steps": [
+      "Coupe les oignons en fines rondelles et mets-les dans un bocal propre, avec les épices si tu en mets.",
+      "Fais chauffer le vinaigre, l'eau, le sucre et le sel jusqu'à ce que le sucre et le sel soient dissous.",
+      "Verse le liquide chaud sur les oignons, ils doivent être couverts. Laisse refroidir.",
+      "Ferme le bocal : ils sont bons au bout de 30 minutes, encore meilleurs le lendemain."
+    ],
+    "sub": "vinaigre de cidre, poivre, laurier",
+    "id": "r37"
   }
 ]
