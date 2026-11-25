@@ -1,12 +1,57 @@
 # eats julaï · livre de recettes
 
-Livre de recettes en une seule page : `index.html` (aucune dépendance, aucun build).
+Un livre de recettes en ligne, sans build ni dépendance : du HTML, du CSS et du JavaScript.
 
-- **7 chapitres** et 34 recettes, recherche par nom ou ingrédient, filtre par saison, bouton « au hasard »
-- **Recette** : quantités ajustables au nombre de personnes, ingrédients et étapes à cocher, mode cuisine (l'écran reste allumé), impression propre
-- **Saisons** : calendrier mois par mois (légumes, fruits, herbes, mer, champignons), le mois en cours mis en avant
-- **Tips** : outils, frigo et placard, techniques, cuisson des œufs, vocabulaire
-- **Édition** : ajouter ou modifier une recette. Hors de Claude, les changements sont gardés dans le navigateur ; « Exporter » télécharge un `.json`, « Importer » le recharge
-- Thème clair / sombre, adapté au mobile
+## Fichiers
 
-Ouvrir `index.html` dans un navigateur suffit.
+```
+index.html          la page (en-tête + emplacement du contenu)
+recipes.json        les recettes : la source officielle
+assets/style.css    la mise en page et les couleurs
+assets/app.js       le fonctionnement du livre
+assets/content.js   le contenu fixe : saisons, tips, œufs, icônes
+```
+
+Pour ajouter ou corriger une recette, on ne touche qu'à `recipes.json`.
+
+## Format d'une recette
+
+```json
+{
+  "chap": 6,
+  "groups": [
+    { "t": "", "i": ["350 g de coquillettes", "4 gros poireaux"] },
+    { "t": "Sauce", "i": ["1 citron"] }
+  ],
+  "meta": [["Portions", "4 personnes"], ["Préparation", "10 min"], ["Cuisson", "20 min"]],
+  "name": "Coquillettes aux poireaux",
+  "note": "Texte du cadre « À savoir » (facultatif)",
+  "order": 20,
+  "saison": "Automne",
+  "steps": ["Première étape.", "Deuxième étape."],
+  "sub": "fêta, citron confit, herbes fraîches",
+  "id": "r02"
+}
+```
+
+- `chap` : 1 Dips & sauces · 2 Bases · 3 Entrées · 4 Viandes · 5 Poissons · 6 Légumes, pâtes & autre · 7 Desserts
+- `saison` : `Printemps`, `Été`, `Automne`, `Hiver` ou `Toutes`
+- `groups` : les ingrédients, par groupe ; `t` est le titre du groupe (vide s'il n'y en a pas)
+- `steps` : une étape par ligne. Une ligne qui commence par `## ` devient un titre de partie
+- `order` : l'ordre d'affichage dans le chapitre
+- `id` : identifiant unique, jamais réutilisé (il sert dans les liens `#recette-r02`)
+- Les quantités en début d'ingrédient (`350 g`, `½`, `2–3`) s'ajustent toutes seules au nombre de portions
+
+## Modifier depuis le livre
+
+1. Dans le livre, « + Ajouter une recette » ou « ✎ Modifier cette recette ». Le changement est gardé dans le navigateur.
+2. En bas de l'accueil, « Télécharger recipes.json ».
+3. Remplace `recipes.json` dans le dépôt par ce fichier et committe-le.
+4. Une fois sur GitHub, « Annuler mes modifications » remet le navigateur à zéro.
+
+Les modifications du navigateur s'ajoutent par-dessus `recipes.json` : une recette ajoutée sur GitHub apparaît même s'il y a des modifications en cours.
+
+## Ouvrir le livre
+
+- **En ligne** : avec GitHub Pages (Settings → Pages → branche `main`, dossier racine). Sur un dépôt privé, Pages demande un compte payant.
+- **Sur l'ordinateur** : en double-cliquant sur `index.html`, le navigateur refuse de lire `recipes.json` tout seul ; le livre propose alors de le choisir. Pour éviter ça, lance un petit serveur dans le dossier : `python3 -m http.server`, puis ouvre http://localhost:8000.
