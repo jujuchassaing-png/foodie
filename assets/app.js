@@ -231,15 +231,15 @@ function cuissonBlock(k){
   const rows = C.items.map(it=>`<tr><th scope="row">${esc(it.nom)}<small>${esc(it.four)}</small></th><td>${it.cuissons.map(c=>`<span class="cc"><b>${esc(c.c)}</b> ${c.min} min/kg${c.plus?' + '+c.plus+' min':''}<i>${esc(c.coeur)}</i></span>`).join('')}</td></tr>`).join('');
   return `<p class="cin">${esc(C.intro)}</p>
     <div class="calc" data-k="${k}"><label for="cs-${k}">Quoi</label><select id="cs-${k}" class="cs">${opts}</select>
-      <label for="cw-${k}">Poids (kg)</label><input id="cw-${k}" class="cw" type="number" inputmode="decimal" min="0.1" max="10" step="0.1" value="1">
+      <label for="cw-${k}">Poids (kg)</label><input id="cw-${k}" class="cw" type="text" inputmode="decimal" autocomplete="off" value="1">
       <output class="cr-out" for="cs-${k} cw-${k}" aria-live="polite"></output></div>
     <div class="ctw"><table class="ctab"><caption>Au four, par kilo</caption><tbody>${rows}</tbody></table></div>
     ${simpleTable(k==='viande'?'À la poêle':'Filets, pavés et fruits de mer',C.poele)}`;
 }
 function updateCalc(box){
   const C = CUISSON[box.dataset.k], [i,j] = box.querySelector('.cs').value.split('-').map(Number);
-  const it = C.items[i], c = it.cuissons[j], kg = parseFloat(String(box.querySelector('.cw').value).replace(',','.'));
-  box.querySelector('.cr-out').innerHTML = kg>0
+  const it = C.items[i], c = it.cuissons[j], kg = parseFloat(String(box.querySelector('.cw').value).trim().replace(/\s/g,'').replace(',','.'));
+  box.querySelector('.cr-out').innerHTML = kg>0 && kg<=20
     ? `<b>${fmtMin(cuissonTime(c,kg))}</b><span>${esc(it.four)}</span><span>À cœur : ${esc(c.coeur)}</span>`
     : '<span>Indique un poids en kilos, par exemple 1,2.</span>';
 }
