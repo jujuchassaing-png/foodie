@@ -2703,5 +2703,177 @@
     ],
     "sub": "en cocotte, oignons fondants",
     "id": "r42"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "t": "La pâte",
+        "i": [
+          "1 pâte sablée (voir recette)"
+        ]
+      },
+      {
+        "t": "Les poires pochées",
+        "i": [
+          "4 poires (conférence ou williams), pas trop mûres",
+          "1 L d'eau",
+          "200 g de sucre",
+          "1 gousse de vanille fendue",
+          "le jus d'½ citron"
+        ]
+      },
+      {
+        "t": "La crème d'amande",
+        "i": [
+          "100 g de beurre mou",
+          "100 g de sucre",
+          "100 g de poudre d'amande",
+          "2 œufs",
+          "20 g de farine",
+          "1 c.à.s de rhum ou d'amaretto (facultatif)"
+        ]
+      },
+      {
+        "t": "Au-dessus",
+        "i": [
+          "30 g d'amandes effilées",
+          "2 c.à.s de confiture d'abricot"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "8 personnes"
+      ],
+      [
+        "Préparation",
+        "40 min"
+      ],
+      [
+        "Cuisson",
+        "40 min à 180 °C"
+      ]
+    ],
+    "name": "Tarte bourdaloue",
+    "note": "Pressée : remplace les poires pochées par une boîte de poires au sirop (800 g) bien égouttées.",
+    "order": 265,
+    "saison": "Automne",
+    "steps": [
+      "## Les poires",
+      "Porte à ébullition l'eau, le sucre, la vanille et le citron. Pèle les poires, coupe-les en deux et retire le cœur.",
+      "Plonge-les dans le sirop frémissant 15 à 20 minutes : la pointe d'un couteau doit entrer facilement. Laisse-les refroidir dans le sirop.",
+      "## La pâte",
+      "Étale la [pâte sablée](#recette-r19) dans un moule de 24 cm, pique le fond et laisse-la 30 minutes au frigo.",
+      "Fais-la cuire à blanc 12 minutes à 180 °C, avec du papier cuisson et des billes ou des légumes secs.",
+      "## La crème d'amande",
+      "Fouette le beurre mou et le sucre, puis ajoute la poudre d'amande, les œufs un à un, la farine et le rhum.",
+      "## Le montage",
+      "Étale la crème d'amande sur la pâte. Égoutte les demi-poires, émince-les finement dans la largeur sans les séparer, puis appuie pour les étaler en éventail.",
+      "Dispose-les en rosace sur la crème, parsème d'amandes effilées et enfourne 35 à 40 minutes à 180 °C : la crème doit être gonflée et dorée.",
+      "À la sortie, fais tiédir la confiture d'abricot avec un peu d'eau et badigeonne les poires pour les faire briller."
+    ],
+    "sub": "poires pochées, crème d'amande",
+    "id": "r43"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "t": "",
+        "i": [
+          "4 œufs très frais",
+          "100 g de sucre",
+          "500 g de mascarpone",
+          "1 pincée de sel",
+          "30 cl de café fort, froid",
+          "3 c.à.s d'amaretto ou de marsala (facultatif)",
+          "30 biscuits à la cuillère (boudoirs)",
+          "cacao amer en poudre"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "8 personnes"
+      ],
+      [
+        "Préparation",
+        "25 min"
+      ],
+      [
+        "Repos",
+        "6 h"
+      ]
+    ],
+    "name": "Tiramisu",
+    "note": "Il contient des œufs crus : garde-le au frigo et mange-le dans les 48 heures.",
+    "order": 275,
+    "saison": "Toutes",
+    "steps": [
+      "Sépare les blancs des jaunes. Fouette les jaunes avec le sucre jusqu'à ce que le mélange blanchisse et double de volume.",
+      "Ajoute le mascarpone et fouette juste ce qu'il faut pour obtenir une crème lisse.",
+      "Monte les blancs en neige ferme avec le sel, puis incorpore-les délicatement à la crème, à la maryse.",
+      "Mélange le café et l'alcool dans une assiette creuse. Trempe les biscuits un par un, 1 seconde de chaque côté : ils doivent rester un peu fermes au centre.",
+      "Dans un plat de 20 × 30 cm, alterne une couche de biscuits et une couche de crème, deux fois, en finissant par la crème.",
+      "Couvre et laisse au frigo au moins 6 heures, idéalement une nuit.",
+      "Saupoudre de cacao juste avant de servir."
+    ],
+    "sub": "café, mascarpone, cacao",
+    "id": "r44"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "t": "Les pommes",
+        "i": [
+          "1 kg de pommes (6 environ)",
+          "20 g de beurre",
+          "30 g de sucre",
+          "1 c.à.c de cannelle",
+          "le jus d'½ citron"
+        ]
+      },
+      {
+        "t": "Le crumble",
+        "i": [
+          "150 g de farine",
+          "125 g de beurre froid en dés",
+          "80 g de sucre",
+          "1 pincée de sel"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "6 personnes"
+      ],
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Cuisson",
+        "35 min à 180 °C"
+      ]
+    ],
+    "name": "Crumble aux pommes",
+    "note": "Les pommes qui tiennent à la cuisson : boskoop, reinette, golden. Servi tiède, avec une boule de glace vanille ou de la crème fraîche.",
+    "order": 285,
+    "saison": "Automne",
+    "steps": [
+      "Préchauffe le four à 180 °C.",
+      "Pèle les pommes, coupe-les en gros dés et arrose-les de citron.",
+      "Fais-les revenir 8 minutes dans une poêle avec le beurre, le sucre et la cannelle : elles doivent commencer à fondre mais garder leur forme. Verse-les dans un plat.",
+      "Mélange du bout des doigts la farine, le sucre, le sel et le beurre froid jusqu'à obtenir de grosses miettes, sans faire une pâte.",
+      "Répartis le crumble sur les pommes sans tasser.",
+      "Enfourne 30 à 35 minutes, jusqu'à ce que le dessus soit bien doré et que le jus fasse des bulles sur les bords."
+    ],
+    "sub": "pommes fondantes, cannelle",
+    "id": "r45"
   }
 ]
