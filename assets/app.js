@@ -178,7 +178,7 @@ function viewRecipe(r){
         <div class="scl" role="group" aria-label="Nombre de portions"><span>Pour</span><button type="button" data-pm="-1" aria-label="Moins">−</button><b id="pn">${recN}</b><button type="button" data-pm="1" aria-label="Plus">+</button><span class="pu">${esc(recUnit)}</span></div>
         ${baseGuess?'<p class="hint" style="margin:0 0 6px">Quantités prévues pour 4 personnes.</p>':''}${ings}<p class="hint">Touche un ingrédient pour le cocher.</p></aside>
       <section class="prep"><h2>Préparation</h2>${steps}${hasLb||!r.steps.length?'':'<p class="hint">Touche une étape quand elle est faite.</p>'}</section></div>
-    ${r.note?`<div class="sv"><span class="bd">À savoir</span><p>${esc(r.note)}</p></div>`:''}
+    ${r.note?`<div class="sv"><span class="bd">À savoir</span><p>${lk(esc(r.note))}</p></div>`:''}
     <div class="editfoot"><button class="editbtn" type="button" data-act="edit" data-id="${esc(r.id)}">✎ Modifier cette recette</button></div>
     <nav class="pager" aria-label="Recettes du chapitre">${prev?`<a href="#recette-${prev.id}"><small>← Précédente</small>${esc(prev.name)}</a>`:''}${next?`<a class="nx" href="#recette-${next.id}"><small>Suivante →</small>${esc(next.name)}</a>`:''}</nav></div>`;
 }
@@ -205,7 +205,10 @@ function viewGuide(){
   const sec=(id,t,sub,body)=>`<section class="gsec" id="g-${id}"><h2>${t}</h2><p class="gs">${sub}</p>${body}</section>`;
   main.innerHTML = `<div class="in kg"><p class="cr"><a href="#sommaire">Sommaire</a> / Tips</p>
     <header class="phead chhead"><p class="kick">À garder sous la main</p><h1 class="disp">Tips</h1>
-      <div class="gjump"><button type="button" data-go="g-out">Outils</button><button type="button" data-go="g-stock">Frigo & placard</button><button type="button" data-go="g-tech">Techniques</button><button type="button" data-go="g-egg">Œufs</button>${G.V?'<button type="button" data-go="g-voc">Vocabulaire</button>':''}</div></header>
+      <div class="gjump"><button type="button" data-go="g-viande">Viandes</button><button type="button" data-go="g-poisson">Poissons</button><button type="button" data-go="g-legumes">Légumes</button><button type="button" data-go="g-out">Outils</button><button type="button" data-go="g-stock">Frigo & placard</button><button type="button" data-go="g-tech">Techniques</button><button type="button" data-go="g-egg">Œufs</button>${G.V?'<button type="button" data-go="g-voc">Vocabulaire</button>':''}</div></header>
+    ${sec('viande','Cuisson des viandes','Temps au kilo, au four.',cuissonBlock('viande'))}
+    ${sec('poisson','Cuisson des poissons','Entiers au kilo, filets et pavés à l\'épaisseur.',cuissonBlock('poisson'))}
+    ${sec('legumes','Cuisson des légumes','À l\'eau ou rôtis au four.',`<p class="cin">${esc(CUISSON.eau.intro)}</p>${simpleTable('À l\'eau',CUISSON.eau.rows)}<p class="cin" style="margin-top:26px">${esc(CUISSON.four.intro)}</p>${simpleTable('Au four',CUISSON.four.rows)}`)}
     ${sec('out','Outils essentiels','Peu de choses, mais des bonnes.',`<div class="gg">${G.T.map(v=>`<div class="gc"><b>${esc(v[0])}</b><span>${esc(v[1])}</span></div>`).join('')}</div>`)}
     ${sec('stock','Frigo et placard','Ce qui permet de cuisiner sans courses.',`<div class="gl">${G.F.map(f=>`<div class="gc"><b>${esc(f[0])}</b><ul>${f[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>`)}
     ${sec('tech','Techniques','Les gestes à maîtriser.',`<div class="gm">${G.M.map(m=>`<article class="tc"><h3>${esc(m[0])}</h3><p class="su">${esc(m[1])}</p><ol>${m[2].map(x=>`<li>${esc(x)}</li>`).join('')}</ol><p class="rq">${esc(m[3])}</p></article>`).join('')}</div>`)}
@@ -214,7 +217,35 @@ function viewGuide(){
       <p class="egnote"><b>Pour le poché :</b> fais frémir de l'eau avec 1 c. à s. de vinaigre, casse l'œuf dans une tasse, crée un léger tourbillon et glisse-le dans l'eau. Sors-le avec une écumoire et égoutte-le sur un papier absorbant.</p>`)}
     ${G.V?sec('voc','Vocabulaire','Les mots des recettes, en une ligne.',`<div class="gg">${G.V.map(v=>`<div class="gc"><b>${esc(v[0])}</b><span>${esc(v[1])}</span></div>`).join('')}</div>`):''}
     </div>`;
+  main.querySelectorAll('.calc').forEach(updateCalc);
 }
+/* ---------- cuissons : tableaux et calculateur au kilo ---------- */
+const fmtMin = m => { m=Math.round(m/5)*5; const h=Math.floor(m/60), r=m%60; return h ? h+' h'+(r?' '+String(r).padStart(2,'0'):'') : m+' min'; };
+const cuissonTime = (c,kg) => Math.max(c.mini||0, c.min*kg+(c.plus||0));
+function simpleTable(cap,rows){
+  return `<div class="ctw"><table class="ctab"><caption>${esc(cap)}</caption><tbody>${rows.map(r=>`<tr><th scope="row">${esc(r[0])}</th>${r.length>2?`<td class="ct-t">${esc(r[1])}</td><td>${esc(r[2])}</td>`:`<td class="cc2">${esc(r[1])}</td>`}</tr>`).join('')}</tbody></table></div>`;
+}
+function cuissonBlock(k){
+  const C = CUISSON[k];
+  const opts = C.items.map((it,i)=>it.cuissons.map((c,j)=>`<option value="${i}-${j}">${esc(it.nom)}${it.cuissons.length>1?' · '+esc(c.c):''}</option>`).join('')).join('');
+  const rows = C.items.map(it=>`<tr><th scope="row">${esc(it.nom)}<small>${esc(it.four)}</small></th><td>${it.cuissons.map(c=>`<span class="cc"><b>${esc(c.c)}</b> ${c.min} min/kg${c.plus?' + '+c.plus+' min':''}<i>${esc(c.coeur)}</i></span>`).join('')}</td></tr>`).join('');
+  return `<p class="cin">${esc(C.intro)}</p>
+    <div class="calc" data-k="${k}"><label for="cs-${k}">Quoi</label><select id="cs-${k}" class="cs">${opts}</select>
+      <label for="cw-${k}">Poids (kg)</label><input id="cw-${k}" class="cw" type="number" inputmode="decimal" min="0.1" max="10" step="0.1" value="1">
+      <output class="cr-out" for="cs-${k} cw-${k}" aria-live="polite"></output></div>
+    <div class="ctw"><table class="ctab"><caption>Au four, par kilo</caption><tbody>${rows}</tbody></table></div>
+    ${simpleTable(k==='viande'?'À la poêle':'Filets, pavés et fruits de mer',C.poele)}`;
+}
+function updateCalc(box){
+  const C = CUISSON[box.dataset.k], [i,j] = box.querySelector('.cs').value.split('-').map(Number);
+  const it = C.items[i], c = it.cuissons[j], kg = parseFloat(String(box.querySelector('.cw').value).replace(',','.'));
+  box.querySelector('.cr-out').innerHTML = kg>0
+    ? `<b>${fmtMin(cuissonTime(c,kg))}</b><span>${esc(it.four)}</span><span>À cœur : ${esc(c.coeur)}</span>`
+    : '<span>Indique un poids en kilos, par exemple 1,2.</span>';
+}
+document.addEventListener('input',e=>{ const b=e.target.closest('.calc'); if(b) updateCalc(b); });
+document.addEventListener('change',e=>{ const b=e.target.closest('.calc'); if(b) updateCalc(b); });
+
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-go]'); if(b){ const t=document.getElementById(b.dataset.go); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); } });
 
 /* ---------- édition ---------- */

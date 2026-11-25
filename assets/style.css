@@ -225,6 +225,28 @@ p.pa .lb{display:block;font-size:11.5px;font-weight:600;letter-spacing:.14em;tex
 .egg .ed{margin:0;font-size:14px;color:var(--muted);line-height:1.5}
 .egnote{padding:14px 18px;border-radius:var(--r);background:var(--tint)}
 
+/* cuissons */
+.cin{margin:0 0 16px;font-size:15.5px;line-height:1.6;max-width:72ch}
+.calc{display:grid;grid-template-columns:auto minmax(0,1fr) auto 110px;gap:10px 12px;align-items:center;padding:18px 20px;border-radius:var(--r);background:var(--tint);margin:0 0 18px}
+.calc label{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}
+.calc select,.calc input{font:inherit;font-size:15px;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;min-width:0;width:100%}
+.calc select:focus,.calc input:focus{outline:none;border-color:var(--ac)}
+.cr-out{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;padding-top:6px;border-top:1px dashed color-mix(in srgb,var(--ac) 35%,transparent);font-size:14px;color:var(--muted)}
+.cr-out b{font-family:var(--fr);font-weight:700;font-size:30px;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.ctw{overflow-x:auto;margin:0 0 18px}
+.ctab{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.45}
+.ctab caption{text-align:left;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);padding:4px 0 8px}
+.ctab th,.ctab td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-top:1px dashed var(--line)}
+.ctab th{font-family:var(--fr);font-weight:600;font-size:15.5px;width:34%;min-width:150px}
+.ctab th small{display:block;font-family:var(--jo);font-weight:400;font-size:12.5px;color:var(--muted)}
+.ctab td{color:var(--muted)}
+.ctab .cc2{color:var(--ink)}
+.ctab .ct-t{color:var(--ink);font-weight:500;white-space:nowrap;width:1%}
+.cc{display:block;color:var(--ink);margin-bottom:4px;font-variant-numeric:tabular-nums}
+.cc b{font-weight:600;margin-right:4px}
+.cc i{display:block;font-style:normal;font-size:12.5px;color:var(--muted)}
+@media (max-width:760px){.calc{grid-template-columns:minmax(0,1fr)}.ctab th{min-width:120px}}
+
 /* ---------- édition ---------- */
 .ed{max-width:760px;margin:24px auto 0;display:grid;gap:8px;padding:28px;border-radius:var(--r);background:var(--card);box-shadow:var(--shadow)}
 .ed label,.ed .lb{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:14px}

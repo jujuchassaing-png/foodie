@@ -267,7 +267,7 @@ const SAISONS = [
   {"months": "Décembre", "v": ["betterave", "carotte", "céleri-rave", "chou de Bruxelles", "chou-fleur", "endive", "épinard", "mâche", "navet", "panais", "poireau", "potimarron", "radis noir", "topinambour"], "f": ["citron", "clémentine", "kiwi", "mandarine", "orange", "pamplemousse", "poire", "pomme"], "h": ["persil", "thym", "romarin", "sauge", "laurier", "ciboulette"], "m": ["saint-jacques", "huître", "moule", "cabillaud"], "c": ["truffe noire"]}
 ];
 
-/* Produit → icône (les produits absents prennent l'icône « feuille ») */
+/* Produit → icône (les produits absents prennent l'icône « feuille ») */
 const ICMAP = {
   "tomate": "tomate",
   "aubergine": "aubergine",
@@ -427,4 +427,101 @@ const ICO = {
   "truffe": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g opacity=\".92\" transform=\"translate(1.6 1.6)\"><path d=\"M8 28C8 18 16 12 24 12C32 12 40 18 40 28C40 37 32 42 24 42C16 42 8 37 8 28Z\" fill=\"#5a4a3a\"/></g><g fill=\"none\" stroke=\"#3b2616\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 28C8 18 16 12 24 12C32 12 40 18 40 28C40 37 32 42 24 42C16 42 8 37 8 28Z\"/><path d=\"M16 22L20 24M26 20L30 23M18 32L23 33M28 31L33 33\"/></g></svg>",
   "clementine": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g opacity=\".92\" transform=\"translate(1.6 1.6)\"><path d=\"M9 26C9 16 16 11 24 11C32 11 39 16 39 26C39 36 32 42 24 42C16 42 9 36 9 26Z\" fill=\"#f59a3a\"/><path d=\"M24 11L24 8M24 11C27 7 32 7 33 8C31 11 27 12 24 11Z\" fill=\"#3f8a4a\"/></g><g fill=\"none\" stroke=\"#3b2616\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 26C9 16 16 11 24 11C32 11 39 16 39 26C39 36 32 42 24 42C16 42 9 36 9 26Z\"/><path d=\"M24 11L24 8M24 11C27 7 32 7 33 8C31 11 27 12 24 11Z\"/></g></svg>",
   "pamplemousse": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g opacity=\".92\" transform=\"translate(1.6 1.6)\"><path d=\"M9 26C9 16 16 11 24 11C32 11 39 16 39 26C39 36 32 42 24 42C16 42 9 36 9 26Z\" fill=\"#f59a3a\"/><path d=\"M24 11L24 8M24 11C27 7 32 7 33 8C31 11 27 12 24 11Z\" fill=\"#3f8a4a\"/></g><g fill=\"none\" stroke=\"#3b2616\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 26C9 16 16 11 24 11C32 11 39 16 39 26C39 36 32 42 24 42C16 42 9 36 9 26Z\"/><path d=\"M24 11L24 8M24 11C27 7 32 7 33 8C31 11 27 12 24 11Z\"/></g></svg>"
+};
+
+/* Cuissons. Les temps sont des repères : le thermomètre à sonde (température à cœur) fait foi.
+   Pour le calculateur : min = minutes par kg, plus = minutes fixes à ajouter, mini = temps minimum. */
+const CUISSON = {
+  viande: {
+    intro: "Rôtis au four préchauffé. Sors la viande du frigo 1 h avant, sale-la, et laisse-la reposer sous une feuille d'aluminium après cuisson : au moins 10 min, la moitié du temps de cuisson pour les gros morceaux.",
+    items: [
+      {nom:"Rôti de bœuf", four:"240 °C 10 min, puis 210 °C", cuissons:[
+        {c:"Bleu", min:15, coeur:"45–50 °C"}, {c:"Saignant", min:20, coeur:"50–55 °C"}, {c:"À point", min:30, coeur:"58–60 °C"}]},
+      {nom:"Côte de bœuf", four:"Poêle 3 min par face, puis four 200 °C", cuissons:[
+        {c:"Saignant", min:12, coeur:"50–55 °C"}, {c:"À point", min:18, coeur:"58–60 °C"}]},
+      {nom:"Gigot d'agneau", four:"200 °C", cuissons:[
+        {c:"Rosé", min:30, coeur:"58–60 °C"}, {c:"À point", min:40, coeur:"65 °C"}]},
+      {nom:"Épaule d'agneau confite", four:"150 °C, couverte", cuissons:[
+        {c:"Fondante", min:180, mini:240, coeur:"La viande se détache à la cuillère"}]},
+      {nom:"Rôti de veau", four:"180 °C", cuissons:[
+        {c:"Rosé", min:45, coeur:"62–64 °C"}, {c:"À point", min:60, coeur:"68 °C"}]},
+      {nom:"Rôti de porc", four:"180 °C", cuissons:[
+        {c:"Juste cuit", min:60, coeur:"65–68 °C"}]},
+      {nom:"Poulet entier", four:"200 °C", cuissons:[
+        {c:"Cuit", min:45, plus:15, coeur:"75 °C dans la cuisse (le jus est clair)"}]},
+      {nom:"Canard entier", four:"180 °C", cuissons:[
+        {c:"Cuit", min:50, coeur:"70 °C dans la cuisse"}]}
+    ],
+    poele: [
+      ["Steak, entrecôte (2 cm)", "Bleu 1 min par face · saignant 2 min · à point 3 min"],
+      ["Magret de canard", "Côté peau 8–10 min à feu moyen (vide la graisse), côté chair 3–4 min, repos 5 min"],
+      ["Côtelettes d'agneau", "2 min par face à feu vif"],
+      ["Escalope de veau ou de poulet", "3–4 min par face à feu moyen"],
+      ["Côte de porc (2 cm)", "4–5 min par face, à cœur 65 °C"]
+    ]
+  },
+  poisson: {
+    intro: "Le poisson est cuit quand la chair devient opaque et nacrée et se détache de l'arête. Trop cuit, il sèche en quelques minutes : vérifie tôt. Repère simple : 10 min par 2,5 cm d'épaisseur, quelle que soit la méthode.",
+    items: [
+      {nom:"Poisson entier (daurade, bar…)", four:"200 °C", cuissons:[
+        {c:"Cuit", min:25, mini:18, coeur:"52–55 °C, la nageoire dorsale s'arrache facilement"}]},
+      {nom:"Gros poisson entier, en croûte de sel", four:"200 °C", cuissons:[
+        {c:"Cuit", min:30, mini:25, coeur:"52–55 °C"}]},
+      {nom:"Poché au court-bouillon (entier)", four:"Frémissement, jamais d'ébullition", cuissons:[
+        {c:"Cuit", min:15, mini:10, coeur:"52–55 °C"}]}
+    ],
+    poele: [
+      ["Pavé de saumon (3 cm)", "Poêle côté peau 5–6 min, puis 1–2 min côté chair · four 180 °C 12–15 min · à cœur 45–50 °C pour un saumon fondant"],
+      ["Filet de poisson blanc (cabillaud, lieu)", "Four 200 °C 10–12 min · poêle 3 min côté peau, 1–2 min de l'autre"],
+      ["En papillote", "Four 200 °C, 12–15 min pour un filet, 20–25 min pour un poisson portion"],
+      ["À la vapeur", "Filet 8–10 min"],
+      ["Thon (mi-cuit)", "1 min par face à feu très vif, le centre reste rouge"],
+      ["Saint-jacques", "1 min 30 par face à feu vif, sans les toucher"],
+      ["Crevettes crues", "2–3 min, dès qu'elles sont roses et en forme de C"],
+      ["Moules", "5–6 min à couvert, jusqu'à ce qu'elles s'ouvrent"]
+    ]
+  },
+  eau: {
+    intro: "Dans une grande casserole d'eau bouillante salée (10 g de sel par litre), sauf mention « départ à froid ». Pour garder la couleur verte, plonge les légumes verts dans de l'eau glacée en sortant.",
+    rows: [
+      ["Pommes de terre entières", "20–25 min", "Départ à froid. La pointe du couteau entre sans résistance"],
+      ["Pommes de terre en morceaux", "12–15 min", "Départ à froid"],
+      ["Carottes en rondelles", "10–12 min", ""],
+      ["Haricots verts", "6–8 min", "Encore un peu croquants"],
+      ["Brocoli en fleurettes", "3–4 min", ""],
+      ["Chou-fleur en fleurettes", "6–8 min", ""],
+      ["Courgettes en rondelles", "3–4 min", ""],
+      ["Poireaux en tronçons", "10–12 min", ""],
+      ["Asperges vertes", "4–6 min", "Selon la grosseur"],
+      ["Asperges blanches", "12–15 min", "Épluchées"],
+      ["Petits pois frais", "3–5 min", ""],
+      ["Fèves", "2–3 min", "Puis retire la peau"],
+      ["Épinards", "1–2 min", "Ou juste tombés à la poêle"],
+      ["Artichaut entier", "25–30 min", "Cuit quand une feuille s'arrache facilement"],
+      ["Betterave entière", "40–60 min", "Départ à froid, avec la peau"],
+      ["Œufs", "", "Voir « Cuire un œuf » plus bas"]
+    ]
+  },
+  four: {
+    intro: "Four préchauffé à 200–220 °C. Coupe en morceaux de même taille, enrobe d'huile d'olive et de sel, étale en une seule couche sans entasser (sinon ils cuisent à la vapeur). Retourne à mi-cuisson.",
+    rows: [
+      ["Pommes de terre en quartiers", "35–45 min", "Bien dorées"],
+      ["Patate douce en cubes", "25–30 min", ""],
+      ["Carottes en bâtonnets ou entières", "30–35 min", ""],
+      ["Courge (butternut, potimarron) en cubes", "25–35 min", "Le potimarron se mange avec la peau"],
+      ["Chou-fleur en fleurettes", "25–30 min", "Les bords doivent brunir"],
+      ["Chou-fleur entier", "60–75 min", "Blanchi 5 min avant, à 200 °C"],
+      ["Brocoli en fleurettes", "15–20 min", ""],
+      ["Choux de Bruxelles coupés en deux", "20–25 min", "Face coupée contre la plaque"],
+      ["Courgettes en morceaux", "20–25 min", ""],
+      ["Aubergines en cubes", "25–30 min", ""],
+      ["Aubergines coupées en deux", "40–45 min", "Chair quadrillée, face coupée vers le haut"],
+      ["Poivrons en lanières", "25–35 min", ""],
+      ["Oignons rouges en quartiers", "30–40 min", ""],
+      ["Fenouil en quartiers", "30–35 min", ""],
+      ["Tomates cerises", "15–20 min", "Jusqu'à ce qu'elles éclatent"],
+      ["Betterave entière en papillote", "60–90 min", "Dans du papier aluminium"],
+      ["Panais, topinambours", "30–40 min", ""]
+    ]
+  }
 };

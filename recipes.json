@@ -2407,5 +2407,301 @@
     ],
     "sub": "vinaigre de cidre, poivre, laurier",
     "id": "r37"
+  },
+  {
+    "chap": 3,
+    "groups": [
+      {
+        "t": "La salade",
+        "i": [
+          "2 pains pita (ou libanais)",
+          "3 c.à.s d'huile d'olive",
+          "1 c.à.c de sumac",
+          "1 cœur de laitue romaine",
+          "3 tomates",
+          "1 concombre",
+          "6 radis",
+          "3 oignons nouveaux",
+          "1 petit bouquet de persil plat",
+          "1 petit bouquet de menthe"
+        ]
+      },
+      {
+        "t": "La vinaigrette",
+        "i": [
+          "1 gousse d'ail râpée",
+          "3 c.à.s de jus de citron",
+          "1 c.à.s de mélasse de grenade",
+          "5 c.à.s d'huile d'olive",
+          "2 c.à.c de sumac",
+          "sel, poivre"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Cuisson",
+        "10 min"
+      ]
+    ],
+    "name": "Fattoush",
+    "note": "Salade levantine, dans l'esprit de Falastin de Sami Tamimi. Pas de mélasse de grenade : remplace-la par 1 c.à.c de miel et un peu plus de citron.",
+    "order": 350,
+    "saison": "Été",
+    "steps": [
+      "Préchauffe le four à 180 °C. Ouvre les pitas en deux, coupe-les en morceaux, mélange-les avec l'huile, le sumac et une pincée de sel.",
+      "Fais-les griller 8 à 10 minutes, jusqu'à ce qu'ils soient dorés et cassants. Laisse refroidir.",
+      "Coupe la laitue en lanières, les tomates et le concombre en gros dés, les radis en rondelles, les oignons nouveaux en biais. Effeuille les herbes.",
+      "Fouette l'ail, le citron, la mélasse de grenade, l'huile, le sumac, du sel et du poivre.",
+      "Au moment de servir, mélange les légumes, les herbes et la vinaigrette, puis ajoute le pain grillé et remue une dernière fois : il doit rester croustillant par endroits."
+    ],
+    "sub": "pain grillé au sumac, radis, herbes",
+    "id": "r38"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "t": "Le chou-fleur",
+        "i": [
+          "1 chou-fleur",
+          "2 c.à.s d'huile",
+          "½ c.à.c de curcuma",
+          "sel"
+        ]
+      },
+      {
+        "t": "Le curry",
+        "i": [
+          "2 c.à.s d'huile ou de ghee",
+          "1 c.à.c de graines de cumin",
+          "1 gros oignon émincé",
+          "3 gousses d'ail râpées",
+          "3 cm de gingembre râpé",
+          "1 piment vert (facultatif)",
+          "1 c.à.c de curcuma",
+          "2 c.à.c de coriandre moulue",
+          "2 c.à.c de garam masala",
+          "400 g de tomates concassées",
+          "400 ml de lait de coco",
+          "1 boîte de pois chiches (400 g), égouttés",
+          "100 g de jeunes pousses d'épinards"
+        ]
+      },
+      {
+        "t": "Pour servir",
+        "i": [
+          "1 citron vert",
+          "coriandre fraîche",
+          "riz basmati ou naans"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "35 min"
+      ]
+    ],
+    "name": "Curry de chou-fleur et pois chiches",
+    "note": "Le rôtir au four donne au chou-fleur un goût grillé ; pressée, tu peux aussi le cuire directement dans la sauce 12 à 15 minutes.",
+    "order": 360,
+    "saison": "Automne",
+    "steps": [
+      "Préchauffe le four à 220 °C. Coupe le chou-fleur en fleurettes, mélange-les avec l'huile, le curcuma et du sel, et fais-les rôtir 20 minutes : les bords doivent dorer.",
+      "Pendant ce temps, chauffe l'huile dans une cocotte et fais grésiller les graines de cumin 30 secondes.",
+      "Ajoute l'oignon et une pincée de sel, et fais-le fondre 8 à 10 minutes, jusqu'à ce qu'il soit doré.",
+      "Ajoute l'ail, le gingembre, le piment et les épices moulues. Remue 1 minute, jusqu'à ce que ça sente bon.",
+      "Verse les tomates et laisse réduire 5 minutes, puis ajoute le lait de coco et les pois chiches. Laisse mijoter 10 minutes.",
+      "Ajoute le chou-fleur rôti et les épinards, et remue jusqu'à ce qu'ils tombent. Goûte et rectifie le sel.",
+      "Sers avec un filet de citron vert, de la coriandre et du riz."
+    ],
+    "sub": "lait de coco, épinards, citron vert",
+    "id": "r39"
+  },
+  {
+    "chap": 5,
+    "groups": [
+      {
+        "t": "",
+        "i": [
+          "2 daurades royales de 400 g, vidées et écaillées",
+          "2 bulbes de fenouil",
+          "1 citron confit",
+          "1 citron",
+          "3 gousses d'ail",
+          "10 cl de vin blanc sec",
+          "1 c.à.c de graines de fenouil",
+          "quelques brins d'aneth (ou de thym)",
+          "4 c.à.s d'huile d'olive",
+          "sel, poivre"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "2 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "35 min à 200 °C"
+      ]
+    ],
+    "name": "Daurade rôtie au citron confit",
+    "note": "Pour un seul gros poisson ou d'autres poids, regarde les temps au kilo dans [Tips · Cuisson des poissons](#guide).",
+    "order": 370,
+    "saison": "Été",
+    "steps": [
+      "Préchauffe le four à 200 °C.",
+      "Coupe le fenouil en fines lamelles (garde les pluches), écrase l'ail. Étale-les dans un plat avec les graines de fenouil, 2 c.à.s d'huile, du sel et le vin blanc. Enfourne 15 minutes.",
+      "Pendant ce temps, rince et sèche les daurades. Fais 3 entailles de chaque côté, sale et poivre l'intérieur et l'extérieur.",
+      "Coupe le citron confit en fines lamelles (retire la pulpe s'il est très salé). Glisses-en dans les entailles et dans le ventre avec l'aneth.",
+      "Pose les daurades sur le fenouil, ajoute le citron frais en rondelles, arrose avec le reste d'huile.",
+      "Enfourne 18 à 20 minutes : la chair doit être nacrée et se détacher de l'arête, et la nageoire du dos s'arracher facilement.",
+      "Sers avec les pluches de fenouil et le jus du plat."
+    ],
+    "sub": "fenouil, vin blanc, aneth",
+    "id": "r40"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "t": "Le praliné",
+        "i": [
+          "100 g de noisettes",
+          "100 g d'amandes",
+          "130 g de sucre",
+          "3 c.à.s d'eau",
+          "1 pincée de fleur de sel"
+        ]
+      },
+      {
+        "t": "La mousse",
+        "i": [
+          "200 g de chocolat noir (60 à 70 %)",
+          "30 g de beurre",
+          "6 œufs",
+          "30 g de sucre",
+          "1 pincée de sel"
+        ]
+      },
+      {
+        "t": "Le crumble cacao",
+        "i": [
+          "50 g de farine",
+          "20 g de poudre d'amande",
+          "15 g de cacao non sucré",
+          "50 g de sucre roux",
+          "50 g de beurre froid en dés",
+          "1 pincée de fleur de sel"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "6 personnes"
+      ],
+      [
+        "Préparation",
+        "45 min"
+      ],
+      [
+        "Repos",
+        "4 h"
+      ]
+    ],
+    "name": "Mousse au chocolat, praliné et crumble cacao",
+    "note": "La recette de praliné en fait plus que nécessaire : le reste se garde 1 mois dans un bocal fermé, à température ambiante. La mousse contient des œufs crus : mange-la dans les 24 heures.",
+    "order": 380,
+    "saison": "Toutes",
+    "steps": [
+      "## Le praliné",
+      "Fais torréfier les noisettes et les amandes 12 minutes au four à 160 °C. Frotte les noisettes dans un torchon pour retirer une partie de la peau.",
+      "Dans une casserole, chauffe le sucre et l'eau sans remuer jusqu'à obtenir un caramel ambré. Ajoute les fruits secs, enrobe-les bien, puis verse sur une feuille de papier cuisson. Laisse durcir.",
+      "Casse le caramel en morceaux et mixe-le 5 à 10 minutes, en raclant les parois : il devient poudre, puis pâte, puis praliné coulant. Ajoute la fleur de sel.",
+      "## La mousse",
+      "Fais fondre le chocolat et le beurre au bain-marie. Hors du feu, ajoute les jaunes un à un en mélangeant.",
+      "Monte les blancs en neige avec le sel. Quand ils moussent, ajoute le sucre et fouette jusqu'à ce qu'ils soient fermes et brillants.",
+      "Incorpore un tiers des blancs au chocolat en fouettant pour l'assouplir, puis le reste délicatement à la maryse, en soulevant la masse.",
+      "## Le crumble",
+      "Mélange du bout des doigts la farine, la poudre d'amande, le cacao, le sucre, le sel et le beurre, jusqu'à obtenir des miettes. Étale-les sur une plaque et fais cuire 15 minutes à 170 °C. Laisse refroidir : il durcit en refroidissant.",
+      "## Le montage",
+      "Mets 1 c.à.s de praliné au fond de chaque verre, couvre de mousse et laisse prendre 4 heures au frigo.",
+      "Juste avant de servir, ajoute un filet de praliné et le crumble émietté."
+    ],
+    "sub": "cœur praliné maison, crumble croustillant",
+    "id": "r41"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "t": "",
+        "i": [
+          "1 rôti de veau de 1,2 kg (noix ou épaule), ficelé",
+          "6 oignons jaunes",
+          "2 gousses d'ail en chemise",
+          "30 g de beurre",
+          "1 c.à.s d'huile",
+          "15 cl de vin blanc sec",
+          "15 cl d'eau ou de bouillon",
+          "2 brins de thym",
+          "1 feuille de laurier",
+          "sel, poivre"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "6 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "1 h 15"
+      ]
+    ],
+    "name": "Rôti de veau aux oignons de maman",
+    "note": "Version de base à corriger avec la recette de maman : quantités, temps, petit secret. Temps repère : 1 h pour 1 kg en cocotte à feu doux, à cœur 68 °C pour un veau à point.",
+    "order": 390,
+    "saison": "Toutes",
+    "steps": [
+      "Sors le rôti du frigo 1 heure avant. Sale-le et poivre-le sur toutes les faces.",
+      "Émince finement les oignons.",
+      "Dans une cocotte, chauffe le beurre et l'huile. Fais dorer le rôti 10 minutes sur toutes les faces, puis retire-le.",
+      "Mets les oignons dans la cocotte avec une pincée de sel et fais-les fondre 10 minutes à feu moyen, en grattant les sucs.",
+      "Remets le rôti sur les oignons avec l'ail, le thym et le laurier. Verse le vin blanc et laisse bouillir 2 minutes, puis ajoute l'eau.",
+      "Couvre et laisse cuire à feu doux 1 heure environ, en retournant le rôti et en l'arrosant toutes les 20 minutes. Ajoute un peu d'eau si les oignons attachent.",
+      "Laisse reposer le rôti 10 minutes avant de le trancher. Sers avec les oignons et le jus."
+    ],
+    "sub": "en cocotte, oignons fondants",
+    "id": "r42"
   }
 ]
