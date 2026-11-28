@@ -2237,7 +2237,7 @@
     "chap": 1,
     "groups": [
       {
-        "t": "Le houmous",
+        "t": "",
         "i": [
           "250 g de pois chiches secs",
           "1 c.à.c de bicarbonate de soude",
@@ -2250,40 +2250,11 @@
         ]
       },
       {
-        "t": "L'agneau kawarma",
-        "i": [
-          "150 g de collier ou d'épaule d'agneau",
-          "¼ c.à.c de poivre noir moulu",
-          "¼ c.à.c de poivre blanc moulu",
-          "1 c.à.c de piment de la Jamaïque (quatre-épices)",
-          "½ c.à.c de cannelle",
-          "1 pincée de noix de muscade",
-          "1 c.à.c de zaatar ou d'origan séché",
-          "1 c.à.s de vinaigre de vin blanc",
-          "1 c.à.s de menthe hachée",
-          "1 c.à.s de persil haché",
-          "1 c.à.c de sel",
-          "1 c.à.s de beurre",
-          "1 c.à.c d'huile d'olive"
-        ]
-      },
-      {
-        "t": "La sauce citron",
-        "i": [
-          "10 g de persil plat haché",
-          "1 piment vert haché",
-          "4 c.à.s de jus de citron",
-          "2 c.à.s de vinaigre de vin blanc",
-          "2 gousses d'ail écrasées",
-          "¼ c.à.c de sel"
-        ]
-      },
-      {
         "t": "Au-dessus",
         "i": [
-          "1 c.à.s de pignons de pin torréfiés",
-          "persil plat",
-          "huile d'olive"
+          "huile d'olive",
+          "paprika ou sumac",
+          "persil plat haché"
         ]
       }
     ],
@@ -2301,27 +2272,19 @@
         "40 min"
       ]
     ],
-    "name": "Houmous kawarma",
-    "note": "D'après Yotam Ottolenghi et Sami Tamimi, Jerusalem. Le houmous seul se garde 3 jours au frigo, couvert d'un filet d'huile.",
+    "name": "Houmous",
+    "note": "D'après Yotam Ottolenghi et Sami Tamimi, Jerusalem. Il se garde 3 jours au frigo, couvert d'un filet d'huile. Pressée : 2 boîtes de pois chiches (480 g égouttés), cuites 15 minutes avec ½ c.à.c de bicarbonate.",
     "order": 5,
     "saison": "Toutes",
     "steps": [
-      "## La veille",
-      "Fais tremper les pois chiches dans deux fois leur volume d'eau froide.",
-      "## Le houmous",
-      "Égoutte les pois chiches. Mets-les dans une casserole à feu vif avec le bicarbonate et remue 3 minutes.",
+      "Fais tremper les pois chiches toute une nuit dans deux fois leur volume d'eau froide.",
+      "Égoutte-les. Mets-les dans une casserole à feu vif avec le bicarbonate et remue 3 minutes.",
       "Ajoute 1,5 L d'eau, porte à ébullition et laisse cuire 20 à 40 minutes en écumant : les pois chiches doivent s'écraser entre deux doigts, presque en purée.",
       "Égoutte-les et mixe-les jusqu'à obtenir une pâte épaisse. Ajoute le tahini, le jus de citron, l'ail et le sel, puis verse l'eau glacée en filet, moteur en marche.",
       "Mixe encore 5 minutes : c'est ce qui le rend lisse et aérien. Laisse reposer 30 minutes.",
-      "## L'agneau",
-      "Hache l'agneau au couteau, très finement. Mélange-le avec les épices, le zaatar, le vinaigre, les herbes et le sel. Laisse mariner 30 minutes.",
-      "Juste avant de servir, chauffe le beurre et l'huile dans une poêle à feu vif. Saisis l'agneau 2 à 3 minutes en remuant : il doit rester rosé.",
-      "## La sauce citron",
-      "Mélange le persil, le piment, le jus de citron, le vinaigre, l'ail et le sel.",
-      "## Le dressage",
-      "Étale le houmous en creusant un puits au centre. Verse l'agneau chaud dedans, arrose de sauce citron, puis parsème de pignons, de persil et d'un filet d'huile d'olive."
+      "Étale-le dans une assiette creuse en faisant des vagues avec le dos d'une cuillère, puis arrose d'huile d'olive et parsème de paprika et de persil."
     ],
-    "sub": "agneau épicé, sauce citron, pignons",
+    "sub": "lisse et aérien, façon Ottolenghi",
     "id": "r35"
   },
   {
