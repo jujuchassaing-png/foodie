@@ -2838,5 +2838,82 @@
     ],
     "sub": "pommes fondantes, cannelle",
     "id": "r45"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "t": "Le bouillon",
+        "i": [
+          "1,5 L de bouillon de volaille",
+          "4 cm de gingembre en fines lamelles",
+          "3 c.à.s de sauce soja",
+          "le jus d'1 citron vert",
+          "1 c.à.c de miel ou de sucre"
+        ]
+      },
+      {
+        "t": "Le poulet",
+        "i": [
+          "400 g de poulet rôti (restes, ou 4 cuisses rôties)",
+          "2 cm de gingembre râpé",
+          "3 cébettes émincées",
+          "le jus d'½ citron",
+          "1 petit bouquet de coriandre hachée",
+          "1 c.à.s d'huile de sésame (ou d'olive)",
+          "1 pincée de sel"
+        ]
+      },
+      {
+        "t": "Les nouilles et le brocoli",
+        "i": [
+          "250 g de nouilles de riz",
+          "1 brocoli en petites fleurettes"
+        ]
+      },
+      {
+        "t": "Au-dessus",
+        "i": [
+          "le zeste d'1 citron vert",
+          "2 c.à.s de graines de sésame torréfiées",
+          "coriandre fraîche",
+          "piment frais émincé (facultatif)"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Cuisson",
+        "20 min"
+      ]
+    ],
+    "name": "Bouillon de nouilles de riz au poulet rôti",
+    "note": "Une bonne façon d'utiliser les restes du [poulet rôti](#recette-r03). Le bouillon se prépare à l'avance : réchauffe-le et ajoute le citron vert au dernier moment, sinon il devient amer.",
+    "order": 400,
+    "saison": "Automne",
+    "steps": [
+      "## Le poulet",
+      "Si tu n'as pas de restes, fais rôtir 4 cuisses de poulet salées 40 minutes à 200 °C.",
+      "Retire la peau et effiloche la chair avec deux fourchettes. Mélange-la avec le gingembre râpé, les cébettes, le jus de citron, la coriandre, l'huile et le sel. Laisse-la prendre le goût pendant que tu fais le reste.",
+      "## Le bouillon",
+      "Porte le bouillon à frémissement avec le gingembre en lamelles et la sauce soja. Laisse infuser 10 minutes.",
+      "Plonge le brocoli dans le bouillon 3 minutes : il doit rester vert et un peu croquant. Sors-le avec une écumoire.",
+      "Hors du feu, ajoute le jus de citron vert et le miel. Goûte : le bouillon doit être salé, acidulé et parfumé. Ajuste avec un peu de soja ou de citron.",
+      "## Les nouilles",
+      "Fais cuire les nouilles de riz comme indiqué sur le paquet, puis rince-les à l'eau tiède pour qu'elles ne collent pas.",
+      "## Le service",
+      "Répartis les nouilles dans de grands bols, ajoute le brocoli et le poulet, puis verse le bouillon très chaud.",
+      "Termine avec le zeste de citron vert, les graines de sésame, de la coriandre et un peu de piment si tu aimes."
+    ],
+    "sub": "soja, gingembre, citron vert, brocoli, sésame",
+    "id": "r46"
   }
 ]
