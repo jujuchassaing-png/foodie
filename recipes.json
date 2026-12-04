@@ -2915,5 +2915,64 @@
     ],
     "sub": "soja, gingembre, citron vert, brocoli, sésame",
     "id": "r46"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "t": "",
+        "i": [
+          "105 g de beurre",
+          "120 g de cassonade",
+          "75 g de sucre blanc",
+          "1 gros œuf",
+          "1 jaune d'œuf",
+          "1 c.à.c d'extrait de café (facultatif)",
+          "75 g de chocolat noir à fondre (65 % ou plus)",
+          "200 g de farine",
+          "20 g de cacao en poudre non sucré",
+          "1 pincée de sel",
+          "3 g de levure chimique (1 c.à.c rase)",
+          "150 g de chocolat noir (60 à 70 %) haché grossièrement",
+          "fleur de sel"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "12 cookies"
+      ],
+      [
+        "Préparation",
+        "30 min"
+      ],
+      [
+        "Congélation",
+        "2 h"
+      ],
+      [
+        "Cuisson",
+        "14 min à 170 °C"
+      ]
+    ],
+    "name": "Cookies double chocolat et fleur de sel",
+    "note": "D'après Aurélien Cohen. Les boules crues se gardent 1 mois au congélateur dans un sac fermé : tu peux en cuire quelques-unes à la fois. Les cookies cuits se gardent 1 à 2 jours dans une boîte hermétique.",
+    "order": 75,
+    "saison": "Toutes",
+    "steps": [
+      "Fais fondre le beurre et laisse-le refroidir complètement.",
+      "Mélange la farine, le cacao, le sel et la levure. Hache grossièrement les 150 g de chocolat, sans chercher des morceaux réguliers.",
+      "Mélange le beurre refroidi avec la cassonade et le sucre, puis ajoute l'œuf, le jaune et l'extrait de café.",
+      "Fais fondre les 75 g de chocolat et ajoute-le au mélange.",
+      "Ajoute les poudres et mélange juste assez : il doit rester quelques traces de farine. Incorpore le chocolat haché.",
+      "Forme 12 boules de 65 g (une cuillère à glace aide) et pose-les sur une plaque. Si la pâte est trop molle, mets-la d'abord 20 minutes au frigo.",
+      "Congèle les boules au moins 2 heures.",
+      "Préchauffe le four à 170 °C. Pose les boules encore congelées sur une plaque, bien espacées (8 au maximum).",
+      "Fais cuire 13 à 14 minutes. À mi-cuisson, tu peux taper la plaque sur le plan de travail pour les étaler et les craqueler. Ils sont prêts quand les bords sont fermes et le centre encore un peu mou.",
+      "Parsème chaque cookie d'une pincée de fleur de sel. Laisse 2 minutes sur la plaque, puis fais-les glisser sur une grille pour refroidir."
+    ],
+    "sub": "moelleux, chocolat noir, congelés avant cuisson",
+    "id": "r47"
   }
 ]
