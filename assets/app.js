@@ -133,12 +133,42 @@ function fmtN(n){
 }
 const NUM = '(?:\\d+(?:[.,]\\d+)?(?:/\\d+)?|[½¼¾⅓⅔])';
 const NUMRE = new RegExp('^('+NUM+')(?:(\\s*(?:–|-|à)\\s*)('+NUM+'))?(?=\\s|$)');
+/* arrondi « de cuisine » selon l'unité : 5 g près, ½ cuillère, œufs entiers… */
+function unitOf(rest){
+  const u = rest.trim().toLowerCase();
+  if(/^(g|gr|grammes?)\b/.test(u)) return 'g';
+  if(/^(kg|l|litres?)\b/.test(u)) return 'kg';
+  if(/^(ml)\b/.test(u)) return 'ml';
+  if(/^(cl)\b/.test(u)) return 'cl';
+  if(/^(c\.?\s?à\.?\s?[sc]|cuill|cm|pincées?|poignées?|tasses?|verres?|brins?|tranches?)/.test(u)) return 'demi';
+  return 'piece';
+}
+const step = (n,s) => Math.round(n/s)*s;
+function roundQty(n,unit,orig){
+  if(unit==='g') return n<20 ? Math.max(1,Math.round(n)) : n<100 ? step(n,5) : n<1000 ? step(n,10) : step(n,50);
+  if(unit==='ml') return n<50 ? Math.max(5,step(n,5)) : step(n,10);
+  if(unit==='cl') return n<10 ? Math.max(1,Math.round(n)) : step(n,5);
+  if(unit==='kg') return n<5 ? Math.max(.1,Math.round(n*10)/10) : step(n,.5);
+  if(unit==='demi') return n<.5 ? .25 : step(n,.5);
+  /* pièces (œufs, gousses, citrons…) : entières, ou à la demi si la recette en met déjà des moitiés */
+  const halves = orig%1!==0;
+  return halves ? Math.max(.5,step(n,.5)) : Math.max(1,Math.round(n));
+}
+const NOUNS='œuf|jaune|blanc|citron|gousse|oignon|échalote|tomate|poire|pomme|cuisse|carotte|courgette|aubergine|botte|pain|piment|feuille|bulbe|avocat|orange|branche|poireau|chou|daurade|filet|pavé|steak|patate|bouquet|boîte|sachet|pot|bocal|verre';
+const PLRE=new RegExp('^(\\s+)((?:(?:gros|grosse|petit|petite|beau|belle)\\s+)?)('+NOUNS+')(\\s+(?:confit|rouge|jaune|vert|blanc|entier|nouveau|frais|doux|royale|mûr|émincé|haché|râpé|écrasé|coupé|égoutté|pelé))?(?=[\\s,(]|$)','i');
+const pl=w=>/(eau|ou)$/i.test(w)?w+'x':/[sx]$/i.test(w)?w:w+'s';
+function pluralize(rest){ return rest.replace(PLRE,(_,sp,adj,n,adj2)=>sp+(adj?pl(adj.trim())+' ':'')+pl(n)+(adj2?' '+pl(adj2.trim()):'')); }
 function scaleText(t,f){
   if(f===1) return t; const m=t.match(NUMRE);
-  const pour=x=>x.replace(/\(pour (\d+)\)/,(_,n)=>'(pour '+fmtN(+n*f)+')');
+  const pour=x=>x.replace(/\(pour (\d+)\)/,(_,n)=>'(pour '+Math.max(1,Math.round(+n*f))+')');
   if(!m) return pour(t);
-  let out=fmtN(numOf(m[1])*f); if(m[3]) out+=m[2]+fmtN(numOf(m[3])*f);
-  return pour(out+t.slice(m[0].length));
+  const rest=t.slice(m[0].length), unit=unitOf(rest);
+  const o1=numOf(m[1]), n1=roundQty(o1*f,unit,o1);
+  let out=fmtN(n1), last=n1;
+  if(m[3]){ const o2=numOf(m[3]), n2=roundQty(o2*f,unit,o2); if(n2>n1){ out+=m[2]+fmtN(n2); last=n2; } }
+  /* « 1 œuf » → « 2 œufs » */
+  let r=rest; if(unit==='piece' && o1<=1 && last>1) r=pluralize(rest);
+  return pour(out+r);
 }
 let recScale = 1, recBase = 4, recN = 4, recUnit = 'personnes';
 
