@@ -311,7 +311,8 @@
       "Sers sur du riz, avec de la coriandre et des graines de sésame."
     ],
     "sub": "à servir avec du riz, de la coriandre et du sésame",
-    "id": "r05"
+    "id": "r05",
+    "photo": "photos/r05.webp"
   },
   {
     "chap": 3,
@@ -1158,7 +1159,8 @@
       "Pose-les sur du papier absorbant, puis sers-les chauds avec la sauce au yaourt."
     ],
     "sub": "sauce au yaourt",
-    "id": "r18"
+    "id": "r18",
+    "photo": "photos/r18.webp"
   },
   {
     "chap": 2,
@@ -1421,7 +1423,8 @@
       "Verse le mélange chocolat fondu + huile + pralin et laisse figer avant de manger."
     ],
     "sub": "glaçage chocolat noir et pralin",
-    "id": "r23"
+    "id": "r23",
+    "photo": "photos/r23.webp"
   },
   {
     "chap": 5,
@@ -1490,7 +1493,8 @@
       "Sers bien frais avec des frites de patates douces."
     ],
     "sub": "bar, avocat, tomates, coriandre",
-    "id": "r24"
+    "id": "r24",
+    "photo": "photos/r24.webp"
   },
   {
     "chap": 6,
@@ -1702,7 +1706,8 @@
       "Garnis les baos chauds de porc, de cacahuètes concassées et de coriandre !"
     ],
     "sub": "pain vapeur, porc glacé, cacahuètes, coriandre",
-    "id": "r27"
+    "id": "r27",
+    "photo": "photos/r27.webp"
   },
   {
     "chap": 3,
@@ -1846,7 +1851,8 @@
       "Termine avec un filet d'huile d'olive et du piment d'Espelette."
     ],
     "sub": "pesto sans ail, pickles d'oignons rouges, burrata",
-    "id": "r29"
+    "id": "r29",
+    "photo": "photos/r29.webp"
   },
   {
     "chap": 6,
