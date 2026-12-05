@@ -38,6 +38,7 @@ Pour ajouter ou corriger une recette, on ne touche qu'à `recipes.json`.
 - `saison` : `Printemps`, `Été`, `Automne`, `Hiver` ou `Toutes`
 - `groups` : les ingrédients, par groupe ; `t` est le titre du groupe (vide s'il n'y en a pas)
 - `steps` : une étape par ligne. Une ligne qui commence par `## ` devient un titre de partie
+- `photo` (facultatif) : chemin d'une image dans `photos/`, par ex. `"photos/r46.webp"`
 - `order` : l'ordre d'affichage dans le chapitre
 - `id` : identifiant unique, jamais réutilisé (il sert dans les liens `#recette-r02`)
 - Les quantités en début d'ingrédient (`350 g`, `½`, `2–3`) s'ajustent toutes seules au nombre de portions

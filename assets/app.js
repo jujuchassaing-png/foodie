@@ -202,7 +202,7 @@ function viewRecipe(r){
     : '<p class="pending">Les étapes sont encore à écrire dans le carnet.</p>';
   main.innerHTML = `<div class="in cn${c.n}"><p class="cr"><a href="#sommaire">Sommaire</a> / <a href="#chapitre-${c.n}">${c.rn} · ${esc(c.title)}</a></p>
     <header class="phead"><a class="kick" href="#chapitre-${c.n}">${esc(c.title)}</a><h1 class="disp">${esc(r.name)}</h1>
-      ${r.sub?`<p class="rsub">${esc(r.sub)}</p>`:''}<div class="pills">${pills}</div>
+      ${r.sub?`<p class="rsub">${esc(r.sub)}</p>`:''}${r.photo?`<img class="rphoto" src="${esc((window.PHOTOS||{})[r.photo]||r.photo)}" alt="${esc(r.name)}" loading="lazy">`:''}<div class="pills">${pills}</div>
       <div class="rtools"><button class="pillbtn" id="wake" type="button" aria-pressed="${!!wake}">☀ Mode cuisine</button><button class="pillbtn" type="button" data-act="print">Imprimer</button></div></header>
     <div class="ccols"><aside class="ccard ings"><h2>Ingrédients</h2>
         <div class="scl" role="group" aria-label="Nombre de portions"><span>Pour</span><button type="button" data-pm="-1" aria-label="Moins">−</button><b id="pn">${recN}</b><button type="button" data-pm="1" aria-label="Plus">+</button><span class="pu">${esc(recUnit)}</span></div>
@@ -305,7 +305,7 @@ function viewEdit(r){
   </form></div>`;
 }
 /* même forme et même ordre de champs que recipes.json */
-function strip(r){ return {chap:r.chap,groups:r.groups||[],meta:r.meta||[],name:r.name,note:r.note||'',order:r.order||0,saison:r.saison,steps:r.steps||[],sub:r.sub||'',id:r.id}; }
+function strip(r){ return {chap:r.chap,groups:r.groups||[],meta:r.meta||[],name:r.name,note:r.note||'',order:r.order||0,saison:r.saison,steps:r.steps||[],sub:r.sub||'',id:r.id,...(r.photo?{photo:r.photo}:{})}; }
 function saveRecipe(id){
   const msg=$('edmsg'); const name=$('ed-name').value.trim();
   if(!name){ msg.textContent='Ajoute un titre.'; $('ed-name').focus(); return; }
