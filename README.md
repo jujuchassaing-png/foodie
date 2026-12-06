@@ -45,6 +45,8 @@ Pour ajouter ou corriger une recette, on ne touche qu'à `recipes.json`.
 
 ## Modifier depuis le livre
 
+Les boutons d'édition sont cachés par défaut. Pour les afficher sur un appareil : touche trois fois « eats julaï » en bas de l'accueil (ou ouvre le livre avec `#admin` à la fin de l'adresse). Même geste, ou `#lecture`, pour les recacher.
+
 1. Dans le livre, « + Ajouter une recette » ou « ✎ Modifier cette recette ». Le changement est gardé dans le navigateur.
 2. En bas de l'accueil, « Télécharger recipes.json ».
 3. Remplace `recipes.json` dans le dépôt par ce fichier et committe-le.

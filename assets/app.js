@@ -90,8 +90,10 @@ function fillList(){
   ampFix($('list'));
   $('found').textContent = filtering() ? plural(f.length)+(f.length>1?' trouvées':' trouvée') : '';
 }
+let ADMIN=false; try{ ADMIN = localStorage.getItem('julai-admin')==='1'; }catch(e){}
 function footer(){
   const n = Object.keys(LOCAL.edits).length + LOCAL.deleted.length;
+  if(!ADMIN) return `<footer class="foot"><span><span class="sig">eats julaï</span> · ${D.length} recettes</span></footer>`;
   return `<footer class="foot"><span><span class="sig">eats julaï</span> · ${D.length} recettes${n?` · <b>${n} modification${n>1?'s':''} pas encore sur GitHub</b>`:''}</span><span class="acts" id="footacts">
     <button class="pillbtn" type="button" data-act="new">+ Ajouter une recette</button>
     <button class="pillbtn" type="button" data-act="export">Télécharger recipes.json</button>
@@ -209,7 +211,7 @@ function viewRecipe(r){
         ${baseGuess?'<p class="hint" style="margin:0 0 6px">Quantités prévues pour 4 personnes.</p>':''}${ings}<p class="hint">Touche un ingrédient pour le cocher.</p></aside>
       <section class="prep"><h2>Préparation</h2>${steps}${hasLb||!r.steps.length?'':'<p class="hint">Touche une étape quand elle est faite.</p>'}</section></div>
     ${r.note?`<div class="sv"><span class="bd">À savoir</span><p>${lk(esc(r.note))}</p></div>`:''}
-    <div class="editfoot"><button class="editbtn" type="button" data-act="edit" data-id="${esc(r.id)}">✎ Modifier cette recette</button></div>
+    ${ADMIN?`<div class="editfoot"><button class="editbtn" type="button" data-act="edit" data-id="${esc(r.id)}">✎ Modifier cette recette</button></div>`:''}
     <nav class="pager" aria-label="Recettes du chapitre">${prev?`<a href="#recette-${prev.id}"><small>← Précédente</small>${esc(prev.name)}</a>`:''}${next?`<a class="nx" href="#recette-${next.id}"><small>Suivante →</small>${esc(next.name)}</a>`:''}</nav></div>`;
 }
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-pm]'); if(!b) return; e.stopPropagation();
@@ -363,7 +365,9 @@ function ampFix(root){
 }
 let lastKey='';
 function route(){
-  const h=(location.hash||'').replace(/^#/,''); let m,key;
+  let h=(location.hash||'').replace(/^#/,''), m, key;
+  if(h==='admin'||h==='lecture'){ ADMIN = h==='admin'; try{ ADMIN?localStorage.setItem('julai-admin','1'):localStorage.removeItem('julai-admin'); }catch(e){}
+    history.replaceState(null,'',location.pathname+location.search); h=''; setTimeout(()=>toast(ADMIN?'Mode édition activé sur cet appareil.':'Mode lecture.'),50); }
   if(editing){
     const r = editing==='new' ? {} : D.find(x=>x.id===editing);
     if(r){ buildNav(r.ch?r.ch.id:''); viewEdit(r); window.scrollTo(0,0); return; }
@@ -381,6 +385,8 @@ function route(){
 window.addEventListener('hashchange', ()=>{ if(editing && location.hash!==editHash) editing=null; route(); });
 document.addEventListener('input', e=>{ if(e.target.id==='q'){ st.q=e.target.value; fillList(); } });
 document.addEventListener('click', e=>{
+  if(e.target.closest('.foot .sig')){ const t=Date.now(); const c=(e.target._c=(t-(e.target._t||0)<700?(e.target._c||0):0)+1); e.target._t=t;
+    if(c>=3){ e.target._c=0; ADMIN=!ADMIN; try{ ADMIN?localStorage.setItem('julai-admin','1'):localStorage.removeItem('julai-admin'); }catch(x){} route(); toast(ADMIN?'Mode édition activé sur cet appareil.':'Mode lecture.'); } return; }
   const act=e.target.closest('[data-act]');
   if(act){
     const a=act.dataset.act;
