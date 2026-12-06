@@ -426,7 +426,8 @@
       "Cuis-les environ 9 min à 180 °C. Ils doivent sortir un peu sous-cuits : ils finissent de cuire hors du four."
     ],
     "sub": "",
-    "id": "r07"
+    "id": "r07",
+    "photo": "photos/r07.webp"
   },
   {
     "chap": 5,
@@ -772,7 +773,8 @@
       "Sers les boulettes avec le houmous, la salade d'herbes, des pitas et de la semoule !"
     ],
     "sub": "houmous, salade d'herbes, pitas et semoule",
-    "id": "r12"
+    "id": "r12",
+    "photo": "photos/r12.webp"
   },
   {
     "chap": 6,
@@ -900,7 +902,8 @@
       "Ajoute le pesto et les pignons toastés."
     ],
     "sub": "pesto basilic-pignons",
-    "id": "r14"
+    "id": "r14",
+    "photo": "photos/r14.webp"
   },
   {
     "chap": 4,
@@ -1061,7 +1064,8 @@
       "Étale le yaourt dans l'assiette. Dépose les boulettes et la sauce dessus, puis la salade à côté. Finis avec des herbes et un filet d'huile d'olive."
     ],
     "sub": "salade d'orzo, courgettes, fêta et citron confit, yaourt à l'ail",
-    "id": "r16"
+    "id": "r16",
+    "photo": "photos/r16.webp"
   },
   {
     "chap": 7,
@@ -1263,7 +1267,8 @@
       "Laisse prendre au moins 2 h au frais, puis finis avec de la fleur de sel."
     ],
     "sub": "praliné croustillant, sur pâte sablée",
-    "id": "r20"
+    "id": "r20",
+    "photo": "photos/r20.webp"
   },
   {
     "chap": 5,
@@ -1706,8 +1711,7 @@
       "Garnis les baos chauds de porc, de cacahuètes concassées et de coriandre !"
     ],
     "sub": "pain vapeur, porc glacé, cacahuètes, coriandre",
-    "id": "r27",
-    "photo": "photos/r27.webp"
+    "id": "r27"
   },
   {
     "chap": 3,
@@ -2981,5 +2985,202 @@
     ],
     "sub": "moelleux, chocolat noir, congelés avant cuisson",
     "id": "r47"
+  },
+  {
+    "chap": 4,
+    "groups": [
+      {
+        "i": [
+          "8 hauts de cuisse de poulet (avec la peau)",
+          "500 g de tomates cerises",
+          "4 gousses d'ail en chemise",
+          "3 c.à.s d'huile d'olive",
+          "1 c.à.c de paprika",
+          "sel, poivre"
+        ],
+        "t": ""
+      },
+      {
+        "i": [
+          "1 botte de persil plat",
+          "1 échalote",
+          "1 gousse d'ail",
+          "le zeste et le jus de ½ citron",
+          "4 c.à.s d'huile d'olive",
+          "sel"
+        ],
+        "t": "Persillade"
+      },
+      {
+        "i": [
+          "250 g de semoule",
+          "250 ml de bouillon de volaille chaud",
+          "1 noix de beurre"
+        ],
+        "t": "Semoule"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "40 min à 200 °C"
+      ]
+    ],
+    "name": "Poulet aux tomates cerises et persillade",
+    "note": "Recette écrite d'après ta photo : ajuste les quantités à ta façon. Le jus de cuisson, tomates et huile, sert de sauce pour la semoule.",
+    "order": 170,
+    "saison": "Été",
+    "steps": [
+      "## Le poulet",
+      "Préchauffe le four à 200 °C. Sale et poivre le poulet, frotte-le avec le paprika et 2 c.à.s d'huile.",
+      "Dans un plat, mets le poulet côté peau vers le haut, les tomates cerises et l'ail autour. Arrose du reste d'huile.",
+      "Enfourne 35 à 40 minutes, jusqu'à ce que la peau soit dorée et que les tomates éclatent.",
+      "## La persillade",
+      "Hache finement le persil, l'échalote et l'ail. Mélange avec le zeste, le jus de citron, l'huile et une pincée de sel.",
+      "## La semoule",
+      "Verse le bouillon chaud sur la semoule, couvre 5 minutes, puis égrène à la fourchette avec le beurre.",
+      "## Pour servir",
+      "Sers le poulet avec les tomates écrasées dans leur jus, la persillade par-dessus et la semoule à côté."
+    ],
+    "sub": "semoule, jus de cuisson, persil et échalote",
+    "id": "r48",
+    "photo": "photos/r48.webp"
+  },
+  {
+    "chap": 6,
+    "groups": [
+      {
+        "i": [
+          "4 courgettes",
+          "6 gousses d'ail en chemise",
+          "3 c.à.s d'huile d'olive",
+          "sel"
+        ],
+        "t": ""
+      },
+      {
+        "i": [
+          "250 g de ricotta",
+          "2 c.à.s de yaourt grec",
+          "le zeste de ½ citron",
+          "1 c.à.s d'huile d'olive",
+          "1 pincée de piment d'Espelette",
+          "sel"
+        ],
+        "t": "Ricotta fouettée"
+      },
+      {
+        "i": [
+          "2 c.à.s de graines de courge",
+          "2 c.à.s de graines de tournesol",
+          "quelques feuilles de basilic et de menthe",
+          "le jus de ½ citron",
+          "huile d'olive"
+        ],
+        "t": "Pour finir"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "4 personnes"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Cuisson",
+        "25 min à 220 °C"
+      ]
+    ],
+    "name": "Courgettes rôties sur ricotta fouettée",
+    "note": "Recette écrite d'après ta photo : ajuste à ta façon.",
+    "order": 410,
+    "saison": "Été",
+    "steps": [
+      "Préchauffe le four à 220 °C. Coupe les courgettes en bâtonnets épais, mélange-les avec l'ail, l'huile et le sel, et étale-les sur une plaque.",
+      "Rôtis 20 à 25 minutes, jusqu'à ce qu'elles soient dorées.",
+      "Pendant ce temps, fouette la ricotta avec le yaourt, le zeste, l'huile, le piment et le sel. Fais griller les graines à sec dans une poêle.",
+      "Étale la ricotta dans un grand plat. Pose les courgettes et l'ail confit dessus, arrose de jus de citron et d'huile, puis parsème de graines et d'herbes."
+    ],
+    "sub": "ail confit, graines grillées, basilic et menthe",
+    "id": "r49",
+    "photo": "photos/r49.webp"
+  },
+  {
+    "chap": 7,
+    "groups": [
+      {
+        "i": [
+          "50 g de beurre mou",
+          "60 g de cassonade",
+          "60 g de farine"
+        ],
+        "t": "Craquelin"
+      },
+      {
+        "i": [
+          "125 ml d'eau",
+          "125 ml de lait",
+          "110 g de beurre",
+          "1 c.à.c de sucre",
+          "1 pincée de sel",
+          "140 g de farine",
+          "4 œufs"
+        ],
+        "t": "Pâte à choux"
+      },
+      {
+        "i": [
+          "300 ml de crème liquide entière, bien froide",
+          "100 g de mascarpone",
+          "40 g de sucre glace",
+          "1 gousse de vanille"
+        ],
+        "t": "Chantilly vanille"
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "8 gros choux"
+      ],
+      [
+        "Préparation",
+        "40 min"
+      ],
+      [
+        "Cuisson",
+        "35 min à 170 °C"
+      ]
+    ],
+    "name": "Choux craquelin à la chantilly vanille",
+    "note": "Recette écrite d'après ta photo : ajuste à ta façon. N'ouvre pas le four pendant les 25 premières minutes, sinon les choux retombent.",
+    "order": 390,
+    "saison": "Toutes",
+    "steps": [
+      "## Le craquelin",
+      "Mélange le beurre, la cassonade et la farine du bout des doigts. Étale la pâte entre deux feuilles de papier cuisson sur 2 mm, puis mets-la au congélateur.",
+      "## La pâte à choux",
+      "Préchauffe le four à 170 °C. Porte à ébullition l'eau, le lait, le beurre, le sucre et le sel. Hors du feu, verse la farine d'un coup et mélange.",
+      "Remets sur feu doux 1 à 2 minutes en remuant, pour dessécher la pâte. Verse-la dans un saladier et incorpore les œufs un par un : elle doit être lisse et faire un ruban.",
+      "Poche 8 gros choux de 6 cm sur une plaque. Pose dessus un disque de craquelin de la même taille.",
+      "Enfourne 35 minutes, puis laisse refroidir sur une grille.",
+      "## La chantilly",
+      "Fouette la crème froide avec le mascarpone, le sucre glace et les graines de vanille jusqu'à ce qu'elle soit ferme.",
+      "Coupe le chapeau des choux, garnis-les généreusement de chantilly et repose le chapeau."
+    ],
+    "sub": "pâte à choux, craquelin cassonade",
+    "id": "r50",
+    "photo": "photos/r50.webp"
   }
 ]
