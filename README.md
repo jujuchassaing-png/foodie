@@ -34,7 +34,7 @@ Pour ajouter ou corriger une recette, on ne touche qu'à `recipes.json`.
 }
 ```
 
-- `chap` : 1 Dips & sauces · 2 Bases · 3 Entrées · 4 Viandes · 5 Poissons · 6 Légumes, pâtes & autre · 7 Desserts
+- `chap` : 1 Dips & sauces · 2 Bases · 3 Entrées · 4 Viandes · 5 Poissons · 6 Légumes, pâtes & autres · 7 Desserts
 - `saison` : `Printemps`, `Été`, `Automne`, `Hiver` ou `Toutes`
 - `groups` : les ingrédients, par groupe ; `t` est le titre du groupe (vide s'il n'y en a pas)
 - `steps` : une étape par ligne. Une ligne qui commence par `## ` devient un titre de partie

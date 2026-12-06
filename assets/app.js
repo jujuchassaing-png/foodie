@@ -5,7 +5,7 @@
 
 /* ---------- constantes et petits outils ---------- */
 const RN = ['I','II','III','IV','V','VI','VII'];
-const CH = ['Dips & sauces','Bases','Entrées','Viandes','Poissons','Légumes, pâtes & autre','Desserts'].map((title,i)=>({n:i+1,id:'c'+(i+1),rn:RN[i],title}));
+const CH = ['Dips & sauces','Bases','Entrées','Viandes','Poissons','Légumes, pâtes & autres','Desserts'].map((title,i)=>({n:i+1,id:'c'+(i+1),rn:RN[i],title}));
 const SEASONS = ['Printemps','Été','Automne','Hiver'];
 const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const $ = id => document.getElementById(id);
