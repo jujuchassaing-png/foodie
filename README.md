@@ -56,5 +56,5 @@ Les modifications du navigateur s'ajoutent par-dessus `recipes.json` : une recet
 
 ## Ouvrir le livre
 
-- **En ligne** : avec GitHub Pages (Settings → Pages → branche `main`, dossier racine). Sur un dépôt privé, Pages demande un compte payant.
+- **En ligne** : avec GitHub Pages (Settings → Pages → branche `main`, dossier racine), à l'adresse https://jujuchassaing-png.github.io/foodie/. Sur un dépôt privé, Pages demande un compte payant.
 - **Sur l'ordinateur** : en double-cliquant sur `index.html`, le navigateur refuse de lire `recipes.json` tout seul ; le livre propose alors de le choisir. Pour éviter ça, lance un petit serveur dans le dossier : `python3 -m http.server`, puis ouvre http://localhost:8000.
