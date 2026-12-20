@@ -39,16 +39,18 @@ Pour ajouter ou corriger une recette, on ne touche qu'à `recipes.json`.
 - `groups` : les ingrédients, par groupe ; `t` est le titre du groupe (vide s'il n'y en a pas)
 - `steps` : une étape par ligne. Une ligne qui commence par `## ` devient un titre de partie
 - `photo` (facultatif) : chemin d'une image dans `photos/`, par ex. `"photos/r46.webp"`
+- `une` (facultatif) : `true` pour forcer la recette à la une. Sans ça, la une est la recette la plus récente (la dernière du fichier) qui est de saison
 - `order` : l'ordre d'affichage dans le chapitre
 - `id` : identifiant unique, jamais réutilisé (il sert dans les liens `#recette-r02`)
+- Le temps affiché partout est le total de toutes les durées de `meta` (préparation, repos, cuisson…), arrondi : 15, 30, 45 min, 1 h, 1 h 30… 1 nuit
 - Les quantités en début d'ingrédient (`350 g`, `½`, `2–3`) s'ajustent toutes seules au nombre de portions
 
 ## Modifier depuis le livre
 
-Les boutons d'édition sont cachés par défaut. Pour les afficher sur un appareil : touche trois fois « eats julaï » en bas de l'accueil (ou ouvre le livre avec `#admin` à la fin de l'adresse). Même geste, ou `#lecture`, pour les recacher.
+Les boutons d'édition sont cachés par défaut. Pour les afficher sur un appareil : touche trois fois « eats julaï » en bas de n'importe quelle page (ou ouvre le livre avec `#admin` à la fin de l'adresse). Même geste, ou `#lecture`, pour les recacher.
 
-1. Dans le livre, « + Ajouter une recette » ou « ✎ Modifier cette recette ». Le changement est gardé dans le navigateur.
-2. En bas de l'accueil, « Télécharger recipes.json ».
+1. Dans le livre, « + Ajouter une recette » ou « Modifier cette recette ». Le changement est gardé dans le navigateur.
+2. En bas de page, « Télécharger recipes.json ».
 3. Remplace `recipes.json` dans le dépôt par ce fichier et committe-le.
 4. Une fois sur GitHub, « Annuler mes modifications » remet le navigateur à zéro.
 
