@@ -88,6 +88,15 @@ header.top .mx{display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap;min-
 .lead .il li.more{color:var(--mut);border-bottom:0}
 .lead .ilh{font-weight:700;font-size:14px;margin:0 0 8px}
 
+/* vignettes photo de l'accueil */
+.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px;border-top:1px solid var(--ink);padding-top:18px}
+.pics a{text-decoration:none;display:flex;flex-direction:column;gap:4px}
+.pics .ph{display:block;aspect-ratio:1/1;overflow:hidden;background:var(--pale);margin-bottom:6px}
+.pics b{font-weight:750;font-size:17px;line-height:1.2;letter-spacing:-.01em;justify-self:start}
+.pics a:hover b{box-shadow:inset 0 -3px var(--y)}
+.pics small{font-size:14px;color:var(--mut)}
+@media(max-width:820px){.pics{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.pics b{font-size:16px}}
+
 /* ---------- sommaire ---------- */
 .toc{margin-top:28px}
 .toc a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:16px;text-decoration:none;padding:18px 0;border-bottom:1px solid var(--ink)}

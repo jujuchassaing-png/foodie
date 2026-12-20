@@ -118,6 +118,8 @@ function viewHome(){
   const ings = u ? u.groups.flatMap(g=>g.i||[]) : [];
   const latest = NEWEST.filter(r=>r!==u).slice(0,6);
   const info = u ? [timeOf(u), sl(u)].filter(Boolean).join(' · ') : '';
+  /* les photos : d'abord ce qui est de saison, les plus récentes en premier */
+  const pics = NEWEST.filter(r=>r!==u && r.photo).sort((a,b)=>inSeason(b)-inSeason(a)).slice(0,8);
   main.innerHTML = `<section class="intro"><p>Un carnet de cuisine sur la vie qui va bien, les légumes du marché et les tablées à la campagne qui finissent tard.</p></section>
     ${u?`<a class="lead${ph?'':' np'}" href="#recette-${u.id}">
       ${ph?`<div class="ph"><img src="${esc(ph)}" alt="${esc(u.name)}" width="1000" height="1000"></div>`:''}
@@ -127,6 +129,7 @@ function viewHome(){
     </a>`:''}
     <div class="sh"><h2>Derniers ajouts</h2><a href="#sommaire">Tout le sommaire</a></div>
     ${twoCols(latest)}
+    ${pics.length?`<div class="sh"><h2>En photos</h2></div><div class="pics">${pics.map(r=>`<a href="#recette-${r.id}"><span class="ph"><img src="${esc(photoOf(r))}" alt="" loading="lazy" width="1000" height="1000"></span><b>${esc(short(r.name))}</b><small>${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</small></a>`).join('')}</div>`:''}
     <div class="sh"><h2>De saison</h2><a href="#saisons">Le calendrier</a></div>
     <div class="seg" role="group" aria-label="Saison">${SEASONS.concat(['Toutes']).map(s=>`<button type="button" data-season="${s}" aria-pressed="${st.season===s}">${s==='Toutes'?'Toute l\'année':s}</button>`).join('')}</div>
     <div id="sl">${twoCols(D.filter(r=>r.saison===st.season))}</div>${footer()}`;

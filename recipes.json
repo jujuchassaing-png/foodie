@@ -311,7 +311,8 @@
       "Sers sur du riz, avec de la coriandre et des graines de sésame."
     ],
     "sub": "à servir avec du riz, de la coriandre et du sésame",
-    "id": "r05"
+    "id": "r05",
+    "photo": "photos/r05.webp"
   },
   {
     "chap": 3,
@@ -383,7 +384,8 @@
       "Dresse le chou, le potimarron et les pois chiches, puis nappe de sauce tahini et parsème de persil."
     ],
     "sub": "chou rouge, pois chiches croustillants, sauce tahini",
-    "id": "r06"
+    "id": "r06",
+    "photo": "photos/r06.webp"
   },
   {
     "chap": 7,
@@ -425,7 +427,8 @@
       "Cuis-les environ 9 min à 180 °C. Ils doivent sortir un peu sous-cuits : ils finissent de cuire hors du four."
     ],
     "sub": "",
-    "id": "r07"
+    "id": "r07",
+    "photo": "photos/r07.webp"
   },
   {
     "chap": 5,
@@ -771,7 +774,8 @@
       "Sers les boulettes avec le houmous, la salade d'herbes, des pitas et de la semoule !"
     ],
     "sub": "houmous, salade d'herbes, pitas et semoule",
-    "id": "r12"
+    "id": "r12",
+    "photo": "photos/r12.webp"
   },
   {
     "chap": 6,
@@ -899,7 +903,8 @@
       "Ajoute le pesto et les pignons toastés."
     ],
     "sub": "pesto basilic-pignons",
-    "id": "r14"
+    "id": "r14",
+    "photo": "photos/r14.webp"
   },
   {
     "chap": 4,
@@ -1060,7 +1065,8 @@
       "Étale le yaourt dans l'assiette. Dépose les boulettes et la sauce dessus, puis la salade à côté. Finis avec des herbes et un filet d'huile d'olive."
     ],
     "sub": "salade d'orzo, courgettes, fêta et citron confit, yaourt à l'ail",
-    "id": "r16"
+    "id": "r16",
+    "photo": "photos/r16.webp"
   },
   {
     "chap": 7,
@@ -1158,7 +1164,8 @@
       "Pose-les sur du papier absorbant, puis sers-les chauds avec la sauce au yaourt."
     ],
     "sub": "sauce au yaourt",
-    "id": "r18"
+    "id": "r18",
+    "photo": "photos/r18.webp"
   },
   {
     "chap": 2,
@@ -1196,7 +1203,8 @@
       "Etaler et cuire à blanc ou avec des fruits pendant environ 20-25 min à 180 dégrés."
     ],
     "sub": "pour toutes les tartes sucrées ou pour des petits sablés",
-    "id": "r19"
+    "id": "r19",
+    "photo": "photos/r19.webp"
   },
   {
     "chap": 7,
@@ -1422,7 +1430,8 @@
       "Verse le mélange chocolat fondu + huile + pralin et laisse figer avant de manger."
     ],
     "sub": "glaçage chocolat noir et pralin",
-    "id": "r23"
+    "id": "r23",
+    "photo": "photos/r23.webp"
   },
   {
     "chap": 5,
@@ -1491,7 +1500,8 @@
       "Sers bien frais avec des frites de patates douces."
     ],
     "sub": "bar, avocat, tomates, coriandre",
-    "id": "r24"
+    "id": "r24",
+    "photo": "photos/r24.webp"
   },
   {
     "chap": 6,
@@ -1847,7 +1857,8 @@
       "Termine avec un filet d'huile d'olive et du piment d'Espelette."
     ],
     "sub": "pesto sans ail, pickles d'oignons rouges, burrata",
-    "id": "r29"
+    "id": "r29",
+    "photo": "photos/r29.webp"
   },
   {
     "chap": 6,
@@ -1927,7 +1938,8 @@
       "Termine avec les radis en lamelles, les herbes, les amandes torréfiées ciselées, un peu de zeste de citron, une pincée de sumac et un filet d'huile d'olive."
     ],
     "sub": "yaourt citronné, sauce tahini, amandes, herbes",
-    "id": "r30"
+    "id": "r30",
+    "photo": "photos/r30.webp"
   },
   {
     "chap": 4,
@@ -2915,7 +2927,8 @@
       "Termine avec le zeste de citron vert, les graines de sésame, de la coriandre et un peu de piment si tu aimes."
     ],
     "sub": "soja, gingembre, citron vert, brocoli, sésame",
-    "id": "r46"
+    "id": "r46",
+    "photo": "photos/r46.webp"
   },
   {
     "chap": 7,
@@ -3041,7 +3054,8 @@
       "Sers le poulet avec les tomates écrasées dans leur jus, la persillade par-dessus et la semoule à côté."
     ],
     "sub": "semoule, jus de cuisson, persil et échalote",
-    "id": "r48"
+    "id": "r48",
+    "photo": "photos/r48.webp"
   },
   {
     "chap": 6,
@@ -3102,7 +3116,8 @@
       "Étale la ricotta dans un grand plat. Pose les courgettes et l'ail confit dessus, arrose de jus de citron et d'huile, puis parsème de graines et d'herbes."
     ],
     "sub": "ail confit, graines grillées, basilic et menthe",
-    "id": "r49"
+    "id": "r49",
+    "photo": "photos/r49.webp"
   },
   {
     "chap": 7,
@@ -3168,6 +3183,7 @@
       "Coupe le chapeau des choux, garnis-les généreusement de chantilly et repose le chapeau."
     ],
     "sub": "pâte à choux, craquelin cassonade",
-    "id": "r50"
+    "id": "r50",
+    "photo": "photos/r50.webp"
   }
 ]
