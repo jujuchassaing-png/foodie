@@ -248,7 +248,8 @@ function viewRecipe(r){
   const parts = []; r.steps.forEach(s=>{ if(/^##\s*/.test(s)) parts.push({t:s.replace(/^##\s*/,''),l:[]}); else { if(!parts.length) parts.push({t:'',l:[]}); parts[parts.length-1].l.push(s); } });
   const steps = r.steps.length ? parts.map(p=>`${p.t?`<h4>${esc(p.t)}</h4>`:''}${p.l.length?`<ol>${p.l.map(s=>`<li>${lk(esc(s))}</li>`).join('')}</ol>`:''}`).join('')
     : '<p class="pending">Les étapes sont encore à écrire dans le carnet.</p>';
-  main.innerHTML = `${crumb('<a href="#sommaire">Sommaire</a>',`<a href="#chapitre-${c.n}">${esc(c.title)}</a>`)}
+  main.innerHTML = `<div class="rtop">${crumb('<a href="#sommaire">Sommaire</a>',`<a href="#chapitre-${c.n}">${esc(c.title)}</a>`)}
+    <div class="pn">${prev?`<a href="#recette-${prev.id}">← ${esc(short(prev.name))}</a>`:'<span></span>'}${next?`<a href="#recette-${next.id}">${esc(short(next.name))} →</a>`:''}</div></div>
     <div class="ft"><h1 class="big">${esc(r.name)}</h1>${r.sub?`<p class="sub">${esc(r.sub)}</p>`:''}</div>
     <div class="fm"><div><small>Temps</small><b>${esc(timeOf(r)||'—')}</b></div><div><small>Saison</small><b>${esc(sl(r))}</b></div><div><small>Pour</small><b>${esc(recBase+' '+recUnit)}</b></div>
       <div class="rt"><button class="tb" id="wake" type="button" aria-pressed="${!!wake}">Mode cuisine</button><button class="tb" type="button" data-act="print">Imprimer</button></div></div>
@@ -258,7 +259,7 @@ function viewRecipe(r){
         ${baseGuess?'<p class="hint" style="margin:0 0 6px">Quantités prévues pour 4 personnes.</p>':''}${ings}<p class="hint">Touche un ingrédient pour le cocher.</p></div>
       <div class="st"><h3 class="t">Préparation</h3>${steps}${r.note?`<p class="note"><b>À savoir</b>${lk(esc(r.note))}</p>`:''}</div></div>
     ${ADMIN?`<div class="editfoot"><button class="btn" type="button" data-act="edit" data-id="${esc(r.id)}">Modifier cette recette</button></div>`:''}
-    <div class="pn">${prev?`<a href="#recette-${prev.id}">← ${esc(short(prev.name))}</a>`:'<span></span>'}${next?`<a href="#recette-${next.id}">${esc(short(next.name))} →</a>`:''}</div>${footer()}`;
+${footer()}`;
 }
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-pm]'); if(!b) return; e.stopPropagation();
   recN=Math.min(99,Math.max(1,recN+(+b.dataset.pm))); recScale=recN/recBase;
