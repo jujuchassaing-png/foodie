@@ -1271,7 +1271,8 @@
     ],
     "sub": "praliné croustillant, sur pâte sablée",
     "id": "r20",
-    "photo": "photos/r20.webp"
+    "photo": "photos/r20.webp",
+    "une": true
   },
   {
     "chap": 5,

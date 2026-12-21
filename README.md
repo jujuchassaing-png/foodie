@@ -39,7 +39,9 @@ Pour ajouter ou corriger une recette, on ne touche qu'à `recipes.json`.
 - `groups` : les ingrédients, par groupe ; `t` est le titre du groupe (vide s'il n'y en a pas)
 - `steps` : une étape par ligne. Une ligne qui commence par `## ` devient un titre de partie
 - `photo` (facultatif) : chemin d'une image dans `photos/`, par ex. `"photos/r46.webp"`
-- `une` (facultatif) : `true` pour forcer la recette à la une. Sans ça, la une est la recette la plus récente (la dernière du fichier) qui est de saison
+- `une` (facultatif) : `true` pour mettre la recette à la une. Si plusieurs recettes l'ont, c'est la plus récente qui gagne (une nouvelle recette créée dans le livre est cochée « à la une » d'office). Sans aucune, la une est la recette la plus récente de saison qui a une photo
+- `date` (facultatif) : date de publication, `"2026-12-21"`. Affichée à la une et sur la fiche (« Publiée le 21 décembre 2026 »)
+- `mot` (facultatif) : ton petit commentaire sur la recette, affiché dans un encadré « Mon mot » à la une et sur la fiche
 - `order` : l'ordre d'affichage dans le chapitre
 - `id` : identifiant unique, jamais réutilisé (il sert dans les liens `#recette-r02`)
 - Le temps affiché partout est le total de toutes les durées de `meta` (préparation, repos, cuisson…), arrondi : 15, 30, 45 min, 1 h, 1 h 30… 1 nuit
@@ -64,5 +66,5 @@ Les modifications du navigateur s'ajoutent par-dessus `recipes.json` : une recet
 ## Mise à jour visible tout de suite
 
 Les navigateurs gardent les fichiers en mémoire une dizaine de minutes. Après un changement de
-style, de script, de logo ou de photo, change le numéro `20261221e` partout dans `index.html`
+style, de script, de logo ou de photo, change le numéro `20261221h` partout dans `index.html`
 (par exemple `20261222a`) : tout le monde recharge alors la nouvelle version.
