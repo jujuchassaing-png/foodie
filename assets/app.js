@@ -89,7 +89,7 @@ const today = () => { const t=new Date(); return t.getFullYear()+'-'+String(t.ge
 const motBox = r => r.mot ? `<div class="mot"><b>Mon mot</b>${esc(r.mot).replace(/\n/g,'<br>')}</div>` : '';
 const pubLine = r => r.date ? `<p class="pub">Publiée le ${esc(fdate(r.date))}</p>` : '';
 
-const st = {q:'', season:NOW_SEASON, feed:8};
+const st = {q:'', season:NOW_SEASON, feed:10, grp:'tout'};
 const done = new Set();
 const main = $('main');
 
@@ -100,14 +100,10 @@ const GROUPS = {sale:{t:'Salé',ch:[1,2,3,4,5,6]}, sucre:{t:'Sucré',ch:[7]}};
 function buildNav(active){
   const k=$('kick'); if(k) k.textContent = `${NOW_SEASON} · ${plural(D.length)}`;
   const dl=$('dateline'); if(dl) dl.textContent = fdate(today());
-  /* trois onglets ; « Recettes » ouvre un menu déroulant (salé, sucré, chapitres) */
-  const cur = id => active===id?'aria-current="page"':'';
-  $('nav').innerHTML = `<a href="#accueil" ${cur('pub')}>Publications</a><button class="dd" type="button" aria-expanded="false" aria-controls="ddp" ${cur('rec')}>Recettes <i aria-hidden="true"></i></button><a href="#guide" ${cur('tips')}>Tips</a>`;
-  const col = g => `<div><a class="ddh" href="#${g}">${GROUPS[g].t}</a>${GROUPS[g].ch.map(n=>CH[n-1]).map(c=>`<a href="#chapitre-${c.n}">${esc(c.short)} <small>${D.filter(r=>r.ch===c).length}</small></a>`).join('')}</div>`;
-  $('ddp').innerHTML = `<div class="mx">${col('sale')}${col('sucre')}<div><a class="ddh" href="#recettes">Toutes les recettes</a><a href="#recettes">Les chapitres illustrés</a><a href="#sommaire-liste">Le sommaire</a></div></div>`;
-  setDD(false);
+  /* quatre onglets : l'accueil, les publications (le fil), les recettes (le livre), les tips */
+  const T=[['home','#accueil','Accueil'],['pub','#publications','Publications'],['rec','#recettes','Recettes'],['tips','#guide','Tips']];
+  $('nav').innerHTML = T.map(([id,h,t])=>`<a href="${h}" ${active===id?'aria-current="page"':''}>${t}</a>`).join('');
 }
-function setDD(on){ const p=$('ddp'), b=document.querySelector('#nav .dd'); if(!p) return; p.hidden=!on; if(b) b.setAttribute('aria-expanded',on); }
 /* une ligne de liste : nom, sous-titre, et toujours les deux mêmes infos à droite */
 const row = r => `<a href="#recette-${r.id}"><b>${esc(short(r.name))}</b><span class="tm">${esc(timeOf(r)||'—')}</span><span class="ss">${esc(sl(r))}</span>${r.sub?`<em>${esc(r.sub)}</em>`:''}</a>`;
 const list = l => l.length ? `<div class="list">${l.map(row).join('')}</div>` : '<p class="empty">Rien pour l\'instant.</p>';
@@ -117,7 +113,7 @@ const crumb = (...p) => `<p class="crumb"><a href="#accueil">Accueil</a>${p.map(
 let ADMIN=false; try{ ADMIN = localStorage.getItem('julai-admin')==='1'; }catch(e){}
 function footer(){
   const n = Object.keys(LOCAL.edits).length + LOCAL.deleted.length;
-  const links = `<span class="links"><a href="#accueil">Publications</a><a href="#recettes">Recettes</a><a href="#guide">Tips</a></span>`;
+  const links = `<span class="links"><a href="#publications">Publications</a><a href="#recettes">Recettes</a><a href="#guide">Tips</a></span>`;
   if(!ADMIN) return `<footer class="foot"><span><span class="sig">eats julaï</span> · ${plural(D.length)}</span>${links}</footer>`;
   return `<footer class="foot"><span><span class="sig">eats julaï</span> · ${plural(D.length)}${n?` · <b>${n} modification${n>1?'s':''} pas encore sur GitHub</b>`:''}</span>${links}<span class="acts" id="footacts">
     <button class="pillbtn" type="button" data-act="new">+ Ajouter une recette</button>
@@ -157,32 +153,44 @@ livre:`<path d="M18 52c32-12 62-10 82 6 20-16 50-18 82-6v92c-32-10-62-8-82 8-20-
 const ARTK = ['dips','eggs','radis','viande','poisson','legumes','desserts'];
 const BOX = [['#1e3a8a','#fff'],['#ffd23f','#1e3a8a'],['#2a6fdb','#fff']];
 const art = k => `<svg viewBox="0 0 200 165" aria-hidden="true"><g filter="url(#rough)">${ART[k]}</g></svg>`;
-const chBoxes = () => `<div class="chs">${CH.map((c,i)=>{ const [b,f]=BOX[i%3]; return `<a href="#chapitre-${c.n}" style="--bgc:${b};--fg:${f}"><b>${esc(c.short)}</b><small>${plural(D.filter(r=>r.ch===c).length)}</small>${art(ARTK[i])}</a>`; }).join('')}<a href="#sommaire-liste" style="--bgc:#1f1e1c;--fg:#fff"><b>Sommaire</b><small>${plural(D.length)}</small>${art('livre')}</a></div>`;
+const chBoxes = () => `<div class="chs">${CH.map((c,i)=>{ const [b,f]=BOX[i%3]; return `<a href="#chapitre-${c.n}" style="--bgc:${b};--fg:${f}"><b>${esc(c.short)}</b><small>${plural(D.filter(r=>r.ch===c).length)}</small>${art(ARTK[i])}</a>`; }).join('')}<a href="#recettes" style="--bgc:#1f1e1c;--fg:#fff"><b>Toutes les recettes</b><small>${plural(D.length)}</small>${art('livre')}</a></div>`;
 
 /* ---------- accueil : les publications, la plus récente à la une ---------- */
 const post = r => { const ph=photoOf(r); const top=[r.date?fdate(r.date):'', r.ch.short].filter(Boolean).join(' · ');
   return `<a class="post" href="#publication-${r.id}"><div class="pt"><p class="pd">${esc(top)}</p><h3>${esc(r.name)}</h3>${r.sub?`<p class="ps">${esc(r.sub)}</p>`:''}${r.mot?`<p class="pm">« ${esc(r.mot)} »</p>`:''}<p class="pi">${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</p></div>${ph?`<span class="pp fr"><img src="${esc(ph)}" alt="" loading="lazy"></span>`:''}</a>`; };
-function viewHome(){
-  const u = une(), ph = u && photoOf(u);
-  const feed = NEWEST.filter(r=>r!==u), shown = feed.slice(0, st.feed);
-  const info = u ? [timeOf(u), sl(u)].filter(Boolean).join(' · ') : '';
-  main.innerHTML = `<h1 class="sr">eats julaï : les publications</h1>
-    ${u?`<a class="lead${ph?'':' np'}" href="#publication-${u.id}">
+const uneBlock = u => { if(!u) return ''; const ph=photoOf(u), info=[timeOf(u), sl(u)].filter(Boolean).join(' · ');
+  return `<a class="lead${ph?'':' np'}" href="#publication-${u.id}">
       ${ph?`<div class="ph fr"><img src="${esc(ph)}" alt="${esc(u.name)}"></div>`:''}
       <div class="tx"><p class="k"><span>À la une</span> · ${esc(u.ch.short)}</p><h2><span>${esc(u.name)}</span></h2>
         ${u.sub?`<p class="sub">${esc(u.sub)}</p>`:''}<p class="meta">${esc(info)}${u.date?` · publiée le ${esc(fdate(u.date))}`:''}</p>${motBox(u)}<p class="go"><span>Lire la publication</span> →</p></div>
-    </a>`:''}
-    <div class="sh"><h2>Dernières publications</h2><a href="#recettes">Toutes les recettes</a></div>
-    <div class="feed">${shown.map(post).join('')}</div>
-    ${feed.length>shown.length?`<p class="morep"><button class="btn" type="button" data-act="more">Publications plus anciennes</button></p>`:''}
+    </a>`; };
+
+/* accueil : la une, les trois dernières publications, les chapitres illustrés, les tips */
+function viewHome(){
+  const u = une(), feed = NEWEST.filter(r=>r!==u).slice(0,3);
+  main.innerHTML = `<h1 class="sr">eats julaï</h1>${uneBlock(u)}
+    <div class="sh"><h2>Dernières publications</h2><a href="#publications">Toutes les publications</a></div>
+    <div class="feed">${feed.map(post).join('')}</div>
+    <div class="sh"><h2>Les chapitres</h2><a href="#recettes">Toutes les recettes</a></div>
+    ${chBoxes()}
+    <div class="sh"><h2>Tips</h2><a href="#guide">Tous les tips</a></div>
+    <div class="extra"><a href="#saisons">Le calendrier des saisons</a><a href="#guide">Cuisson des viandes et des poissons</a><a href="#guide">Frigo & placard</a></div>
     ${footer()}`;
+}
+
+/* publications : le fil complet, la plus récente en premier */
+function viewPublications(){
+  const shown = NEWEST.slice(0, st.feed);
+  main.innerHTML = `<h1 class="big" style="margin-top:28px">Publications</h1><p class="lede">Les recettes au fil de l'eau, avec ce que j'en dis.</p>
+    <div class="feed" style="margin-top:24px">${shown.map(post).join('')}</div>
+    ${NEWEST.length>shown.length?`<p class="morep"><button class="btn" type="button" data-act="more">Publications plus anciennes</button></p>`:''}${footer()}`;
 }
 
 /* ---------- une publication : mon mot, la photo, puis le lien vers la recette seule ---------- */
 function viewPost(r){
   const ph=photoOf(r), i=NEWEST.indexOf(r), newer=NEWEST[i-1], older=NEWEST[i+1];
   const top=[r.date?'Publiée le '+fdate(r.date):'', r.ch.short].filter(Boolean).join(' · ');
-  main.innerHTML = `<div class="rtop">${crumb('<a href="#accueil">Publications</a>')}
+  main.innerHTML = `<div class="rtop">${crumb('<a href="#publications">Publications</a>')}
     <div class="pn">${newer?`<a href="#publication-${newer.id}">← Plus récente</a>`:'<span></span>'}${older?`<a href="#publication-${older.id}">Plus ancienne →</a>`:''}</div></div>
     <article class="pub-a">
       <p class="pd">${esc(top)}</p><h1 class="big">${esc(r.name)}</h1>${r.sub?`<p class="sub">${esc(r.sub)}</p>`:''}
@@ -192,22 +200,15 @@ function viewPost(r){
     </article>${footer()}`;
 }
 
-/* ---------- recettes : les chapitres illustrés, puis le sommaire complet ---------- */
+/* ---------- recettes : le livre. Filtre tout / salé / sucré, puis chaque chapitre et ses recettes ---------- */
 function viewRecettes(){
-  main.innerHTML = `<h1 class="big" style="margin-top:28px">Les recettes</h1><p class="lede">${plural(D.length)}, rangées par chapitre.</p>
-    ${chBoxes()}
-    <div class="sh" id="sommaire-liste"><h2>Sommaire</h2></div>
-    <div class="toc">${CH.map(c=>{ const l=D.filter(r=>r.ch===c); return `<a href="#chapitre-${c.n}"><b>${esc(c.title)}</b><span>${plural(l.length)}</span><small>${esc(l.slice(0,4).map(r=>short(r.name)).join(' · '))}${l.length>4?' …':''}</small></a>`; }).join('')}</div>
-    <div class="extra"><a href="#guide">Tips : cuissons, saisons, gestes, placard</a></div>${footer()}`;
-}
-
-/* ---------- salé / sucré : les chapitres du groupe, recette par recette ---------- */
-function viewGroup(g){
-  const G=GROUPS[g], cs=G.ch.map(n=>CH[n-1]), n=cs.reduce((t,c)=>t+D.filter(r=>r.ch===c).length,0);
-  main.innerHTML = `${crumb('<a href="#recettes">Recettes</a>')}
-    <div class="chh"><h1 class="big">${G.t}</h1><p class="lede">${plural(n)}</p></div>
-    ${cs.map(c=>`<div class="sh"><h2>${esc(c.title)}</h2><a href="#chapitre-${c.n}">Le chapitre</a></div>${list(D.filter(r=>r.ch===c))}`).join('')}
-    <div class="pn">${g==='sucre'?'<a href="#sale">← Salé</a>':'<span></span>'}${g==='sale'?'<a href="#sucre">Sucré →</a>':''}</div>${footer()}`;
+  const g = st.grp, cs = g==='tout' ? CH : GROUPS[g].ch.map(n=>CH[n-1]);
+  const n = cs.reduce((t,c)=>t+D.filter(r=>r.ch===c).length,0);
+  main.innerHTML = `<h1 class="big" style="margin-top:28px">Recettes</h1><p class="lede">${plural(n)}${g==='tout'?', rangées par chapitre':''}.</p>
+    <div class="seg" role="group" aria-label="Filtrer" style="margin-top:20px">${[['tout','Tout'],['sale','Salé'],['sucre','Sucré']].map(([k,t])=>`<button type="button" data-grp="${k}" aria-pressed="${g===k}">${t}</button>`).join('')}</div>
+    <div class="jump">${cs.map(c=>`<button type="button" data-go="ch-${c.n}">${esc(c.short)}</button>`).join('')}</div>
+    ${cs.map(c=>{ const l=D.filter(r=>r.ch===c); return `<section id="ch-${c.n}"><div class="sh"><h2>${esc(c.title)}</h2><a href="#chapitre-${c.n}">${plural(l.length)}</a></div>${list(l)}</section>`; }).join('')}
+    ${footer()}`;
 }
 
 /* ---------- chapitre ---------- */
@@ -476,27 +477,25 @@ function route(){
   if(pst){ key=h; buildNav('pub'); viewPost(pst); document.title=pst.name+' · eats julaï'; if(key!==lastKey){ window.scrollTo(0,0); lastKey=key; } return; }
   const rec = (m=h.match(/^(?:recette-)?(r[A-Za-z0-9_-]+)$/)) && D.find(x=>x.id===m[1]);
   if(rec){ key=h; buildNav('rec'); viewRecipe(rec); document.title = rec.name+' · eats julaï'; }
-  else if(h==='recettes'||h==='sommaire'){ key='recettes'; buildNav('rec'); viewRecettes(); document.title='Recettes · eats julaï'; }
-  else if(GROUPS[h]){ key=h; buildNav('rec'); viewGroup(h); document.title=GROUPS[h].t+' · eats julaï'; }
-  else if(h==='sommaire-liste'){ key='recettes'; buildNav('rec'); viewRecettes(); document.title='Recettes · eats julaï'; requestAnimationFrame(()=>$('sommaire-liste').scrollIntoView()); return; }
+  else if(h==='recettes'||h==='sommaire'){ st.grp='tout'; key='recettes'; buildNav('rec'); viewRecettes(); document.title='Recettes · eats julaï'; }
+  else if(GROUPS[h]){ st.grp=h; key='recettes'; buildNav('rec'); viewRecettes(); document.title='Recettes · eats julaï'; }
+  else if(h==='publications'){ key=h; buildNav('pub'); viewPublications(); document.title='Publications · eats julaï'; }
   else if(h==='saisons'){ key=h; buildNav('tips'); viewSeasons(); document.title='Saisons · eats julaï'; }
   else if(h==='guide'){ key=h; buildNav('tips'); viewGuide(); document.title='Tips · eats julaï'; }
   else if((m=h.match(/^chapitre-([1-7])$/))){ const c=CH[+m[1]-1]; key=h; buildNav('rec'); viewChapter(c); document.title=c.title+' · eats julaï'; }
-  else { key='home'; buildNav('pub'); viewHome(); document.title='eats julaï · carnet de cuisine'; }
+  else { key='home'; buildNav('home'); viewHome(); document.title='eats julaï · carnet de cuisine'; }
   if(key!==lastKey){ window.scrollTo(0,0); lastKey=key; }
 }
 window.addEventListener('hashchange', ()=>{ if(editing && location.hash!==editHash) editing=null; if(st.q){ st.q=''; $('q').value=''; } route(); });
 $('q').addEventListener('input', e=>{ st.q=e.target.value; route(); });
 $('q').addEventListener('keydown', e=>{ if(e.key==='Escape'){ e.target.value=''; st.q=''; route(); } });
 document.addEventListener('click', e=>{
-  if(e.target.closest('#nav .dd')){ if(matchMedia('(hover:hover)').matches){ setDD(false); location.hash='recettes'; } else setDD($('ddp').hidden); return; }
-  if(!e.target.closest('#ddp')) setDD(false);
   if(e.target.closest('.foot .sig')){ const t=Date.now(); const c=(e.target._c=(t-(e.target._t||0)<700?(e.target._c||0):0)+1); e.target._t=t;
     if(c>=3){ e.target._c=0; ADMIN=!ADMIN; try{ ADMIN?localStorage.setItem('julai-admin','1'):localStorage.removeItem('julai-admin'); }catch(x){} route(); toast(ADMIN?'Mode édition activé sur cet appareil.':'Mode lecture.'); } return; }
   const act=e.target.closest('[data-act]');
   if(act){
     const a=act.dataset.act;
-    if(a==='more'){ st.feed+=8; viewHome(); }
+    if(a==='more'){ st.feed+=10; viewPublications(); }
     else if(a==='new'){ editing='new'; editHash=location.hash; route(); }
     else if(a==='edit'){ editing=act.dataset.id; editHash=location.hash; route(); }
     else if(a==='cancel'){ editing=null; route(); }
@@ -517,17 +516,13 @@ document.addEventListener('click', e=>{
     else if(a==='loadfile'){ readJsonFile(arr=>{ BASE=arr; prep(); route(); }); }
     return;
   }
+  const gb=e.target.closest('[data-grp]'); if(gb){ st.grp=gb.dataset.grp; viewRecettes(); return; }
   if(e.target.closest('#wake')){ const b=$('wake'); const on=!wake; b.dataset.want=on?'1':'0'; setWake(on); return; }
   const li=e.target.closest('.st li'); if(li && !e.target.closest('a')){ li.classList.toggle('done'); return; }
   const ing=e.target.closest('.ing');
   if(ing){ const k=ing.dataset.k, on=!done.has(k); on?done.add(k):done.delete(k); ing.setAttribute('aria-pressed',on); return; }
 });
 document.addEventListener('submit', e=>e.preventDefault());
-document.addEventListener('keydown', e=>{ if(e.key==='Escape') setDD(false); });
-/* à la souris, le menu s'ouvre au survol */
-if(matchMedia('(hover:hover)').matches){ let t; const bar=document.querySelector('.bar');
-  bar.addEventListener('mouseover',e=>{ if(e.target.closest('#nav .dd')||e.target.closest('#ddp')){ clearTimeout(t); setDD(true); } });
-  bar.addEventListener('mouseleave',()=>{ t=setTimeout(()=>setDD(false),180); }); }
 
 /* ---------- démarrage : lecture de recipes.json ---------- */
 async function boot(){

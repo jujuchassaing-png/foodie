@@ -66,13 +66,14 @@ Les modifications du navigateur s'ajoutent par-dessus `recipes.json` : une recet
 ## Mise à jour visible tout de suite
 
 Les navigateurs gardent les fichiers en mémoire une dizaine de minutes. Après un changement de
-style, de script, de logo ou de photo, change le numéro `20261221j` partout dans `index.html`
+style, de script, de logo ou de photo, change le numéro `20261221k` partout dans `index.html`
 (par exemple `20261222a`) : tout le monde recharge alors la nouvelle version.
 
 ## Publications et recettes
 
-- `#accueil` : les publications, la plus récente à la une, puis le fil.
-- `#publication-rXX` : la publication, avec ton mot (`mot`), la photo et un lien vers la recette.
+- `#accueil` : la une, les trois dernières publications, les chapitres illustrés, des liens vers les tips.
+- `#publications` : le fil complet des publications.
+- `#publication-rXX` : une publication, avec ton mot (`mot`), la photo et un lien vers la recette.
+- `#recettes` : toutes les recettes par chapitre, avec un filtre Tout / Salé / Sucré (`#sale`, `#sucre`).
 - `#recette-rXX` : la recette seule, claire.
-- Menu « Recettes » : Salé (`#sale`), Sucré (`#sucre`), chaque chapitre, et la page `#recettes` (chapitres illustrés et sommaire).
-- Le calendrier des saisons (`#saisons`) est rangé dans Tips.
+- `#guide` : les tips, avec le calendrier des saisons (`#saisons`).
