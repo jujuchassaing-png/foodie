@@ -79,8 +79,8 @@ function prep(){
   NEWEST = m.map(x=>D.find(r=>r.id===x.id)).filter(Boolean).reverse();
 }
 const inSeason = r => r.saison==='Toutes' || r.saison===NOW_SEASON;
-/* à la une : la recette la plus récente qui est de saison (ou « une »: true dans recipes.json) */
-const une = () => D.find(r=>r.une) || NEWEST.find(inSeason) || NEWEST[0];
+/* à la une : « une »: true dans recipes.json, sinon la recette la plus récente de saison qui a une photo */
+const une = () => D.find(r=>r.une) || NEWEST.find(r=>inSeason(r)&&r.photo) || NEWEST.find(inSeason) || NEWEST[0];
 
 const st = {q:'', season:NOW_SEASON};
 const done = new Set();
@@ -113,27 +113,31 @@ function footer(){
 const photoOf = r => r.photo ? ((window.PHOTOS||{})[r.photo]||r.photo) : '';
 
 /* ---------- accueil ---------- */
+const ARR = '<svg class="arr" viewBox="0 0 54 12" aria-hidden="true"><path d="M0 6h52M46 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>';
 function viewHome(){
   const u = une(), ph = u && photoOf(u);
-  const ings = u ? u.groups.flatMap(g=>g.i||[]) : [];
   const latest = NEWEST.filter(r=>r!==u).slice(0,6);
   const info = u ? [timeOf(u), sl(u)].filter(Boolean).join(' · ') : '';
-  /* les photos : d'abord ce qui est de saison, les plus récentes en premier */
-  const pics = NEWEST.filter(r=>r!==u && r.photo).sort((a,b)=>inSeason(b)-inSeason(a)).slice(0,8);
+  /* une photo par chapitre : la plus récente, de saison si possible */
+  const cols = CH.map(c=>{ const l=NEWEST.filter(r=>r.ch===c && r.photo).sort((a,b)=>inSeason(b)-inSeason(a)||(a===u)-(b===u)); return l.length?{c,r:l[0]}:null; }).filter(Boolean);
   main.innerHTML = `<h1 class="sr">eats julaï</h1>
     ${u?`<a class="lead${ph?'':' np'}" href="#recette-${u.id}">
       ${ph?`<div class="ph"><img src="${esc(ph)}" alt="${esc(u.name)}" width="1000" height="1000"></div>`:''}
-      <div class="tx"><p class="k"><span>À la une</span> · ${esc(u.ch.short)}</p><h2><span>${esc(u.name)}</span></h2>
-        ${u.sub?`<p class="sub">${esc(u.sub)}</p>`:''}<p class="mut" style="margin:0;font-weight:600">${esc(info)}</p><p class="go"><span>Lire la recette</span> →</p></div>
-      ${ph||!ings.length?'':`<div><p class="ilh">Il faut</p><ul class="il">${ings.slice(0,7).map(x=>`<li>${esc(x)}</li>`).join('')}${ings.length>7?`<li class="more">et ${ings.length-7} autre${ings.length-7>1?'s':''}…</li>`:''}</ul></div>`}
+      <div class="tx"><div><p class="lab">À la une · ${esc(u.ch.short)}</p><h2>${esc(u.name)}</h2>
+        ${u.sub?`<p class="sub">${esc(u.sub)}</p>`:''}<p class="meta">${esc(info)}</p></div><span class="more">Lire la recette ${ARR}</span></div>
     </a>`:''}
-    <div class="sh"><h2>Derniers ajouts</h2><a href="#sommaire">Tout le sommaire</a></div>
+    ${cols.length?`<div class="sh"><h2>Les chapitres</h2><span class="shr"><a class="more" href="#sommaire">Tout le sommaire ${ARR}</a><span class="nb"><button type="button" data-sc="-1" aria-label="Précédents">‹</button><button type="button" data-sc="1" aria-label="Suivants">›</button></span></span></div>
+    <div class="cols" id="cols" tabindex="0" aria-label="Chapitres en photos">${cols.map(({c,r})=>`<a href="#chapitre-${c.n}"><span class="ph"><img src="${esc(photoOf(r))}" alt="" loading="lazy" width="1000" height="1000"></span><span class="nm"><i></i>${esc(c.title)}</span></a>`).join('')}</div>`:''}
+    <div class="sh"><h2>Derniers ajouts</h2></div>
     ${twoCols(latest)}
-    ${pics.length?`<div class="sh"><h2>En photos</h2></div><div class="pics">${pics.map(r=>`<a href="#recette-${r.id}"><span class="ph"><img src="${esc(photoOf(r))}" alt="" loading="lazy" width="1000" height="1000"></span><b>${esc(short(r.name))}</b><small>${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</small></a>`).join('')}</div>`:''}
-    <div class="sh"><h2>De saison</h2><a href="#saisons">Le calendrier</a></div>
+    <div class="sh"><h2>De saison</h2><a class="more" href="#saisons">Le calendrier ${ARR}</a></div>
     <div class="seg" role="group" aria-label="Saison">${SEASONS.concat(['Toutes']).map(s=>`<button type="button" data-season="${s}" aria-pressed="${st.season===s}">${s==='Toutes'?'Toute l\'année':s}</button>`).join('')}</div>
     <div id="sl">${twoCols(D.filter(r=>r.saison===st.season))}</div>${footer()}`;
 }
+/* défilement des chapitres : boutons et flèches du clavier */
+function scrollCols(d){ const el=$('cols'); if(!el) return; const card=el.querySelector('a'); el.scrollBy({left:d*(card?card.getBoundingClientRect().width+28:300),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); }
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-sc]'); if(b) scrollCols(+b.dataset.sc); });
+document.addEventListener('keydown',e=>{ if(e.target.id==='cols' && (e.key==='ArrowRight'||e.key==='ArrowLeft')){ e.preventDefault(); scrollCols(e.key==='ArrowRight'?1:-1); } });
 
 /* ---------- sommaire ---------- */
 function viewSommaire(){
