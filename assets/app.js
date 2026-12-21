@@ -114,31 +114,36 @@ function footer(){
 const photoOf = r => r.photo ? ((window.PHOTOS||{})[r.photo]||r.photo) : '';
 
 /* ---------- accueil ---------- */
-const ARR = '<svg class="arr" viewBox="0 0 54 12" aria-hidden="true"><path d="M0 6h52M46 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>';
+/* petits dessins au trait, un par chapitre (couleur = celle de l'encadré) */
+const DRAW = [
+  '<path d="M8 28h48c0 14-11 24-24 24S8 42 8 28z"/><path d="M20 28c3-5 9-5 12 0M34 28c2-3 6-3 8 0"/><path d="M42 26l11-17"/>',
+  '<path d="M32 60V40"/><path d="M32 40c-11-5-12-28 0-34c12 6 11 29 0 34z"/><path d="M32 40c-4-7-4-26 0-34M32 40c4-7 4-26 0-34"/>',
+  '<circle cx="32" cy="34" r="24"/><circle cx="32" cy="34" r="15"/><path d="M25 38c1-8 8-12 15-12c0 7-5 13-15 12zM25 38l8-7"/>',
+  '<path d="M27 37c-5-11 2-27 15-27c9 0 15 8 13 17c-2 10-13 15-24 12z"/><path d="M29 38L17 50"/><circle cx="13" cy="49" r="4"/><circle cx="18" cy="54" r="4"/>',
+  '<path d="M6 32c9-12 27-16 40-6l11-9v30l-11-9c-13 10-31 6-40-6z"/><circle cx="19" cy="30" r="1.6" fill="currentColor"/><path d="M30 24c3 5 3 11 0 16"/>',
+  '<path d="M12 54l30-30c5-5 12 2 7 7L19 61c-3 2-9-3-7-7z" transform="translate(0 -4)"/><path d="M44 16l2-10M48 20l10-4M44 18c-4-4-8-5-12-4"/><path d="M26 38l5 5M33 31l4 4"/>',
+  '<circle cx="21" cy="46" r="9"/><circle cx="43" cy="48" r="9"/><path d="M22 37c2-12 8-21 18-26M42 39c0-10-1-19-2-28"/><path d="M40 11c6-5 13-3 16 2c-7 4-12 3-16-2z"/>'
+];
+const draw = i => `<svg viewBox="0 0 64 64" aria-hidden="true">${DRAW[i]||DRAW[0]}</svg>`;
+
 function viewHome(){
   const u = une(), ph = u && photoOf(u);
   const latest = NEWEST.filter(r=>r!==u).slice(0,6);
   const info = u ? [timeOf(u), sl(u)].filter(Boolean).join(' · ') : '';
-  /* une photo par chapitre : la plus récente, de saison si possible */
-  const cols = CH.map(c=>{ const l=NEWEST.filter(r=>r.ch===c && r.photo).sort((a,b)=>inSeason(b)-inSeason(a)||(a===u)-(b===u)); return l.length?{c,r:l[0]}:null; }).filter(Boolean);
   main.innerHTML = `<h1 class="sr">eats julaï</h1>
     ${u?`<a class="lead${ph?'':' np'}" href="#recette-${u.id}">
       ${ph?`<div class="ph"><img src="${esc(ph)}" alt="${esc(u.name)}" width="1000" height="1000"></div>`:''}
-      <div class="tx"><div><p class="lab">À la une · ${esc(u.ch.short)}</p><h2>${esc(u.name)}</h2>
-        ${u.sub?`<p class="sub">${esc(u.sub)}</p>`:''}<p class="meta">${esc(info)}</p></div><span class="more">Lire la recette ${ARR}</span></div>
+      <div class="tx"><p class="k"><span>À la une</span> · ${esc(u.ch.short)}</p><h2><span>${esc(u.name)}</span></h2>
+        ${u.sub?`<p class="sub">${esc(u.sub)}</p>`:''}<p class="meta">${esc(info)}</p><p class="go"><span>Lire la recette</span> →</p></div>
     </a>`:''}
-    ${cols.length?`<div class="sh"><h2>Les chapitres</h2><span class="shr"><a class="more" href="#sommaire">Tout le sommaire ${ARR}</a><span class="nb"><button type="button" data-sc="-1" aria-label="Précédents">‹</button><button type="button" data-sc="1" aria-label="Suivants">›</button></span></span></div>
-    <div class="cols" id="cols" tabindex="0" aria-label="Chapitres en photos">${cols.map(({c,r})=>`<a href="#chapitre-${c.n}"><span class="ph"><img src="${esc(photoOf(r))}" alt="" loading="lazy" width="1000" height="1000"></span><span class="nm"><i></i>${esc(c.title)}</span></a>`).join('')}</div>`:''}
+    <div class="sh"><h2>Les chapitres</h2><a href="#sommaire">Tout le sommaire</a></div>
+    <div class="chs">${CH.map((c,i)=>`<a href="#chapitre-${c.n}">${draw(i)}<span><b>${esc(c.short)}</b><small>${plural(D.filter(r=>r.ch===c).length)}</small></span></a>`).join('')}<a class="all" href="#sommaire"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 10h30l8 8v36H14z"/><path d="M22 26h22M22 34h22M22 42h14"/></svg><span><b>Sommaire</b><small>${plural(D.length)}</small></span></a></div>
     <div class="sh"><h2>Derniers ajouts</h2></div>
     ${twoCols(latest)}
-    <div class="sh"><h2>De saison</h2><a class="more" href="#saisons">Le calendrier ${ARR}</a></div>
+    <div class="sh"><h2>De saison</h2><a href="#saisons">Le calendrier</a></div>
     <div class="seg" role="group" aria-label="Saison">${SEASONS.concat(['Toutes']).map(s=>`<button type="button" data-season="${s}" aria-pressed="${st.season===s}">${s==='Toutes'?'Toute l\'année':s}</button>`).join('')}</div>
     <div id="sl">${twoCols(D.filter(r=>r.saison===st.season))}</div>${footer()}`;
 }
-/* défilement des chapitres : boutons et flèches du clavier */
-function scrollCols(d){ const el=$('cols'); if(!el) return; const card=el.querySelector('a'); el.scrollBy({left:d*(card?card.getBoundingClientRect().width+28:300),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); }
-document.addEventListener('click',e=>{ const b=e.target.closest('[data-sc]'); if(b) scrollCols(+b.dataset.sc); });
-document.addEventListener('keydown',e=>{ if(e.target.id==='cols' && (e.key==='ArrowRight'||e.key==='ArrowLeft')){ e.preventDefault(); scrollCols(e.key==='ArrowRight'?1:-1); } });
 
 /* ---------- sommaire ---------- */
 function viewSommaire(){

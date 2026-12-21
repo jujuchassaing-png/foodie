@@ -7,6 +7,7 @@
   /* palette « tomate & basilic » du logo : --rasp est l'accent principal (rouge tomate),
      --green le basilic pour les petits intitulés, --y le trait pêche sous les liens. */
   --band:#e8391d; --green:#1e6b38; --rasp:#e3361a; --pink:#ffe3d6; --y:#ffc4a8; --note:#fff1e9;
+  --t1:#ffe1d6; --c1:#c42a12; --t2:#dcefe1; --c2:#1e6b38; --t3:#fff0c9; --c3:#9a5a00;
   --f:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
 }
@@ -53,8 +54,9 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .k{font-weight:600;font-size:14px;margin:0}
 .k{color:var(--green)}
 .k span{background:var(--pink);color:var(--rasp);font-weight:700;padding:2px 7px}
-.sh{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;padding-block:clamp(40px,5vw,72px) 24px}
-.sh h2{font-weight:400;font-size:clamp(30px,3.6vw,52px);line-height:1.05;letter-spacing:-.025em;margin:0;color:var(--rasp)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding-block:38px 14px}
+.sh h2{font-weight:800;font-size:clamp(26px,3vw,36px);line-height:1;letter-spacing:-.035em;margin:0}
+.sh a{font-weight:700;font-size:15px;text-decoration:none;box-shadow:inset 0 -3px var(--y)}
 .big{font-weight:850;font-size:clamp(40px,6vw,80px);line-height:.95;letter-spacing:-.05em;margin:14px 0 0;overflow-wrap:break-word}
 .lede{margin:10px 0 0;color:var(--mut);font-weight:500}
 .empty{color:var(--mut);padding:20px 0}
@@ -68,8 +70,8 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 /* lignes de recette : nom à gauche, temps et saison toujours au même endroit à droite */
 .list a{display:grid;grid-template-columns:minmax(0,1fr) 4.4em 6.9em;gap:2px 14px;align-items:baseline;text-decoration:none;padding:14px 0;border-bottom:1px solid var(--line)}
 .list a:first-child{border-top:1px solid var(--ink)}
-.list b{justify-self:start;font-weight:500;font-size:20px;letter-spacing:-.01em;line-height:1.25}
-.list a:hover b{box-shadow:inset 0 -3px var(--y)}
+.list b{justify-self:start;font-weight:750;font-size:20px;letter-spacing:-.015em;line-height:1.2}
+.list a:hover b{box-shadow:inset 0 -4px var(--y)}
 .list .tm,.list .ss{font-size:14px;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
 .list .tm{text-align:right}
 .list em{grid-column:1/-1;font-style:normal;color:var(--soft);font-size:15.5px;line-height:1.4}
@@ -83,36 +85,29 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 
 /* ---------- accueil ---------- */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-/* à la une, façon magazine : grande photo, texte aéré, lien avec une flèche fine */
-.lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);padding-block:clamp(28px,4vw,56px);text-decoration:none;border-bottom:1px solid var(--line)}
-.lead .ph{aspect-ratio:4/3;overflow:hidden;background:var(--pale)}
-.lead .ph img{transition:transform .5s}
-.lead:hover .ph img{transform:scale(1.02)}
-.lead .tx{display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding-block:4px}
-.lab{font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:0 0 18px}
-.lead h2{font-weight:400;font-size:clamp(34px,3.8vw,56px);line-height:1.1;letter-spacing:-.025em;margin:0;overflow-wrap:break-word}
-.lead .sub{font-weight:400;font-size:clamp(18px,1.7vw,22px);line-height:1.35;color:var(--soft);margin:14px 0 0}
-.lead .meta{margin:12px 0 0;color:var(--mut);font-size:15px}
+/* à la une : grande photo carrée, gros titre épais */
+.lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:32px;border-bottom:1px solid var(--ink);text-decoration:none}
+.lead .ph{aspect-ratio:1/1;overflow:hidden;background:var(--pale)}
+.lead .tx{display:flex;flex-direction:column;justify-content:center;gap:16px}
+.lead h2{font-weight:850;font-size:clamp(38px,5vw,68px);line-height:.98;letter-spacing:-.045em;margin:0;overflow-wrap:break-word}
+.lead:hover h2 span{box-shadow:inset 0 -8px var(--y)}
+.lead .sub{font-weight:500;font-size:clamp(18px,1.8vw,22px);line-height:1.3;color:var(--soft);margin:0}
+.lead .meta{margin:0;color:var(--mut);font-weight:600}
+.lead .go{font-weight:700;font-size:15px;margin:0}
+.lead .go span{box-shadow:inset 0 -3px var(--y)}
 .lead.np{grid-template-columns:minmax(0,1fr)}
-.lead.np .tx{max-width:28ch}
-/* lien « Lire la suite » avec flèche */
-.more{display:inline-flex;align-items:center;gap:18px;font-size:18px;font-weight:400;text-decoration:none;color:var(--ink);padding-bottom:10px;border-bottom:1px solid var(--line);width:max-content;max-width:100%;white-space:nowrap}
-.more .arr{width:54px;height:12px;flex:none;color:var(--rasp);transition:transform .2s}
-.more:hover .arr,.lead:hover .more .arr{transform:translateX(6px)}
-/* chapitres en photos : défilent de côté */
-.cols{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*28px)/4);gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
-.cols::-webkit-scrollbar{display:none}
-.cols a{scroll-snap-align:start;text-decoration:none;display:block;min-width:0}
-.cols .ph{display:block;aspect-ratio:2/3;overflow:hidden;background:var(--pale)}
-.cols .ph img{transition:transform .5s}
-.cols a:hover .ph img{transform:scale(1.03)}
-.cols .nm{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:20px;font-weight:400}
-.cols .nm i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--rasp)}
-.shr{display:flex;align-items:center;gap:18px}
-.nb{display:flex;gap:6px}
-.nb button{width:40px;height:40px;border:1px solid var(--line);background:var(--bg);font-size:22px;line-height:1;color:var(--ink)}
-.nb button:hover{border-color:var(--ink)}
-@media(max-width:820px){.cols{grid-auto-columns:64%;gap:16px}.nb{display:none}}
+.lead.np .tx{max-width:16ch}
+/* chapitres : encadrés de couleur, petit dessin en haut, titre épais en bas */
+.chs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;border-top:1px solid var(--ink);padding-top:18px}
+.chs a{display:flex;flex-direction:column;justify-content:space-between;gap:18px;aspect-ratio:16/10;padding:18px 20px 16px;text-decoration:none;background:var(--t1);color:var(--c1);transition:transform .2s}
+.chs a:nth-child(3n+2){background:var(--t2);color:var(--c2)}
+.chs a:nth-child(3n){background:var(--t3);color:var(--c3)}
+.chs a:hover{transform:translateY(-3px)}
+.chs svg{width:58px;height:58px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chs b{display:block;font-weight:800;font-size:clamp(20px,2vw,26px);line-height:1;letter-spacing:-.03em}
+.chs small{display:block;margin-top:6px;font-size:14px;font-weight:600;opacity:.8}
+.chs a.all{background:var(--ink);color:#fff}
+@media(max-width:820px){.chs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.chs a{padding:14px;aspect-ratio:5/4}.chs svg{width:44px;height:44px}}
 
 /* ---------- sommaire ---------- */
 .toc{margin-top:28px}
