@@ -66,7 +66,7 @@ Les modifications du navigateur s'ajoutent par-dessus `recipes.json` : une recet
 ## Mise à jour visible tout de suite
 
 Les navigateurs gardent les fichiers en mémoire une dizaine de minutes. Après un changement de
-style, de script, de logo ou de photo, change le numéro `20261221k` partout dans `index.html`
+style, de script, de logo ou de photo, change le numéro `20261221l` partout dans `index.html`
 (par exemple `20261222a`) : tout le monde recharge alors la nouvelle version.
 
 ## Publications et recettes
