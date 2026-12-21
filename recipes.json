@@ -1271,7 +1271,7 @@
     ],
     "sub": "praliné croustillant, sur pâte sablée",
     "id": "r20",
-    "photo": "photos/tarte-chocolat.webp"
+    "photo": "photos/r20.webp"
   },
   {
     "chap": 5,
@@ -1714,7 +1714,8 @@
       "Garnis les baos chauds de porc, de cacahuètes concassées et de coriandre !"
     ],
     "sub": "pain vapeur, porc glacé, cacahuètes, coriandre",
-    "id": "r27"
+    "id": "r27",
+    "photo": "photos/r27.webp"
   },
   {
     "chap": 3,
@@ -2752,7 +2753,8 @@
       "À la sortie, fais tiédir la confiture d'abricot avec un peu d'eau et badigeonne les poires pour les faire briller."
     ],
     "sub": "poires pochées, crème d'amande",
-    "id": "r43"
+    "id": "r43",
+    "photo": "photos/r43.webp"
   },
   {
     "chap": 7,

@@ -89,6 +89,7 @@ const main = $('main');
 function toast(t){ let n=$('toast'); if(!n){ n=document.createElement('p'); n.id='toast'; n.className='toast'; n.setAttribute('role','status'); document.body.appendChild(n); n.addEventListener('click',()=>n.remove()); } n.textContent=t; clearTimeout(toast.t); toast.t=setTimeout(()=>n.remove(),4200); }
 
 function buildNav(active){
+  const k=$('kick'); if(k) k.textContent = `${NOW_SEASON} · ${plural(D.length)}`;
   $('nav').innerHTML = `<a class="som" href="#sommaire" ${active==='sommaire'?'aria-current="page"':''}>Sommaire</a>`
     + CH.map(c=>`<a href="#chapitre-${c.n}" ${active===c.id?'aria-current="page"':''}>${esc(c.short)}</a>`).join('');
   const cur = $('nav').querySelector('[aria-current]'); if(cur && $('nav').scrollWidth>$('nav').clientWidth) cur.scrollIntoView({block:'nearest',inline:'center'});
