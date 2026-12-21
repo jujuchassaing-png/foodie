@@ -147,8 +147,11 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 /* fiche : précédente / suivante en haut, sur la ligne du fil d'Ariane */
 .rtop{display:flex;justify-content:space-between;align-items:baseline;gap:8px 28px;flex-wrap:wrap;padding-top:26px}
 .rtop .crumb{padding-top:0}
-.rtop .pn{margin:0;gap:8px 24px;font-size:14px}
+.rtop .pn{margin:0;gap:8px 24px;font-size:14px;align-items:flex-end}
 .rtop .pn a{box-shadow:inset 0 -2px var(--y)}
+.rtop .pn a.nch{display:inline-flex;flex-direction:column;align-items:flex-end;text-align:right;box-shadow:none;font-weight:750}
+.rtop .pn a.nch small{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;opacity:.65}
+.rtop .pn a.nch{background:linear-gradient(var(--y),var(--y)) 100% 100%/100% 2px no-repeat}
 
 /* ---------- fiche recette ---------- */
 .ft{padding-bottom:22px;border-bottom:3px solid var(--ink)}
