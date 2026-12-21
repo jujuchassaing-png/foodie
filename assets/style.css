@@ -4,15 +4,16 @@
    Toujours clair, même quand l'appareil est en mode sombre. */
 :root{
   --ink:#1f1e1c; --mut:#77736b; --soft:#55524c; --line:#e6e3dc; --bg:#fff; --pale:#f6f4ef;
-  /* couleurs des logos : vert « eats », framboise « julaï », rose du rond et du trait */
-  --green:#499649; --rasp:#b5364f; --pink:#fccfe0; --y:#f5b3c2; --note:#fde6ee;
+  /* palette du logo « rose sur vert » : bandeau vert, « eats » rose, « julaï » blanc.
+     --rasp est l'accent des boutons enfoncés et des numéros (vert ici). */
+  --band:#2f6b3a; --green:#2f6b3a; --rasp:#2f6b3a; --pink:#fccfe0; --y:#f5b3c2; --note:#fde6ee;
   --f:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:96px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--band);z-index:30}
 .g{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .mx{max-width:1200px;margin:0 auto}
 a{color:inherit}
@@ -24,15 +25,16 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .mut{color:var(--mut)}
 
 /* ---------- barre du haut ---------- */
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:3px solid var(--ink)}
-header.top .mx{display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap;min-height:66px;padding-block:8px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--band);color:#fff;border-bottom:3px solid var(--ink)}
+header.top .mx{display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap;min-height:66px;padding-block:10px}
 .logo{display:block;flex:none;line-height:0}
-.logo img{height:44px;width:auto;object-fit:contain}
+.logo img{height:48px;width:auto;object-fit:contain}
 #nav{display:flex;gap:4px 20px;flex:1;flex-wrap:wrap;font-weight:600;font-size:15px}
 #nav a{text-decoration:none;padding:6px 0;white-space:nowrap;flex:none}
-#nav a:hover,#nav a[aria-current=page]{box-shadow:inset 0 -3px var(--y)}
+#nav a:hover,#nav a[aria-current=page]{box-shadow:inset 0 -3px var(--pink)}
+#nav a[aria-current=page]{color:var(--pink)}
 #nav .som{font-weight:800}
-.q{font-size:16px;border:1.5px solid var(--ink);border-radius:0;padding:0 14px;height:42px;width:210px;background:var(--bg)}
+.q{font-size:16px;border:1.5px solid #fff;border-radius:0;padding:0 14px;height:42px;width:210px;background:#fff;color:var(--ink)}
 .q::placeholder{color:var(--mut)}
 
 /* ---------- commun ---------- */
