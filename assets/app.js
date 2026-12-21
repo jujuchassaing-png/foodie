@@ -111,7 +111,7 @@ function footer(){
     <button class="pillbtn" type="button" data-act="import">Importer un .json</button>
     ${n?'<button class="pillbtn" type="button" data-act="reset">Annuler mes modifications</button>':''}</span></footer>`;
 }
-const photoOf = r => r.photo ? ((window.PHOTOS||{})[r.photo]||r.photo) : '';
+const photoOf = r => { if(!r.photo) return ''; const p=(window.PHOTOS||{})[r.photo]; return p || (r.photo+(window.V?'?v='+window.V:'')); };
 
 /* ---------- accueil ---------- */
 /* petits dessins au trait, un par chapitre (couleur = celle de l'encadré) */
