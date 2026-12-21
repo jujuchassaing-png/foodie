@@ -73,9 +73,7 @@ header.top .mx{display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap;min-
 .seg button[aria-pressed=true]{background:var(--rasp);color:#fff}
 
 /* ---------- accueil ---------- */
-.hero{padding-block:24px 26px;border-bottom:1px solid var(--ink)}
-.hero h1{margin:0;line-height:0;display:flex;justify-content:center}
-.hero img{width:min(380px,74vw);height:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:32px;border-bottom:1px solid var(--ink);text-decoration:none}
 .lead .ph{aspect-ratio:1/1;overflow:hidden;background:var(--pale)}
 .lead .tx{display:flex;flex-direction:column;justify-content:center;gap:16px}

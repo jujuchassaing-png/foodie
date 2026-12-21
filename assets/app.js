@@ -120,7 +120,7 @@ function viewHome(){
   const info = u ? [timeOf(u), sl(u)].filter(Boolean).join(' · ') : '';
   /* les photos : d'abord ce qui est de saison, les plus récentes en premier */
   const pics = NEWEST.filter(r=>r!==u && r.photo).sort((a,b)=>inSeason(b)-inSeason(a)).slice(0,8);
-  main.innerHTML = `<section class="hero"><h1><img src="assets/img/logo-rond.webp" alt="eats julaï" width="1000" height="910"></h1></section>
+  main.innerHTML = `<h1 class="sr">eats julaï</h1>
     ${u?`<a class="lead${ph?'':' np'}" href="#recette-${u.id}">
       ${ph?`<div class="ph"><img src="${esc(ph)}" alt="${esc(u.name)}" width="1000" height="1000"></div>`:''}
       <div class="tx"><p class="k"><span>À la une</span> · ${esc(u.ch.short)}</p><h2><span>${esc(u.name)}</span></h2>
