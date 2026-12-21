@@ -95,13 +95,19 @@ const main = $('main');
 
 function toast(t){ let n=$('toast'); if(!n){ n=document.createElement('p'); n.id='toast'; n.className='toast'; n.setAttribute('role','status'); document.body.appendChild(n); n.addEventListener('click',()=>n.remove()); } n.textContent=t; clearTimeout(toast.t); toast.t=setTimeout(()=>n.remove(),4200); }
 
+/* salé / sucré : par chapitre (les desserts sont le sucré) */
+const GROUPS = {sale:{t:'Salé',ch:[1,2,3,4,5,6]}, sucre:{t:'Sucré',ch:[7]}};
 function buildNav(active){
   const k=$('kick'); if(k) k.textContent = `${NOW_SEASON} · ${plural(D.length)}`;
   const dl=$('dateline'); if(dl) dl.textContent = fdate(today());
-  /* quatre onglets : les publications (façon lettre), toutes les recettes, les saisons, les tips */
-  const T=[['pub','#accueil','Publications'],['rec','#recettes','Recettes'],['sai','#saisons','De saison'],['tips','#guide','Tips']];
-  $('nav').innerHTML = T.map(([id,h,t])=>`<a href="${h}" ${active===id?'aria-current="page"':''}>${t}</a>`).join('');
+  /* trois onglets ; « Recettes » ouvre un menu déroulant (salé, sucré, chapitres) */
+  const cur = id => active===id?'aria-current="page"':'';
+  $('nav').innerHTML = `<a href="#accueil" ${cur('pub')}>Publications</a><button class="dd" type="button" aria-expanded="false" aria-controls="ddp" ${cur('rec')}>Recettes <i aria-hidden="true"></i></button><a href="#guide" ${cur('tips')}>Tips</a>`;
+  const col = g => `<div><a class="ddh" href="#${g}">${GROUPS[g].t}</a>${GROUPS[g].ch.map(n=>CH[n-1]).map(c=>`<a href="#chapitre-${c.n}">${esc(c.short)} <small>${D.filter(r=>r.ch===c).length}</small></a>`).join('')}</div>`;
+  $('ddp').innerHTML = `<div class="mx">${col('sale')}${col('sucre')}<div><a class="ddh" href="#recettes">Toutes les recettes</a><a href="#recettes">Les chapitres illustrés</a><a href="#sommaire-liste">Le sommaire</a></div></div>`;
+  setDD(false);
 }
+function setDD(on){ const p=$('ddp'), b=document.querySelector('#nav .dd'); if(!p) return; p.hidden=!on; if(b) b.setAttribute('aria-expanded',on); }
 /* une ligne de liste : nom, sous-titre, et toujours les deux mêmes infos à droite */
 const row = r => `<a href="#recette-${r.id}"><b>${esc(short(r.name))}</b><span class="tm">${esc(timeOf(r)||'—')}</span><span class="ss">${esc(sl(r))}</span>${r.sub?`<em>${esc(r.sub)}</em>`:''}</a>`;
 const list = l => l.length ? `<div class="list">${l.map(row).join('')}</div>` : '<p class="empty">Rien pour l\'instant.</p>';
@@ -111,7 +117,7 @@ const crumb = (...p) => `<p class="crumb"><a href="#accueil">Accueil</a>${p.map(
 let ADMIN=false; try{ ADMIN = localStorage.getItem('julai-admin')==='1'; }catch(e){}
 function footer(){
   const n = Object.keys(LOCAL.edits).length + LOCAL.deleted.length;
-  const links = `<span class="links"><a href="#accueil">Publications</a><a href="#recettes">Recettes</a><a href="#saisons">Saisons</a><a href="#guide">Tips</a></span>`;
+  const links = `<span class="links"><a href="#accueil">Publications</a><a href="#recettes">Recettes</a><a href="#guide">Tips</a></span>`;
   if(!ADMIN) return `<footer class="foot"><span><span class="sig">eats julaï</span> · ${plural(D.length)}</span>${links}</footer>`;
   return `<footer class="foot"><span><span class="sig">eats julaï</span> · ${plural(D.length)}${n?` · <b>${n} modification${n>1?'s':''} pas encore sur GitHub</b>`:''}</span>${links}<span class="acts" id="footacts">
     <button class="pillbtn" type="button" data-act="new">+ Ajouter une recette</button>
@@ -155,21 +161,35 @@ const chBoxes = () => `<div class="chs">${CH.map((c,i)=>{ const [b,f]=BOX[i%3]; 
 
 /* ---------- accueil : les publications, la plus récente à la une ---------- */
 const post = r => { const ph=photoOf(r); const top=[r.date?fdate(r.date):'', r.ch.short].filter(Boolean).join(' · ');
-  return `<a class="post" href="#recette-${r.id}"><div class="pt"><p class="pd">${esc(top)}</p><h3>${esc(r.name)}</h3>${r.sub?`<p class="ps">${esc(r.sub)}</p>`:''}${r.mot?`<p class="pm">« ${esc(r.mot)} »</p>`:''}<p class="pi">${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</p></div>${ph?`<span class="pp"><img src="${esc(ph)}" alt="" loading="lazy"></span>`:''}</a>`; };
+  return `<a class="post" href="#publication-${r.id}"><div class="pt"><p class="pd">${esc(top)}</p><h3>${esc(r.name)}</h3>${r.sub?`<p class="ps">${esc(r.sub)}</p>`:''}${r.mot?`<p class="pm">« ${esc(r.mot)} »</p>`:''}<p class="pi">${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</p></div>${ph?`<span class="pp fr"><img src="${esc(ph)}" alt="" loading="lazy"></span>`:''}</a>`; };
 function viewHome(){
   const u = une(), ph = u && photoOf(u);
   const feed = NEWEST.filter(r=>r!==u), shown = feed.slice(0, st.feed);
   const info = u ? [timeOf(u), sl(u)].filter(Boolean).join(' · ') : '';
   main.innerHTML = `<h1 class="sr">eats julaï : les publications</h1>
-    ${u?`<a class="lead${ph?'':' np'}" href="#recette-${u.id}">
-      ${ph?`<div class="ph"><img src="${esc(ph)}" alt="${esc(u.name)}" width="1000" height="1000"></div>`:''}
+    ${u?`<a class="lead${ph?'':' np'}" href="#publication-${u.id}">
+      ${ph?`<div class="ph fr"><img src="${esc(ph)}" alt="${esc(u.name)}"></div>`:''}
       <div class="tx"><p class="k"><span>À la une</span> · ${esc(u.ch.short)}</p><h2><span>${esc(u.name)}</span></h2>
-        ${u.sub?`<p class="sub">${esc(u.sub)}</p>`:''}<p class="meta">${esc(info)}${u.date?` · publiée le ${esc(fdate(u.date))}`:''}</p>${motBox(u)}<p class="go"><span>Lire la recette</span> →</p></div>
+        ${u.sub?`<p class="sub">${esc(u.sub)}</p>`:''}<p class="meta">${esc(info)}${u.date?` · publiée le ${esc(fdate(u.date))}`:''}</p>${motBox(u)}<p class="go"><span>Lire la publication</span> →</p></div>
     </a>`:''}
     <div class="sh"><h2>Dernières publications</h2><a href="#recettes">Toutes les recettes</a></div>
     <div class="feed">${shown.map(post).join('')}</div>
     ${feed.length>shown.length?`<p class="morep"><button class="btn" type="button" data-act="more">Publications plus anciennes</button></p>`:''}
     ${footer()}`;
+}
+
+/* ---------- une publication : mon mot, la photo, puis le lien vers la recette seule ---------- */
+function viewPost(r){
+  const ph=photoOf(r), i=NEWEST.indexOf(r), newer=NEWEST[i-1], older=NEWEST[i+1];
+  const top=[r.date?'Publiée le '+fdate(r.date):'', r.ch.short].filter(Boolean).join(' · ');
+  main.innerHTML = `<div class="rtop">${crumb('<a href="#accueil">Publications</a>')}
+    <div class="pn">${newer?`<a href="#publication-${newer.id}">← Plus récente</a>`:'<span></span>'}${older?`<a href="#publication-${older.id}">Plus ancienne →</a>`:''}</div></div>
+    <article class="pub-a">
+      <p class="pd">${esc(top)}</p><h1 class="big">${esc(r.name)}</h1>${r.sub?`<p class="sub">${esc(r.sub)}</p>`:''}
+      ${r.mot?`<div class="pbody">${esc(r.mot).split(/\n{2,}/).map(p=>`<p>${p.replace(/\n/g,'<br>')}</p>`).join('')}</div>`:''}
+      ${ph?`<figure class="pfig fr"><img src="${esc(ph)}" alt="${esc(r.name)}"></figure>`:''}
+      <a class="tocard" href="#recette-${r.id}"><span><small>La recette</small><b>${esc(short(r.name))}</b><em>${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</em></span><span class="go2">Voir la recette →</span></a>
+    </article>${footer()}`;
 }
 
 /* ---------- recettes : les chapitres illustrés, puis le sommaire complet ---------- */
@@ -178,7 +198,16 @@ function viewRecettes(){
     ${chBoxes()}
     <div class="sh" id="sommaire-liste"><h2>Sommaire</h2></div>
     <div class="toc">${CH.map(c=>{ const l=D.filter(r=>r.ch===c); return `<a href="#chapitre-${c.n}"><b>${esc(c.title)}</b><span>${plural(l.length)}</span><small>${esc(l.slice(0,4).map(r=>short(r.name)).join(' · '))}${l.length>4?' …':''}</small></a>`; }).join('')}</div>
-    <div class="extra"><a href="#saisons">Le calendrier des saisons</a><a href="#guide">Tips : cuissons, gestes, placard</a></div>${footer()}`;
+    <div class="extra"><a href="#guide">Tips : cuissons, saisons, gestes, placard</a></div>${footer()}`;
+}
+
+/* ---------- salé / sucré : les chapitres du groupe, recette par recette ---------- */
+function viewGroup(g){
+  const G=GROUPS[g], cs=G.ch.map(n=>CH[n-1]), n=cs.reduce((t,c)=>t+D.filter(r=>r.ch===c).length,0);
+  main.innerHTML = `${crumb('<a href="#recettes">Recettes</a>')}
+    <div class="chh"><h1 class="big">${G.t}</h1><p class="lede">${plural(n)}</p></div>
+    ${cs.map(c=>`<div class="sh"><h2>${esc(c.title)}</h2><a href="#chapitre-${c.n}">Le chapitre</a></div>${list(D.filter(r=>r.ch===c))}`).join('')}
+    <div class="pn">${g==='sucre'?'<a href="#sale">← Salé</a>':'<span></span>'}${g==='sale'?'<a href="#sucre">Sucré →</a>':''}</div>${footer()}`;
 }
 
 /* ---------- chapitre ---------- */
@@ -282,7 +311,7 @@ function viewRecipe(r){
     <div class="ft"><h1 class="big">${esc(r.name)}</h1>${r.sub?`<p class="sub">${esc(r.sub)}</p>`:''}${pubLine(r)}</div>
     <div class="fm"><div><small>Temps</small><b>${esc(timeOf(r)||'—')}</b></div><div><small>Saison</small><b>${esc(sl(r))}</b></div><div><small>Pour</small><b>${esc(recBase+' '+recUnit)}</b></div>
       <div class="rt"><button class="tb" id="wake" type="button" aria-pressed="${!!wake}">Mode cuisine</button><button class="tb" type="button" data-act="print">Imprimer</button></div></div>
-    <div class="fb${ph?' ph3':''}">${ph?`<div class="ph"><img src="${esc(ph)}" alt="${esc(r.name)}" width="1000" height="1000"></div>`:''}
+    <div class="fb${ph?' ph3':''}">${ph?`<div class="ph fr"><img src="${esc(ph)}" alt="${esc(r.name)}"></div>`:''}
       <div><h3 class="t">Ingrédients</h3>
         <div class="pm" role="group" aria-label="Nombre de portions"><span>Pour</span><button type="button" data-pm="-1" aria-label="Moins">−</button><output id="pn">${recN}</output><button type="button" data-pm="1" aria-label="Plus">+</button><span>${esc(recUnit)}</span></div>
         ${baseGuess?'<p class="hint" style="margin:0 0 6px">Quantités prévues pour 4 personnes.</p>':''}${ings}<p class="hint">Touche un ingrédient pour le cocher.</p></div>
@@ -299,7 +328,7 @@ document.addEventListener('click',e=>{ const b=e.target.closest('[data-pm]'); if
 function viewSeasons(){
   const order = SAISONS.map((m,i)=>[m,i]).sort((a,b)=>((a[1]-MONTH+12)%12)-((b[1]-MONTH+12)%12));
   const line = (lab,arr) => arr && arr.length ? `<div class="sl"><b>${lab}</b><div class="its">${arr.map(itemHtml).join('')}</div></div>` : '';
-  main.innerHTML = `${crumb('<a href="#recettes">Recettes</a>')}
+  main.innerHTML = `${crumb('<a href="#guide">Tips</a>')}
     <div class="chh"><h1 class="big">Saisons</h1><p class="lede">Mois par mois : ce qui pousse, ce qui se pêche, ce qui sent bon.</p>
       <div class="jump">${SAISONS.map((m,i)=>`<button type="button" data-go="m-${i}" aria-current="${i===MONTH}">${MABR[i]}</button>`).join('')}</div></div>
     <div class="slist">${order.map(([m,i])=>`<section class="smonth" id="m-${i}">
@@ -311,9 +340,9 @@ function viewSeasons(){
 function viewGuide(){
   const G=GUIDE;
   const sec=(id,t,sub,body)=>`<section class="gsec" id="g-${id}"><h2>${t}</h2><p class="gs">${sub}</p>${body}</section>`;
-  main.innerHTML = `${crumb('<a href="#recettes">Recettes</a>')}
+  main.innerHTML = `${crumb()}
     <div class="chh"><h1 class="big">Tips</h1><p class="lede">À garder sous la main.</p>
-      <div class="jump"><button type="button" data-go="g-viande">Viandes</button><button type="button" data-go="g-poisson">Poissons</button><button type="button" data-go="g-legumes">Légumes</button><button type="button" data-go="g-out">Outils</button><button type="button" data-go="g-stock">Frigo & placard</button><button type="button" data-go="g-tech">Techniques</button><button type="button" data-go="g-egg">Œufs</button>${G.V?'<button type="button" data-go="g-voc">Vocabulaire</button>':''}</div></div>
+      <div class="jump"><a href="#saisons">Saisons</a><button type="button" data-go="g-viande">Viandes</button><button type="button" data-go="g-poisson">Poissons</button><button type="button" data-go="g-legumes">Légumes</button><button type="button" data-go="g-out">Outils</button><button type="button" data-go="g-stock">Frigo & placard</button><button type="button" data-go="g-tech">Techniques</button><button type="button" data-go="g-egg">Œufs</button>${G.V?'<button type="button" data-go="g-voc">Vocabulaire</button>':''}</div></div>
     ${sec('viande','Cuisson des viandes','Temps au kilo, au four.',cuissonBlock('viande'))}
     ${sec('poisson','Cuisson des poissons','Entiers au kilo, filets et pavés à l\'épaisseur.',cuissonBlock('poisson'))}
     ${sec('legumes','Cuisson des légumes','À l\'eau ou rôtis au four.',`<p class="cin">${esc(CUISSON.eau.intro)}</p>${simpleTable('À l\'eau',CUISSON.eau.rows)}<p class="cin" style="margin-top:26px">${esc(CUISSON.four.intro)}</p>${simpleTable('Au four',CUISSON.four.rows)}`)}
@@ -443,11 +472,14 @@ function route(){
     editing=null;
   }
   if(st.q.trim()){ key='q'; buildNav(''); viewSearch(st.q.trim()); document.title='Recherche · eats julaï'; return; }
+  const pst = (m=h.match(/^publication-(r[A-Za-z0-9_-]+)$/)) && D.find(x=>x.id===m[1]);
+  if(pst){ key=h; buildNav('pub'); viewPost(pst); document.title=pst.name+' · eats julaï'; if(key!==lastKey){ window.scrollTo(0,0); lastKey=key; } return; }
   const rec = (m=h.match(/^(?:recette-)?(r[A-Za-z0-9_-]+)$/)) && D.find(x=>x.id===m[1]);
   if(rec){ key=h; buildNav('rec'); viewRecipe(rec); document.title = rec.name+' · eats julaï'; }
   else if(h==='recettes'||h==='sommaire'){ key='recettes'; buildNav('rec'); viewRecettes(); document.title='Recettes · eats julaï'; }
+  else if(GROUPS[h]){ key=h; buildNav('rec'); viewGroup(h); document.title=GROUPS[h].t+' · eats julaï'; }
   else if(h==='sommaire-liste'){ key='recettes'; buildNav('rec'); viewRecettes(); document.title='Recettes · eats julaï'; requestAnimationFrame(()=>$('sommaire-liste').scrollIntoView()); return; }
-  else if(h==='saisons'){ key=h; buildNav('sai'); viewSeasons(); document.title='Saisons · eats julaï'; }
+  else if(h==='saisons'){ key=h; buildNav('tips'); viewSeasons(); document.title='Saisons · eats julaï'; }
   else if(h==='guide'){ key=h; buildNav('tips'); viewGuide(); document.title='Tips · eats julaï'; }
   else if((m=h.match(/^chapitre-([1-7])$/))){ const c=CH[+m[1]-1]; key=h; buildNav('rec'); viewChapter(c); document.title=c.title+' · eats julaï'; }
   else { key='home'; buildNav('pub'); viewHome(); document.title='eats julaï · carnet de cuisine'; }
@@ -457,6 +489,8 @@ window.addEventListener('hashchange', ()=>{ if(editing && location.hash!==editHa
 $('q').addEventListener('input', e=>{ st.q=e.target.value; route(); });
 $('q').addEventListener('keydown', e=>{ if(e.key==='Escape'){ e.target.value=''; st.q=''; route(); } });
 document.addEventListener('click', e=>{
+  if(e.target.closest('#nav .dd')){ if(matchMedia('(hover:hover)').matches){ setDD(false); location.hash='recettes'; } else setDD($('ddp').hidden); return; }
+  if(!e.target.closest('#ddp')) setDD(false);
   if(e.target.closest('.foot .sig')){ const t=Date.now(); const c=(e.target._c=(t-(e.target._t||0)<700?(e.target._c||0):0)+1); e.target._t=t;
     if(c>=3){ e.target._c=0; ADMIN=!ADMIN; try{ ADMIN?localStorage.setItem('julai-admin','1'):localStorage.removeItem('julai-admin'); }catch(x){} route(); toast(ADMIN?'Mode édition activé sur cet appareil.':'Mode lecture.'); } return; }
   const act=e.target.closest('[data-act]');
@@ -489,6 +523,11 @@ document.addEventListener('click', e=>{
   if(ing){ const k=ing.dataset.k, on=!done.has(k); on?done.add(k):done.delete(k); ing.setAttribute('aria-pressed',on); return; }
 });
 document.addEventListener('submit', e=>e.preventDefault());
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') setDD(false); });
+/* à la souris, le menu s'ouvre au survol */
+if(matchMedia('(hover:hover)').matches){ let t; const bar=document.querySelector('.bar');
+  bar.addEventListener('mouseover',e=>{ if(e.target.closest('#nav .dd')||e.target.closest('#ddp')){ clearTimeout(t); setDD(true); } });
+  bar.addEventListener('mouseleave',()=>{ t=setTimeout(()=>setDD(false),180); }); }
 
 /* ---------- démarrage : lecture de recipes.json ---------- */
 async function boot(){
