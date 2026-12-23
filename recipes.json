@@ -1386,52 +1386,6 @@
     "id": "r22"
   },
   {
-    "chap": 7,
-    "groups": [
-      {
-        "i": [
-          "100 g de beurre",
-          "100 g de sucre",
-          "60 g de cassonade",
-          "3 œufs",
-          "270 g de farine",
-          "2 c.à.c de levure",
-          "1 pincée de sel",
-          "50 g d'huile neutre",
-          "100 g de crème entière liquide",
-          "un peu de vanille liquide",
-          "22 g de cacao tamisé"
-        ],
-        "t": ""
-      },
-      {
-        "i": [
-          "100 g de chocolat noir",
-          "20 g d'huile neutre",
-          "25 g de pralin"
-        ],
-        "t": "Glaçage"
-      }
-    ],
-    "meta": [],
-    "name": "Marbré vanille-chocolat",
-    "note": "Vraiment le meilleur gâteau pour le goûter, et ce glaçage est délicieux !",
-    "order": 230,
-    "saison": "Toutes",
-    "steps": [
-      "Préchauffe le four à 175 °C et beurre ton moule.",
-      "Crème le beurre avec les sucres, ajoute les œufs, puis mélange le tout.",
-      "Incorpore les ingrédients secs (farine, levure, sel), puis les humides (huile, crème, vanille) en deux fois.",
-      "Divise la pâte à peu près en deux et ajoute le cacao tamisé dans l'une.",
-      "Verse en alternant les deux pâtes plusieurs fois dans le moule, puis fais des petits dessins avec un couteau.",
-      "Cuis 45–55 min, en surveillant bien pour que le gâteau ne soit pas sec.",
-      "Verse le mélange chocolat fondu + huile + pralin et laisse figer avant de manger."
-    ],
-    "sub": "glaçage chocolat noir et pralin",
-    "id": "r23",
-    "photo": "photos/r23.webp"
-  },
-  {
     "chap": 5,
     "groups": [
       {
@@ -1621,7 +1575,7 @@
     ],
     "meta": [],
     "name": "Tarte aux figues & framboises",
-    "note": "Super dessert effet waouh, et facile ! Tu peux aussi mettre seulement des framboises : c'est juste une bonne base de tarte avec un coulis de fruits, des fruits et une ganache à la vanille. La ganache se prépare la veille, mais ça ne prend pas trop de temps.",
+    "note": "",
     "order": 260,
     "saison": "Été",
     "steps": [
@@ -2286,7 +2240,7 @@
       ]
     ],
     "name": "Cookies double chocolat et fleur de sel",
-    "note": "D'après Aurélien Cohen. Les boules crues se gardent 1 mois au congélateur dans un sac fermé : tu peux en cuire quelques-unes à la fois. Les cookies cuits se gardent 1 à 2 jours dans une boîte hermétique.",
+    "note": "",
     "order": 75,
     "saison": "Toutes",
     "steps": [
