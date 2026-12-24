@@ -1419,7 +1419,7 @@
         "15 min"
       ]
     ],
-    "name": "Ceviche de bar, sauce orange et citron vert",
+    "name": "Ceviche de bar",
     "note": "Congèle le bar ou achète un bar de ligne frais chez ton poissonnier : la congélation aide aussi à la découpe. Marinade uniquement aux agrumes, mais tu peux ajouter du lait de coco pour quelque chose de plus crémeux.",
     "order": 240,
     "saison": "Toutes",
@@ -1436,7 +1436,7 @@
       "Ajoute l'huile d'olive et la coriandre ciselée.",
       "Sers bien frais avec des frites de patates douces."
     ],
-    "sub": "bar, avocat, tomates, coriandre",
+    "sub": "sauce orange et citron vert",
     "id": "r24",
     "photo": "photos/r24.webp"
   },
