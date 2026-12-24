@@ -156,7 +156,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 
 /* ---------- fiche recette ---------- */
 .ft{padding-bottom:22px;border-bottom:3px solid var(--ink)}
-.ft .big{max-width:20ch;font-size:clamp(36px,5vw,64px);line-height:1}
+.ft .big{max-width:30ch;font-size:clamp(36px,5vw,64px);line-height:1}
 .ft .sub{font-weight:500;font-size:clamp(19px,2vw,24px);line-height:1.3;margin:16px 0 0;color:var(--soft);max-width:70ch}
 .fm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;border-bottom:1px solid var(--ink)}
 .fm div{padding:12px 14px 12px 0}
