@@ -302,6 +302,7 @@ function viewRecipe(r){
   const c = r.ch, sib = D.filter(x=>x.ch===c), k = sib.indexOf(r);
   const prev = k>0?sib[k-1]:null, next = k<sib.length-1?sib[k+1]:null;
   const nc = !next ? CH.slice(c.n).find(x=>D.some(y=>y.ch===x)) : null, nf = nc && D.find(y=>y.ch===nc);
+  const pc = !prev ? CH.slice(0,c.n-1).reverse().find(x=>D.some(y=>y.ch===x)) : null, pl = pc && D.filter(y=>y.ch===pc).pop();
   const ph = photoOf(r);
   const ings = r.groups.map((g,gi)=>`${g.t?`<p class="grp">${esc(g.t)}</p>`:''}${(g.i||[]).map((it,ii)=>{
     const key=r.id+'-'+gi+'-'+ii; return `<button class="ing" type="button" data-k="${key}" data-t="${esc(it)}" aria-pressed="${done.has(key)}">${ingInner(it)}</button>`;}).join('')}`).join('');
@@ -309,7 +310,7 @@ function viewRecipe(r){
   const steps = r.steps.length ? parts.map(p=>`${p.t?`<h4>${esc(p.t)}</h4>`:''}${p.l.length?`<ol>${p.l.map(s=>`<li>${lk(esc(s))}</li>`).join('')}</ol>`:''}`).join('')
     : '<p class="pending">Les étapes sont encore à écrire dans le carnet.</p>';
   main.innerHTML = `<div class="rtop">${crumb('<a href="#recettes">Recettes</a>',`<a href="#chapitre-${c.n}">${esc(c.title)}</a>`)}
-    <div class="pn">${prev?`<a href="#recette-${prev.id}">← ${esc(short(prev.name))}</a>`:'<span></span>'}${next?`<a href="#recette-${next.id}">${esc(short(next.name))} →</a>`:nf?`<a class="nch" href="#recette-${nf.id}"><small>Chapitre suivant</small>${esc(nc.short)} →</a>`:''}</div></div>
+    <div class="pn">${prev?`<a href="#recette-${prev.id}">← ${esc(short(prev.name))}</a>`:pl?`<a class="nch pch" href="#recette-${pl.id}"><small>Chapitre précédent</small>← ${esc(pc.short)}</a>`:'<span></span>'}${next?`<a href="#recette-${next.id}">${esc(short(next.name))} →</a>`:nf?`<a class="nch" href="#recette-${nf.id}"><small>Chapitre suivant</small>${esc(nc.short)} →</a>`:''}</div></div>
     <div class="ft"><h1 class="big">${esc(r.name)}</h1>${r.sub?`<p class="sub">${esc(r.sub)}</p>`:''}${pubLine(r)}</div>
     <div class="fm"><div><small>Temps</small><b>${esc(timeOf(r)||'—')}</b></div><div><small>Saison</small><b>${esc(sl(r))}</b></div><div><small>Pour</small><b>${esc(recBase+' '+recUnit)}</b></div>
       <div class="rt"><button class="tb" id="wake" type="button" aria-pressed="${!!wake}">Mode cuisine</button><button class="tb" type="button" data-act="print">Imprimer</button></div></div>
