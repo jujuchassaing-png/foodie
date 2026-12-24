@@ -845,66 +845,6 @@
     "id": "r13"
   },
   {
-    "chap": 3,
-    "groups": [
-      {
-        "i": [
-          "2 grandes tranches de pain",
-          "150 g de ricotta",
-          "le jus et le zeste de ½ citron",
-          "300 g de butternut ou de potimarron",
-          "1 c.à.s d'huile d'olive",
-          "sel",
-          "2 c.à.s de pignons de pin"
-        ],
-        "t": "La tartine"
-      },
-      {
-        "i": [
-          "1 botte de basilic (environ 30 g)",
-          "30 g de parmesan",
-          "2 c.à.s de pignons",
-          "8 c.à.s d'huile d'olive",
-          "sel"
-        ],
-        "t": "Pesto"
-      }
-    ],
-    "meta": [
-      [
-        "Portions",
-        "2 tartines"
-      ],
-      [
-        "Préparation",
-        "10 min"
-      ],
-      [
-        "Cuisson",
-        "25 min à 200 °C"
-      ]
-    ],
-    "name": "Tartine ricotta et butternut",
-    "note": "Les [tomates confites](#recette-r11) marchent aussi.",
-    "order": 140,
-    "saison": "Automne",
-    "steps": [
-      "## Le butternut",
-      "Préchauffe le four à 200 °C.",
-      "Coupe le butternut en fines tranches et mélange-les avec l'huile d'olive et du sel.",
-      "Fais-les rôtir 25 min, jusqu'à ce qu'elles soient dorées.",
-      "## Le pesto",
-      "Mixe le basilic, le parmesan, les pignons, l'huile d'olive et le sel.",
-      "## Le montage",
-      "Fais toaster les pignons à sec dans une poêle, quelques minutes.",
-      "Mélange la ricotta avec le jus et le zeste de citron.",
-      "Fais griller le pain, étale la ricotta, puis dépose le butternut.",
-      "Ajoute le pesto et les pignons toastés."
-    ],
-    "sub": "pesto basilic-pignons",
-    "id": "r14"
-  },
-  {
     "chap": 4,
     "groups": [
       {
