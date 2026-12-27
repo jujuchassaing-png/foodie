@@ -44,6 +44,11 @@ function fmtTotal(t){
   const h = Math.floor(r/60), m = r%60; return h+' h'+(m?' '+m:'');
 }
 const timeOf = r => fmtTotal(totalMin(r));
+/* temps affichés : préparation d'abord, puis le reste dans l'ordre du carnet ; jamais les portions */
+const timesOf = r => { const t=(r.meta||[]).filter(m=>!/^portions?$/i.test(m[0])); return t.filter(m=>/^pr[ée]paration$/i.test(m[0])).concat(t.filter(m=>!/^pr[ée]paration$/i.test(m[0]))); };
+const noTemp = v => String(v).replace(/\s*à\s*\d+\s*°\s*C/gi,'').trim();
+const timeLine = r => { const t=timesOf(r), p=t.find(m=>/^pr[ée]paration$/i.test(m[0])), c=t.find(m=>/^cuisson$/i.test(m[0]));
+  const l=[p&&'Prép. '+noTemp(p[1]), c&&'Cuisson '+noTemp(c[1])].filter(Boolean); return l.length ? l.join(' · ') : timeOf(r); };
 
 /* ---------- données ----------
    BASE  : les recettes de recipes.json
@@ -157,8 +162,8 @@ const chBoxes = () => `<div class="chs">${CH.map((c,i)=>{ const [b,f]=BOX[i%3]; 
 
 /* ---------- accueil : les publications, la plus récente à la une ---------- */
 const post = r => { const ph=photoOf(r);
-  return `<a class="post" href="#publication-${r.id}"><div class="pt"><p class="pd"><span>${esc(r.ch.short)}</span>${r.date?`<time datetime="${esc(r.date)}">${esc(fdate(r.date))}</time>`:''}</p><h3>${esc(r.name)}</h3>${r.sub?`<p class="ps">${esc(r.sub)}</p>`:''}${r.mot?`<p class="pm">« ${esc(r.mot)} »</p>`:''}<p class="pi">${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</p></div>${ph?`<span class="pp fr"><img src="${esc(ph)}" alt="" loading="lazy"></span>`:''}</a>`; };
-const uneBlock = u => { if(!u) return ''; const ph=photoOf(u), info=[timeOf(u), sl(u)].filter(Boolean).join(' · ');
+  return `<a class="post" href="#publication-${r.id}"><div class="pt"><p class="pd"><span>${esc(r.ch.short)}</span>${r.date?`<time datetime="${esc(r.date)}">${esc(fdate(r.date))}</time>`:''}</p><h3>${esc(r.name)}</h3>${r.sub?`<p class="ps">${esc(r.sub)}</p>`:''}${r.mot?`<p class="pm">« ${esc(r.mot)} »</p>`:''}<p class="pi">${esc([timeLine(r),sl(r)].filter(Boolean).join(' · '))}</p></div>${ph?`<span class="pp fr"><img src="${esc(ph)}" alt="" loading="lazy"></span>`:''}</a>`; };
+const uneBlock = u => { if(!u) return ''; const ph=photoOf(u), info=[timeLine(u), sl(u)].filter(Boolean).join(' · ');
   return `<a class="lead${ph?'':' np'}" href="#publication-${u.id}">
       ${ph?`<div class="ph fr"><img src="${esc(ph)}" alt="${esc(u.name)}"></div>`:''}
       <div class="tx"><p class="k"><span>À la une</span> · ${esc(u.ch.short)}</p><h2><span>${esc(u.name)}</span></h2>
@@ -196,7 +201,7 @@ function viewPost(r){
       <p class="pd">${esc(top)}</p><h1 class="big">${esc(r.name)}</h1>${r.sub?`<p class="sub">${esc(r.sub)}</p>`:''}
       ${r.mot?`<div class="pbody">${esc(r.mot).split(/\n{2,}/).map(p=>`<p>${p.replace(/\n/g,'<br>')}</p>`).join('')}</div>`:''}
       ${ph?`<figure class="pfig fr"><img src="${esc(ph)}" alt="${esc(r.name)}"></figure>`:''}
-      <a class="tocard" href="#recette-${r.id}"><span><small>La recette</small><b>${esc(short(r.name))}</b><em>${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</em></span><span class="go2">Voir la recette →</span></a>
+      <a class="tocard" href="#recette-${r.id}"><span><small>La recette</small><b>${esc(short(r.name))}</b><em>${esc([timeLine(r),sl(r)].filter(Boolean).join(' · '))}</em></span><span class="go2">Voir la recette →</span></a>
     </article>${footer()}`;
 }
 
@@ -312,7 +317,7 @@ function viewRecipe(r){
   main.innerHTML = `<div class="rtop">${crumb('<a href="#recettes">Recettes</a>',`<a href="#chapitre-${c.n}">${esc(c.title)}</a>`)}
     <div class="pn">${prev?`<a href="#recette-${prev.id}">← ${esc(short(prev.name))}</a>`:pl?`<a class="nch pch" href="#recette-${pl.id}"><small>Chapitre précédent</small>← ${esc(pc.short)}</a>`:'<span></span>'}${next?`<a href="#recette-${next.id}">${esc(short(next.name))} →</a>`:nf?`<a class="nch" href="#recette-${nf.id}"><small>Chapitre suivant</small>${esc(nc.short)} →</a>`:''}</div></div>
     <div class="ft"><h1 class="big">${esc(r.name)}</h1>${r.sub?`<p class="sub">${esc(r.sub)}</p>`:''}${pubLine(r)}</div>
-    <div class="fm"><div><small>Temps</small><b>${esc(timeOf(r)||'—')}</b></div><div><small>Saison</small><b>${esc(sl(r))}</b></div><div><small>Pour</small><b>${esc(recBase+' '+recUnit)}</b></div>
+    <div class="fm${timesOf(r).length===3?' m2':''}" style="--n:${timesOf(r).length+1}">${timesOf(r).map(m=>`<div><small>${esc(m[0])}</small><b>${esc(m[1])}</b></div>`).join('')}<div><small>Saison</small><b>${esc(sl(r))}</b></div>
       <div class="rt"><button class="tb" id="wake" type="button" aria-pressed="${!!wake}">Mode cuisine</button><button class="tb" type="button" data-act="print">Imprimer</button></div></div>
     <div class="fb${ph?' ph3':''}">${ph?`<div class="ph fr"><img src="${esc(ph)}" alt="${esc(r.name)}"></div>`:''}
       <div><h3 class="t">Ingrédients</h3>
