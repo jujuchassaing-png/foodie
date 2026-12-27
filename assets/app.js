@@ -91,7 +91,7 @@ const une = () => NEWEST.find(r=>r.une) || NEWEST.find(r=>inSeason(r)&&r.photo) 
 const fdate = d => { const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||''); return m ? new Date(+m[1],m[2]-1,+m[3]).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}) : ''; };
 const today = () => { const t=new Date(); return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0'); };
 /* le petit encadré « mon mot » : ce que j'en dis */
-const motBox = r => r.mot ? `<div class="mot"><b>Mon mot</b>${esc(r.mot).replace(/\n/g,'<br>')}</div>` : '';
+const motBox = r => r.mot ? `<div class="mot">${esc(r.mot).replace(/\n/g,'<br>')}</div>` : '';
 const pubLine = r => r.date ? `<p class="pub">Publiée le ${esc(fdate(r.date))}</p>` : '';
 
 const st = {q:'', season:NOW_SEASON, feed:10, grp:'tout'};
