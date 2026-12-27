@@ -783,7 +783,7 @@
       "## Le service",
       "Sers les boulettes avec le houmous, la salade d'herbes, des pitas et de la semoule !"
     ],
-    "sub": "houmous, salade d'herbes, pitas et semoule",
+    "sub": "houmous, salade d'herbes",
     "id": "r12",
     "photo": "photos/r12.webp",
     "date": "2026-11-25"
@@ -967,15 +967,6 @@
           "menthe ou persil"
         ],
         "t": "Salade d'orzo"
-      },
-      {
-        "i": [
-          "4 c.à.s de yaourt grec",
-          "½ gousse d'ail râpée",
-          "sel",
-          "filet de jus de citron"
-        ],
-        "t": "Yaourt à l'ail"
       }
     ],
     "meta": [
@@ -993,7 +984,7 @@
       ]
     ],
     "name": "Boulettes sauce tomate",
-    "note": "En option : une cuillère d'huile pimentée sur le yaourt, ou des pistaches concassées sur la salade. Pour gagner du temps, lance les courgettes au four avant de préparer les boulettes : tout le reste se fait pendant qu'elles rôtissent.",
+    "note": "En option : une cuillère d'huile pimentée sur les boulettes, ou des pistaches concassées sur la salade. Pour gagner du temps, lance les courgettes au four avant de préparer les boulettes : tout le reste se fait pendant qu'elles rôtissent.",
     "order": 160,
     "saison": "Été",
     "steps": [
@@ -1011,12 +1002,10 @@
       "## L'orzo",
       "Cuis l'orzo 8 min dans l'eau bouillante salée. Égoutte-le et laisse-le tiédir.",
       "Mélange l'orzo avec les courgettes, la fêta émiettée, le citron confit, le jus de citron, l'huile d'olive et les herbes.",
-      "## Le yaourt à l'ail",
-      "Mélange le yaourt avec l'ail, le sel et le citron.",
       "## Le dressage",
-      "Étale le yaourt dans l'assiette. Dépose les boulettes et la sauce dessus, puis la salade à côté. Finis avec des herbes et un filet d'huile d'olive."
+      "Dépose les boulettes et la sauce dans l'assiette, puis la salade à côté. Finis avec des herbes et un filet d'huile d'olive."
     ],
-    "sub": "salade d'orzo, courgettes, fêta et citron confit, yaourt à l'ail",
+    "sub": "salade d'orzo, courgettes, fêta et citron confit",
     "id": "r16",
     "date": "2026-11-25"
   },
