@@ -225,7 +225,7 @@
         "25 min à 200 °C"
       ]
     ],
-    "name": "Aubergines et figues rôties",
+    "name": "Aubergines & figues rôties",
     "note": "À servir avec du pita ou de la semoule.",
     "order": 40,
     "saison": "Automne",
@@ -1706,7 +1706,7 @@
         "15 min"
       ]
     ],
-    "name": "Salade d'orzo et de courgettes",
+    "name": "Salade d'orzo & de courgettes",
     "note": "Pas aussi frais qu'une salade de tomates, mais léger et quand même un peu consistant : parfait pour l'été. Le citron confit apporte un peu de sel et du goût. Tu peux ajouter de la fêta. À manger froid évidemment.",
     "order": 280,
     "saison": "Été",
@@ -1787,7 +1787,7 @@
         "25 min à 200 °C"
       ]
     ],
-    "name": "Courgettes rôties au miel et au parmesan",
+    "name": "Courgettes rôties au miel & au parmesan",
     "note": "Trop facile et trop bon.",
     "order": 290,
     "saison": "Été",
@@ -2013,7 +2013,7 @@
         "30 min à 200 °C"
       ]
     ],
-    "name": "Pâtes au potimarron rôti et burrata",
+    "name": "Pâtes au potimarron rôti & burrata",
     "note": "",
     "order": 320,
     "saison": "Automne",
@@ -2246,7 +2246,7 @@
         "14 min à 170 °C"
       ]
     ],
-    "name": "Cookies double chocolat et fleur de sel",
+    "name": "Cookies double chocolat & fleur de sel",
     "note": "",
     "order": 75,
     "saison": "Toutes",
