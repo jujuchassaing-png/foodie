@@ -39,7 +39,8 @@
       "Cuis 1 minute de chaque côté."
     ],
     "sub": "",
-    "id": "r01"
+    "id": "r01",
+    "date": "2026-11-25"
   },
   {
     "chap": 6,
@@ -87,7 +88,8 @@
       "Pour finir, ajoute un filet d'huile d'olive."
     ],
     "sub": "fêta, citron confit, herbes fraîches",
-    "id": "r02"
+    "id": "r02",
+    "date": "2026-11-25"
   },
   {
     "chap": 4,
@@ -172,7 +174,8 @@
       "Parsème de pistaches, de coriandre et de zaatar."
     ],
     "sub": "pois chiches, carottes et citron confit",
-    "id": "r03"
+    "id": "r03",
+    "date": "2026-11-25"
   },
   {
     "chap": 6,
@@ -243,7 +246,8 @@
       "Ajoute les pistaches, la menthe, le zaatar et le zeste de citron, avec un dernier filet d'huile d'olive."
     ],
     "sub": "fêta fouettée, sauce harissa-miel, pistaches, menthe, zaatar",
-    "id": "r04"
+    "id": "r04",
+    "date": "2026-11-25"
   },
   {
     "chap": 4,
@@ -312,7 +316,8 @@
     ],
     "sub": "",
     "id": "r05",
-    "photo": "photos/r05.webp"
+    "photo": "photos/r05.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 3,
@@ -384,7 +389,8 @@
       "Dresse le chou, le potimarron et les pois chiches, puis nappe de sauce tahini et parsème de persil."
     ],
     "sub": "chou rouge, pois chiches croustillants, sauce tahini",
-    "id": "r06"
+    "id": "r06",
+    "date": "2026-11-25"
   },
   {
     "chap": 7,
@@ -427,7 +433,8 @@
     ],
     "sub": "",
     "id": "r07",
-    "photo": "photos/r07.webp"
+    "photo": "photos/r07.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 5,
@@ -498,7 +505,8 @@
       "Garnis de farce et parsème de crumble."
     ],
     "sub": "fromage frais, saumon fumé, crumble de chapelure et parmesan",
-    "id": "r08"
+    "id": "r08",
+    "date": "2026-11-25"
   },
   {
     "chap": 4,
@@ -583,7 +591,8 @@
       "Parsème de coriandre et sers avec du riz ou des naans."
     ],
     "sub": "",
-    "id": "r09"
+    "id": "r09",
+    "date": "2026-11-25"
   },
   {
     "chap": 3,
@@ -647,7 +656,8 @@
       "Dépose les poireaux, puis arrose de sauce."
     ],
     "sub": "pistaches, piment, miel & menthe",
-    "id": "r10"
+    "id": "r10",
+    "date": "2026-11-25"
   },
   {
     "chap": 6,
@@ -689,7 +699,8 @@
       "Sers avec des pâtes, une tartine, ou en accompagnement d'un poisson ou d'une viande."
     ],
     "sub": "",
-    "id": "r11"
+    "id": "r11",
+    "date": "2026-11-25"
   },
   {
     "chap": 4,
@@ -774,7 +785,8 @@
     ],
     "sub": "houmous, salade d'herbes, pitas et semoule",
     "id": "r12",
-    "photo": "photos/r12.webp"
+    "photo": "photos/r12.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 6,
@@ -842,7 +854,8 @@
       "Parsème de citron confit, d'herbes et de cacahuètes, avec un filet d'huile d'olive."
     ],
     "sub": "citron confit, sauce yaourt-fêta, herbes",
-    "id": "r13"
+    "id": "r13",
+    "date": "2026-11-25"
   },
   {
     "chap": 4,
@@ -913,7 +926,8 @@
       "Sers le curry sur le riz avec les légumes, la cébette ciselée et la coriandre."
     ],
     "sub": "citron vert, lait de coco, gingembre, chili",
-    "id": "r15"
+    "id": "r15",
+    "date": "2026-11-25"
   },
   {
     "chap": 4,
@@ -1003,7 +1017,8 @@
       "Étale le yaourt dans l'assiette. Dépose les boulettes et la sauce dessus, puis la salade à côté. Finis avec des herbes et un filet d'huile d'olive."
     ],
     "sub": "salade d'orzo, courgettes, fêta et citron confit, yaourt à l'ail",
-    "id": "r16"
+    "id": "r16",
+    "date": "2026-11-25"
   },
   {
     "chap": 7,
@@ -1037,7 +1052,8 @@
     ],
     "sub": "",
     "id": "r17",
-    "photo": "photos/r17.webp"
+    "photo": "photos/r17.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 3,
@@ -1102,7 +1118,8 @@
       "Pose-les sur du papier absorbant, puis sers-les chauds avec la sauce au yaourt."
     ],
     "sub": "sauce au yaourt",
-    "id": "r18"
+    "id": "r18",
+    "date": "2026-11-25"
   },
   {
     "chap": 2,
@@ -1141,7 +1158,8 @@
     ],
     "sub": "pour toutes les tartes sucrées ou pour des petits sablés",
     "id": "r19",
-    "photo": "photos/r19.webp"
+    "photo": "photos/r19.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 7,
@@ -1208,7 +1226,8 @@
     "sub": "praliné croustillant",
     "id": "r20",
     "photo": "photos/r20.webp",
-    "une": true
+    "une": true,
+    "date": "2026-11-25"
   },
   {
     "chap": 5,
@@ -1265,7 +1284,8 @@
       "Dresse le poisson et nappe-le généreusement de sauce."
     ],
     "sub": "",
-    "id": "r21"
+    "id": "r21",
+    "date": "2026-11-25"
   },
   {
     "chap": 3,
@@ -1323,7 +1343,8 @@
       "Termine par la coriandre juste avant de servir."
     ],
     "sub": "",
-    "id": "r22"
+    "id": "r22",
+    "date": "2026-11-25"
   },
   {
     "chap": 7,
@@ -1368,7 +1389,8 @@
       "Verse le mélange chocolat fondu + huile + pralin et laisse figer avant de manger."
     ],
     "sub": "glaçage chocolat noir et pralin",
-    "id": "r23"
+    "id": "r23",
+    "date": "2026-11-25"
   },
   {
     "chap": 5,
@@ -1438,7 +1460,8 @@
     ],
     "sub": "sauce orange et citron vert",
     "id": "r24",
-    "photo": "photos/r24.webp"
+    "photo": "photos/r24.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 6,
@@ -1517,7 +1540,8 @@
       "Termine avec un filet d'huile d'olive, le zéste de citron et le zaatar ou le piment d'Espelette."
     ],
     "sub": "sauce verte à la coriandre, fêta et croûtons",
-    "id": "r25"
+    "id": "r25",
+    "date": "2026-11-25"
   },
   {
     "chap": 7,
@@ -1573,7 +1597,8 @@
       "Termine avec les figues rôties et des figues fraîches coupées. Ajoute un dernier filet de miel."
     ],
     "sub": "coulis figue-framboise, ganache montée vanille",
-    "id": "r26"
+    "id": "r26",
+    "date": "2026-11-25"
   },
   {
     "chap": 4,
@@ -1651,7 +1676,8 @@
     ],
     "sub": "",
     "id": "r27",
-    "photo": "photos/r27.webp"
+    "photo": "photos/r27.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 3,
@@ -1691,7 +1717,7 @@
         "15 min"
       ]
     ],
-    "name": "Salade d'orzo et de courgettes, citron confit, menthe et basilic",
+    "name": "Salade d'orzo et de courgettes",
     "note": "Pas aussi frais qu'une salade de tomates, mais léger et quand même un peu consistant : parfait pour l'été. Le citron confit apporte un peu de sel et du goût. Tu peux ajouter de la fêta. À manger froid évidemment.",
     "order": 280,
     "saison": "Été",
@@ -1710,8 +1736,9 @@
       "Ajoute la fêta émiettée si tu en as.",
       "Mets au frais 30 min et sers bien froid."
     ],
-    "sub": "orzo, courgettes rôties, sauce menthe-basilic",
-    "id": "r28"
+    "sub": "citron confit, menthe et basilic",
+    "id": "r28",
+    "date": "2026-11-25"
   },
   {
     "chap": 6,
@@ -1796,7 +1823,8 @@
     ],
     "sub": "pesto maison, burrata et roquette",
     "id": "r29",
-    "photo": "photos/r29.webp"
+    "photo": "photos/r29.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 6,
@@ -1877,7 +1905,8 @@
     ],
     "sub": "yaourt citronné, tahini & citron confit, herbes et amandes",
     "id": "r30",
-    "photo": "photos/r30.webp"
+    "photo": "photos/r30.webp",
+    "date": "2026-11-25"
   },
   {
     "chap": 4,
@@ -1962,7 +1991,8 @@
       "Garnis généreusement avec le poulet, les pois chiches, l'oignon rouge, la coriandre et la sauce au yaourt."
     ],
     "sub": "pois chiches croustillants, sauce au yaourt",
-    "id": "r31"
+    "id": "r31",
+    "date": "2026-11-25"
   },
   {
     "chap": 6,
@@ -2012,7 +2042,8 @@
       "Dresse avec le reste de la burrata déchirée, un filet d'huile d'olive et du parmesan !"
     ],
     "sub": "",
-    "id": "r32"
+    "id": "r32",
+    "date": "2026-11-25"
   },
   {
     "chap": 5,
@@ -2080,7 +2111,8 @@
       "Sers le riz, le poisson et la soupe de curry, puis parsème de coriandre, de cébette et de cacahuètes si tu veux."
     ],
     "sub": "gingembre, citron vert, riz, coriandre",
-    "id": "r33"
+    "id": "r33",
+    "date": "2026-11-25"
   },
   {
     "id": "r34",
@@ -2182,7 +2214,8 @@
       "Parsème généreusement d'herbes.",
       "Termine avec un filet d'huile d'olive et du piment d'Espelette."
     ],
-    "note": "Il est encore meilleur le lendemain : prépare-le la veille et réchauffe-le doucement. Il se congèle très bien, sans le riz ni les herbes."
+    "note": "Il est encore meilleur le lendemain : prépare-le la veille et réchauffe-le doucement. Il se congèle très bien, sans le riz ni les herbes.",
+    "date": "2026-11-25"
   },
   {
     "chap": 7,
@@ -2241,6 +2274,7 @@
       "Parsème chaque cookie d'une pincée de fleur de sel. Laisse 2 minutes sur la plaque, puis fais-les glisser sur une grille pour refroidir."
     ],
     "sub": "",
-    "id": "r47"
+    "id": "r47",
+    "date": "2026-12-04"
   }
 ]

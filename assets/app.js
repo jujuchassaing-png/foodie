@@ -156,8 +156,8 @@ const art = k => `<svg viewBox="0 0 200 165" aria-hidden="true"><g filter="url(#
 const chBoxes = () => `<div class="chs">${CH.map((c,i)=>{ const [b,f]=BOX[i%3]; return `<a href="#chapitre-${c.n}" style="--bgc:${b};--fg:${f}"><b>${esc(c.short)}</b><small>${plural(D.filter(r=>r.ch===c).length)}</small>${art(ARTK[i])}</a>`; }).join('')}<a href="#recettes" style="--bgc:#1f1e1c;--fg:#fff"><b>Toutes les recettes</b><small>${plural(D.length)}</small>${art('livre')}</a></div>`;
 
 /* ---------- accueil : les publications, la plus récente à la une ---------- */
-const post = r => { const ph=photoOf(r); const top=[r.date?fdate(r.date):'', r.ch.short].filter(Boolean).join(' · ');
-  return `<a class="post" href="#publication-${r.id}"><div class="pt"><p class="pd">${esc(top)}</p><h3>${esc(r.name)}</h3>${r.sub?`<p class="ps">${esc(r.sub)}</p>`:''}${r.mot?`<p class="pm">« ${esc(r.mot)} »</p>`:''}<p class="pi">${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</p></div>${ph?`<span class="pp fr"><img src="${esc(ph)}" alt="" loading="lazy"></span>`:''}</a>`; };
+const post = r => { const ph=photoOf(r);
+  return `<a class="post" href="#publication-${r.id}"><div class="pt"><p class="pd"><span>${esc(r.ch.short)}</span>${r.date?`<time datetime="${esc(r.date)}">${esc(fdate(r.date))}</time>`:''}</p><h3>${esc(r.name)}</h3>${r.sub?`<p class="ps">${esc(r.sub)}</p>`:''}${r.mot?`<p class="pm">« ${esc(r.mot)} »</p>`:''}<p class="pi">${esc([timeOf(r),sl(r)].filter(Boolean).join(' · '))}</p></div>${ph?`<span class="pp fr"><img src="${esc(ph)}" alt="" loading="lazy"></span>`:''}</a>`; };
 const uneBlock = u => { if(!u) return ''; const ph=photoOf(u), info=[timeOf(u), sl(u)].filter(Boolean).join(' · ');
   return `<a class="lead${ph?'':' np'}" href="#publication-${u.id}">
       ${ph?`<div class="ph fr"><img src="${esc(ph)}" alt="${esc(u.name)}"></div>`:''}
