@@ -25,6 +25,18 @@
       [
         "Portions",
         "15 crêpes"
+      ],
+      [
+        "Préparation",
+        "10 min"
+      ],
+      [
+        "Repos de la pâte",
+        "30 min"
+      ],
+      [
+        "Cuisson",
+        "30 min"
       ]
     ],
     "name": "Crêpes",
@@ -410,6 +422,10 @@
       }
     ],
     "meta": [
+      [
+        "Préparation",
+        "20 min"
+      ],
       [
         "Cuisson",
         "9 min à 180 °C"
@@ -1025,6 +1041,10 @@
     ],
     "meta": [
       [
+        "Préparation",
+        "15 min"
+      ],
+      [
         "Cuisson",
         "10 min à 180 °C"
       ]
@@ -1127,6 +1147,10 @@
     ],
     "meta": [
       [
+        "Préparation",
+        "10 min"
+      ],
+      [
         "Repos de la pâte",
         "30 min au frais"
       ],
@@ -1175,6 +1199,10 @@
       }
     ],
     "meta": [
+      [
+        "Préparation",
+        "45 min"
+      ],
       [
         "Pâte sablée",
         "30 min de repos + 25 min à 180 °C"
@@ -1363,7 +1391,16 @@
         "t": "Glaçage"
       }
     ],
-    "meta": [],
+    "meta": [
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Cuisson",
+        "45–55 min à 175 °C"
+      ]
+    ],
     "name": "Marbré vanille-chocolat",
     "note": "Vraiment le meilleur gâteau pour le goûter, et ce glaçage est délicieux !",
     "order": 230,
@@ -1571,7 +1608,20 @@
         "t": "Figues rôties"
       }
     ],
-    "meta": [],
+    "meta": [
+      [
+        "Préparation",
+        "45 min"
+      ],
+      [
+        "Repos de la ganache",
+        "1 nuit"
+      ],
+      [
+        "Cuisson",
+        "25 min à 170 °C + 15 min pour les figues"
+      ]
+    ],
     "name": "Tarte aux figues & framboises",
     "note": "",
     "order": 260,
