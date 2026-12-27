@@ -80,8 +80,8 @@ function prep(){
     r.meta=r.meta||[]; r.groups=r.groups||[]; r.steps=r.steps||[];
     r.hay = norm(r.name+' '+r.sub+' '+r.ch.title+' '+r.groups.map(g=>(g.i||[]).join(' ')).join(' '));
   });
-  /* ordre d'ajout : la dernière recette du fichier (ou la dernière créée ici) est la plus récente */
-  NEWEST = m.map(x=>D.find(r=>r.id===x.id)).filter(Boolean).reverse();
+  /* publications : seulement les recettes datées, la plus récente en premier */
+  NEWEST = D.filter(r=>r.date).sort((a,b)=>b.date.localeCompare(a.date));
 }
 const inSeason = r => r.saison==='Toutes' || r.saison===NOW_SEASON;
 /* à la une : la plus récente des recettes marquées « une »: true (une nouvelle recette l'est d'office),

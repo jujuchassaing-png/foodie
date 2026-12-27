@@ -51,8 +51,7 @@
       "Cuis 1 minute de chaque côté."
     ],
     "sub": "",
-    "id": "r01",
-    "date": "2026-11-25"
+    "id": "r01"
   },
   {
     "chap": 6,
@@ -100,8 +99,7 @@
       "Pour finir, ajoute un filet d'huile d'olive."
     ],
     "sub": "fêta, citron confit, herbes fraîches",
-    "id": "r02",
-    "date": "2026-11-25"
+    "id": "r02"
   },
   {
     "chap": 4,
@@ -186,8 +184,7 @@
       "Parsème de pistaches, de coriandre et de zaatar."
     ],
     "sub": "pois chiches, carottes et citron confit",
-    "id": "r03",
-    "date": "2026-11-25"
+    "id": "r03"
   },
   {
     "chap": 6,
@@ -258,8 +255,7 @@
       "Ajoute les pistaches, la menthe, le zaatar et le zeste de citron, avec un dernier filet d'huile d'olive."
     ],
     "sub": "fêta fouettée, sauce harissa-miel, pistaches, menthe, zaatar",
-    "id": "r04",
-    "date": "2026-11-25"
+    "id": "r04"
   },
   {
     "chap": 4,
@@ -328,8 +324,7 @@
     ],
     "sub": "",
     "id": "r05",
-    "photo": "photos/r05.webp",
-    "date": "2026-11-25"
+    "photo": "photos/r05.webp"
   },
   {
     "chap": 3,
@@ -401,8 +396,7 @@
       "Dresse le chou, le potimarron et les pois chiches, puis nappe de sauce tahini et parsème de persil."
     ],
     "sub": "chou rouge, pois chiches croustillants, sauce tahini",
-    "id": "r06",
-    "date": "2026-11-25"
+    "id": "r06"
   },
   {
     "chap": 7,
@@ -449,8 +443,7 @@
     ],
     "sub": "",
     "id": "r07",
-    "photo": "photos/r07.webp",
-    "date": "2026-11-25"
+    "photo": "photos/r07.webp"
   },
   {
     "chap": 5,
@@ -521,8 +514,7 @@
       "Garnis de farce et parsème de crumble."
     ],
     "sub": "fromage frais, saumon fumé, crumble de chapelure et parmesan",
-    "id": "r08",
-    "date": "2026-11-25"
+    "id": "r08"
   },
   {
     "chap": 4,
@@ -607,8 +599,7 @@
       "Parsème de coriandre et sers avec du riz ou des naans."
     ],
     "sub": "",
-    "id": "r09",
-    "date": "2026-11-25"
+    "id": "r09"
   },
   {
     "chap": 3,
@@ -672,8 +663,7 @@
       "Dépose les poireaux, puis arrose de sauce."
     ],
     "sub": "pistaches, piment, miel & menthe",
-    "id": "r10",
-    "date": "2026-11-25"
+    "id": "r10"
   },
   {
     "chap": 6,
@@ -715,8 +705,7 @@
       "Sers avec des pâtes, une tartine, ou en accompagnement d'un poisson ou d'une viande."
     ],
     "sub": "",
-    "id": "r11",
-    "date": "2026-11-25"
+    "id": "r11"
   },
   {
     "chap": 4,
@@ -801,8 +790,7 @@
     ],
     "sub": "houmous, salade d'herbes",
     "id": "r12",
-    "photo": "photos/r12.webp",
-    "date": "2026-11-25"
+    "photo": "photos/r12.webp"
   },
   {
     "chap": 6,
@@ -870,8 +858,7 @@
       "Parsème de citron confit, d'herbes et de cacahuètes, avec un filet d'huile d'olive."
     ],
     "sub": "citron confit, sauce yaourt-fêta, herbes",
-    "id": "r13",
-    "date": "2026-11-25"
+    "id": "r13"
   },
   {
     "chap": 4,
@@ -942,8 +929,7 @@
       "Sers le curry sur le riz avec les légumes, la cébette ciselée et la coriandre."
     ],
     "sub": "citron vert, lait de coco, gingembre, chili",
-    "id": "r15",
-    "date": "2026-11-25"
+    "id": "r15"
   },
   {
     "chap": 4,
@@ -1022,8 +1008,7 @@
       "Dépose les boulettes et la sauce dans l'assiette, puis la salade à côté. Finis avec des herbes et un filet d'huile d'olive."
     ],
     "sub": "salade d'orzo, courgettes, fêta et citron confit",
-    "id": "r16",
-    "date": "2026-11-25"
+    "id": "r16"
   },
   {
     "chap": 7,
@@ -1061,37 +1046,34 @@
     ],
     "sub": "",
     "id": "r17",
-    "photo": "photos/r17.webp",
-    "date": "2026-11-25"
+    "photo": "photos/r17.webp"
   },
   {
     "chap": 3,
     "groups": [
       {
+        "t": "Pancakes",
         "i": [
-          "3 courgettes (environ 600 g), râpées",
-          "1 c.à.c de sel",
+          "3 courgettes, râpées et bien essorées dans un torchon",
           "150 g de fêta émiettée",
-          "4 oignons nouveaux, émincés",
+          "4 oignons nouveaux émincés (tiges incluses)",
           "2 œufs",
-          "60 g de maïzena",
+          "60 g de farine ou de maïzena",
           "le zeste de 1 citron",
-          "2 c.à.s de menthe fraîche ciselée",
-          "1 pincée de piment d'Espelette",
-          "poivre",
-          "huile d'olive pour la cuisson"
-        ],
-        "t": "Pancakes"
+          "menthe fraîche",
+          "piment d'Espelette",
+          "huile d'olive",
+          "sel, poivre"
+        ]
       },
       {
+        "t": "Sauce yaourt",
         "i": [
           "200 g de yaourt grec",
           "le jus de 1 citron",
           "2 c.à.s d'huile d'olive",
-          "1 c.à.s de menthe ciselée",
-          "sel"
-        ],
-        "t": "Sauce"
+          "menthe fraîche ciselée"
+        ]
       }
     ],
     "meta": [
@@ -1108,27 +1090,27 @@
         "15 min"
       ]
     ],
-    "name": "Pancakes de courgettes & féta",
+    "name": "Pancakes salés aux courgettes",
     "note": "",
     "order": 180,
-    "saison": "Printemps",
+    "saison": "Été",
     "steps": [
       "## Les courgettes",
-      "Râpe les courgettes, mélange-les avec le sel et laisse-les dégorger 10 min.",
-      "Essore-les très bien dans un torchon propre : c'est la clé pour que les pancakes soient croustillants.",
-      "## La pâte",
-      "Mélange les courgettes avec la fêta, les oignons nouveaux, le zeste de citron, la menthe et le piment.",
-      "Ajoute les œufs et la maïzena, poivre, et mélange jusqu'à obtenir une pâte épaisse.",
+      "Râpe les courgettes et essore-les dans un torchon : c'est l'étape clé pour que les pancakes se tiennent bien, il ne faut pas que les courgettes retiennent trop d'eau.",
       "## La sauce",
-      "Mélange le yaourt avec le jus de citron, l'huile d'olive, la menthe et une pincée de sel.",
+      "Mélange tous les ingrédients de la sauce yaourt. Assaisonne et réserve au frais.",
+      "## La pâte",
+      "Dans un grand bol, mélange les courgettes essorées, la fêta, les oignons nouveaux, les œufs, la farine ou la maïzena, le zeste de citron et la menthe ciselée. Assaisonne avec le piment d'Espelette, le sel et le poivre, et mélange bien.",
       "## La cuisson",
-      "Fais chauffer un filet d'huile d'olive dans une poêle à feu moyen.",
-      "Dépose des petits tas de pâte, aplatis-les légèrement et cuis 3 à 4 min de chaque côté, jusqu'à ce qu'ils soient bien dorés.",
-      "Pose-les sur du papier absorbant, puis sers-les chauds avec la sauce au yaourt."
+      "Chauffe un filet d'huile d'olive dans une poêle à feu moyen. Dépose des petits tas de pâte et aplatis-les légèrement.",
+      "Cuis 3 à 4 min par face, jusqu'à ce qu'ils soient bien dorés.",
+      "Sers chaud avec la sauce yaourt."
     ],
     "sub": "sauce au yaourt",
     "id": "r18",
-    "date": "2026-11-25"
+    "date": "2026-05-30",
+    "photo": "photos/r18.webp",
+    "mot": "J'adore cuisiner ces pancakes pour un brunch ou un déjeuner léger d'été ! Je recommande vraiment la menthe qui apporte une petite surprise et qui va hyper bien avec les courgettes, la fêta et la sauce. Et en plus, c'est super facile à faire."
   },
   {
     "chap": 2,
@@ -1171,8 +1153,7 @@
     ],
     "sub": "pour toutes les tartes sucrées ou pour des petits sablés",
     "id": "r19",
-    "photo": "photos/r19.webp",
-    "date": "2026-11-25"
+    "photo": "photos/r19.webp"
   },
   {
     "chap": 7,
@@ -1243,8 +1224,7 @@
     "sub": "praliné croustillant",
     "id": "r20",
     "photo": "photos/r20.webp",
-    "une": true,
-    "date": "2026-11-25"
+    "une": true
   },
   {
     "chap": 5,
@@ -1301,8 +1281,7 @@
       "Dresse le poisson et nappe-le généreusement de sauce."
     ],
     "sub": "",
-    "id": "r21",
-    "date": "2026-11-25"
+    "id": "r21"
   },
   {
     "chap": 3,
@@ -1360,8 +1339,7 @@
       "Termine par la coriandre juste avant de servir."
     ],
     "sub": "",
-    "id": "r22",
-    "date": "2026-11-25"
+    "id": "r22"
   },
   {
     "chap": 7,
@@ -1415,8 +1393,7 @@
       "Verse le mélange chocolat fondu + huile + pralin et laisse figer avant de manger."
     ],
     "sub": "glaçage chocolat noir et pralin",
-    "id": "r23",
-    "date": "2026-11-25"
+    "id": "r23"
   },
   {
     "chap": 5,
@@ -1486,8 +1463,7 @@
     ],
     "sub": "sauce orange et citron vert",
     "id": "r24",
-    "photo": "photos/r24.webp",
-    "date": "2026-11-25"
+    "photo": "photos/r24.webp"
   },
   {
     "chap": 6,
@@ -1566,8 +1542,7 @@
       "Termine avec un filet d'huile d'olive, le zéste de citron et le zaatar ou le piment d'Espelette."
     ],
     "sub": "sauce verte à la coriandre, fêta et croûtons",
-    "id": "r25",
-    "date": "2026-11-25"
+    "id": "r25"
   },
   {
     "chap": 7,
@@ -1636,8 +1611,7 @@
       "Termine avec les figues rôties et des figues fraîches coupées. Ajoute un dernier filet de miel."
     ],
     "sub": "coulis figue-framboise, ganache montée vanille",
-    "id": "r26",
-    "date": "2026-11-25"
+    "id": "r26"
   },
   {
     "chap": 4,
@@ -1715,8 +1689,7 @@
     ],
     "sub": "",
     "id": "r27",
-    "photo": "photos/r27.webp",
-    "date": "2026-11-25"
+    "photo": "photos/r27.webp"
   },
   {
     "chap": 3,
@@ -1776,8 +1749,7 @@
       "Mets au frais 30 min et sers bien froid."
     ],
     "sub": "citron confit, menthe et basilic",
-    "id": "r28",
-    "date": "2026-11-25"
+    "id": "r28"
   },
   {
     "chap": 6,
@@ -1802,7 +1774,7 @@
           "sel, poivre",
           "un peu d'eau si ton mixeur rame"
         ],
-        "t": "Pesto rapide sans ail"
+        "t": "Pesto rapide"
       },
       {
         "i": [
@@ -1815,6 +1787,7 @@
       {
         "i": [
           "80 g de roquette",
+          "huile d'olive et un peu de citron",
           "2 burratas",
           "2 c.à.s de pignons grillés",
           "un filet d'huile d'olive",
@@ -1838,9 +1811,9 @@
       ]
     ],
     "name": "Courgettes rôties au miel & au parmesan",
-    "note": "Trop facile et trop bon.",
+    "note": "Pesto sans ail parce que j'étais avec Popi et qu'elle n'aime pas, mais tu peux bien sûr rajouter une gousse d'ail.",
     "order": 290,
-    "saison": "Été",
+    "saison": "Printemps",
     "steps": [
       "## Les courgettes",
       "Préchauffe le four à 200 °C.",
@@ -1855,58 +1828,59 @@
       "Verse-le sur l'oignon rouge émincé et laisse reposer 10 min.",
       "## Le dressage",
       "Fais griller les pignons à sec dans une poêle, quelques minutes.",
-      "Étale la roquette dans un plat ou dans les assiettes.",
+      "Assaisonne la roquette avec de l'huile d'olive et du citron, et étale-la dans un plat ou dans les assiettes.",
       "Dépose les courgettes tièdes, puis la burrata déchirée.",
       "Ajoute le pesto, les pickles égouttés et les pignons grillés.",
-      "Termine avec un filet d'huile d'olive et du piment d'Espelette."
+      "Termine avec un filet d'huile d'olive et bien sûr du piment d'Espelette !"
     ],
-    "sub": "pesto maison, burrata et roquette",
+    "sub": "pesto maison, burrata & roquette",
     "id": "r29",
     "photo": "photos/r29.webp",
-    "date": "2026-11-25"
+    "date": "2026-05-14",
+    "mot": "Assiette simple et efficace pour un déj de printemps ! Des petites courgettes du marché :))"
   },
   {
     "chap": 6,
     "groups": [
       {
+        "t": "Base yaourt",
         "i": [
           "yaourt grec ou brebis",
           "1 c.à.s de jus de citron",
           "zeste de citron",
           "sel",
           "1 filet d'huile d'olive"
-        ],
-        "t": "Base yaourt"
+        ]
       },
       {
+        "t": "Asperges",
         "i": [
           "1 botte d'asperges vertes",
           "huile d'olive",
           "sel",
           "quelques épices"
-        ],
-        "t": "Asperges"
+        ]
       },
       {
+        "t": "Sauce",
         "i": [
           "1 c.à.s de tahini",
           "1 à 2 c.à.s d'eau tiède",
           "1 c.à.c de pâte de citron confit",
           "1 c.à.c de jus de citron",
-          "poivre"
-        ],
-        "t": "Sauce"
+          "cumin",
+          "piment d'Espelette"
+        ]
       },
       {
+        "t": "Toppings",
         "i": [
           "amandes torréfiées concassées (ou pignons)",
           "radis finement tranchés (optionnel)",
           "persil et aneth frais",
           "zeste de citron",
-          "sumac",
-          "huile d'olive"
-        ],
-        "t": "Toppings"
+          "fleur de sel"
+        ]
       }
     ],
     "meta": [
@@ -1920,32 +1894,30 @@
       ],
       [
         "Cuisson",
-        "12 min à 200 °C"
+        "15–20 min à 200 °C"
       ]
     ],
     "name": "Asperges rôties",
-    "note": "Il y a beaucoup de toppings, mais ce sont eux qui font tout.",
+    "note": "Il y a beaucoup de toppings, mais c'est pour le goût et le croustillant.",
     "order": 300,
     "saison": "Printemps",
     "steps": [
       "## Le yaourt",
-      "Mélange le yaourt avec le jus et le zeste de citron, une pincée de sel et un filet d'huile d'olive.",
+      "Mélange le yaourt avec le jus et le zeste de citron, une pincée de sel et l'aneth hachée grossièrement.",
       "## Les asperges",
-      "Préchauffe le four à 200 °C.",
       "Coupe la base des asperges et mélange-les avec un peu d'huile d'olive, quelques épices et du sel.",
-      "Fais-les rôtir 10–12 min, puis finis 1–2 min sous le grill pour les colorer.",
-      "## La sauce tahini",
-      "Mélange le tahini, l'eau tiède et le jus de citron pour obtenir une sauce assez liquide.",
-      "Ajoute le citron confit finement haché et un peu de poivre.",
+      "Fais-les rôtir au four à 200 °C environ 15–20 min, jusqu'à ce qu'un couteau y entre facilement, puis finis 1–2 min sous le grill pour les colorer.",
+      "## La sauce",
+      "Mélange le tahini, l'eau tiède, la pâte de citron confit, le jus de citron, le cumin et le piment d'Espelette pour obtenir une sauce assez liquide.",
       "## Le dressage",
-      "Étale le yaourt dans une assiette et dépose les asperges chaudes dessus.",
-      "Arrose de sauce tahini.",
-      "Termine avec les radis en lamelles, les herbes, les amandes torréfiées ciselées, un peu de zeste de citron, une pincée de sumac et un filet d'huile d'olive."
+      "Étale le yaourt dans une assiette et dépose les asperges chaudes dessus. Arrose de sauce au citron confit.",
+      "Termine avec les radis en lamelles, les herbes, les amandes torréfiées ciselées, un peu de zeste de citron et une pincée de fleur de sel si besoin.",
+      "Sers avec un œuf mollet, des féculents comme du couscous perlé, ou du poulet mariné et grillé."
     ],
-    "sub": "yaourt citronné, tahini & citron confit, herbes et amandes",
+    "sub": "sauce citron confit & tahini, yaourt citronné, herbes & amandes",
     "id": "r30",
     "photo": "photos/r30.webp",
-    "date": "2026-11-25"
+    "date": "2026-05-14"
   },
   {
     "chap": 4,
@@ -2030,8 +2002,7 @@
       "Garnis généreusement avec le poulet, les pois chiches, l'oignon rouge, la coriandre et la sauce au yaourt."
     ],
     "sub": "pois chiches croustillants, sauce au yaourt",
-    "id": "r31",
-    "date": "2026-11-25"
+    "id": "r31"
   },
   {
     "chap": 6,
@@ -2081,8 +2052,7 @@
       "Dresse avec le reste de la burrata déchirée, un filet d'huile d'olive et du parmesan !"
     ],
     "sub": "",
-    "id": "r32",
-    "date": "2026-11-25"
+    "id": "r32"
   },
   {
     "chap": 5,
@@ -2150,8 +2120,7 @@
       "Sers le riz, le poisson et la soupe de curry, puis parsème de coriandre, de cébette et de cacahuètes si tu veux."
     ],
     "sub": "gingembre, citron vert, riz, coriandre",
-    "id": "r33",
-    "date": "2026-11-25"
+    "id": "r33"
   },
   {
     "id": "r34",
@@ -2253,8 +2222,7 @@
       "Parsème généreusement d'herbes.",
       "Termine avec un filet d'huile d'olive et du piment d'Espelette."
     ],
-    "note": "Il est encore meilleur le lendemain : prépare-le la veille et réchauffe-le doucement. Il se congèle très bien, sans le riz ni les herbes.",
-    "date": "2026-11-25"
+    "note": "Il est encore meilleur le lendemain : prépare-le la veille et réchauffe-le doucement. Il se congèle très bien, sans le riz ni les herbes."
   },
   {
     "chap": 7,
@@ -2313,7 +2281,143 @@
       "Parsème chaque cookie d'une pincée de fleur de sel. Laisse 2 minutes sur la plaque, puis fais-les glisser sur une grille pour refroidir."
     ],
     "sub": "",
-    "id": "r47",
-    "date": "2026-12-04"
+    "id": "r47"
+  },
+  {
+    "chap": 3,
+    "groups": [
+      {
+        "t": "Fleurs",
+        "i": [
+          "10-12 fleurs de courgette",
+          "125 g de mozzarella (ou fior di latte) bien égouttée, en bâtonnets",
+          "zeste de citron",
+          "poivre"
+        ]
+      },
+      {
+        "t": "Pâte",
+        "i": [
+          "100 g de farine",
+          "1 c.à.s de maïzena",
+          "150 ml d'eau glacée (ou de bière blonde glacée)",
+          "sel"
+        ]
+      },
+      {
+        "t": "Cuisson et service",
+        "i": [
+          "huile de friture",
+          "sel",
+          "½ citron ou une sauce yaourt-citron"
+        ]
+      }
+    ],
+    "meta": [
+      [
+        "Portions",
+        "10-12 fleurs"
+      ],
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Cuisson",
+        "10 min à 180 °C"
+      ]
+    ],
+    "name": "Fleurs de courgettes à la mozzarella",
+    "note": "Eau glacée + huile bien chaude = pâte fine et croustillante, jamais grasse. La mozza doit être bien égouttée (presse-la 10 min dans un torchon), sinon elle va ramollir et fuir à la cuisson.",
+    "order": 290,
+    "saison": "Été",
+    "steps": [
+      "Ouvre chaque fleur et retire le pistil. Glisse un bâtonnet de mozza dedans, un peu de zeste de citron et du poivre. Referme en torsadant les pétales.",
+      "Mélange la farine, la maïzena et le sel. Verse l'eau glacée d'un coup et mélange à peine : la pâte doit rester liquide et froide.",
+      "Chauffe l'huile à 180 °C. Trempe chaque fleur dans la pâte, laisse l'excédent s'égoutter, puis plonge-la dans l'huile.",
+      "Fais frire 2 à 3 min en retournant, jusqu'à ce qu'elles soient dorées clair. Égoutte sur du papier absorbant et sale tout de suite.",
+      "Sers avec un demi-citron ou une sauce yaourt-citron."
+    ],
+    "sub": "",
+    "id": "r51",
+    "date": "2026-08-01",
+    "mot": "C'est la saison où le potager de mon papa est le plus rempli et j'ai plein de courgettes en ce moment !! Je ne pense pas trop à faire quelque chose avec les fleurs, car il faut les cueillir à temps avant même que les courgettes n'aient totalement grossi. Il n'y en a jamais des quantités énormes dans mon jardin, mais c'est toujours sympa pour grignoter en apéro ou avec d'autres petites assiettes.\n\nJ'ai mis un peu trop de liquide quand je l'ai fait, mais si vous suivez bien les proportions de cette recette, vous aurez de beaux beignets croustillants !"
+  },
+  {
+    "chap": 7,
+    "id": "r52",
+    "name": "Choux craquelin à la chantilly",
+    "sub": "",
+    "saison": "Toutes",
+    "order": 265,
+    "date": "2026-05-18",
+    "photo": "photos/r52.webp",
+    "mot": "C'est vraiment un de mes desserts préférés et je vous promets que ce n'est pas du tout aussi compliqué que ça en a l'air ! Je les sers bien évidemment avec une généreuse sauce au chocolat comme des profiteroles. Vous pouvez d'ailleurs faire des variantes : les garnir de glace vanille si vous préférez à la chantilly, rajouter un praliné à l'intérieur, faire un craquelin chocolat…\n\nIl y a quelques petites étapes qui demandent un peu de patience et de précision, mais les choux ça devient facile une fois qu'on a la main :)",
+    "meta": [
+      [
+        "Portions",
+        "10 gros choux"
+      ],
+      [
+        "Préparation",
+        "45 min"
+      ],
+      [
+        "Congélateur",
+        "30 min (bol et fouets)"
+      ],
+      [
+        "Cuisson",
+        "30–40 min à 180 °C"
+      ]
+    ],
+    "groups": [
+      {
+        "t": "Le craquelin",
+        "i": [
+          "40 g de farine",
+          "40 g de cassonade",
+          "32 g de beurre doux pommade",
+          "1 g de fleur de sel"
+        ]
+      },
+      {
+        "t": "La pâte à choux",
+        "i": [
+          "125 g d'eau",
+          "80 g de farine T45",
+          "60 g de beurre doux",
+          "125 g d'œufs (environ 2,5 œufs)",
+          "2 g de sucre",
+          "2 g de sel"
+        ]
+      },
+      {
+        "t": "La chantilly vanille",
+        "i": [
+          "300 g de crème liquide 30–35 % (important qu'elle ait bien cette dose de MG)",
+          "30 g de sucre",
+          "1 gousse de vanille"
+        ]
+      }
+    ],
+    "steps": [
+      "## Le craquelin, à faire en premier",
+      "Mélange la cassonade, la farine et la fleur de sel. Ajoute le beurre pommade et travaille à la main jusqu'à obtenir une pâte homogène.",
+      "Étale très finement entre deux feuilles de papier cuisson, découpe des cercles de 5 cm et réserve au frais.",
+      "## La pâte à choux",
+      "Dans un bol, bats les œufs et réserve.",
+      "Dans une casserole, porte l'eau et le beurre à ébullition. Hors du feu, ajoute en une seule fois la farine, le sel et le sucre. Mélange vigoureusement : tu dois obtenir une pâte qui se détache des parois.",
+      "Remets sur feu moyen-fort et dessèche la pâte 2–3 min en remuant sans arrêt. Elle est prête quand elle se coupe nettement en deux. C'est cette étape qui garantit des choux qui gonflent bien !",
+      "Verse la pâte dans un saladier et mélange à la maryse 1–2 min pour la tiédir. Ajoute les œufs battus en 3 fois, en mélangeant bien entre chaque ajout. Tu cherches un ruban : la pâte doit être lisse et tomber de la spatule sans être liquide.",
+      "Préchauffe le four à 180 °C chaleur tournante.",
+      "Poche tes choux. Dépose un disque de craquelin sur chaque chou en appuyant très légèrement.",
+      "Enfourne 30 à 40 min. N'ouvre surtout pas le four pendant toute la cuisson. Laisse refroidir complètement sur une grille.",
+      "## La chantilly, à faire au tout dernier moment",
+      "Place le récipient et les fouets au congélateur 30 min avant. La crème doit être bien froide elle aussi.",
+      "Verse la crème froide dans le récipient froid, ajoute le sucre et les grains de la gousse de vanille. Monte en chantilly jusqu'à ce qu'elle tienne bien dans les crochets du fouet.",
+      "Poche immédiatement."
+    ],
+    "note": "Le beurre pommade pour le craquelin doit être sorti suffisamment à l'avance pour avoir la bonne texture. Les œufs en 3 fois : ils doivent bien être incorporés au fur et à mesure. Ne jamais ouvrir le four pendant la cuisson des choux : c'est la vapeur qui les fait gonfler. La chantilly se fait en dernier et tout doit être froid, le bol et la crème : ça sera inratable."
   }
 ]

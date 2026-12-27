@@ -122,7 +122,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .post h3{margin:0;font-weight:800;font-size:clamp(22px,2.4vw,30px);line-height:1.08;letter-spacing:-.03em}
 .post:hover h3{color:var(--rasp)}
 .post .ps{margin:6px 0 0;color:var(--soft);font-size:17px;line-height:1.35}
-.post .pm{margin:10px 0 0;font-size:16px;line-height:1.45;color:var(--ink);max-width:60ch}
+.post .pm{margin:10px 0 0;font-size:16px;line-height:1.45;color:var(--ink);max-width:60ch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .post .pi{margin:8px 0 0;font-size:14px;color:var(--mut)}
 .post .pp{width:120px}
 .morep{margin:26px 0 0}
