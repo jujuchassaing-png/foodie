@@ -2477,5 +2477,133 @@
       "À la sortie du four, ajoute un filet de miel."
     ],
     "note": "Presse bien les épinards après cuisson : moins d'eau, c'est une filo croustillante."
+  },
+  {
+    "chap": 2,
+    "id": "r54",
+    "name": "Pâte à raviolis maison",
+    "sub": "pour wontons et dumplings",
+    "saison": "Toutes",
+    "order": 195,
+    "meta": [
+      [
+        "Portions",
+        "30 feuilles"
+      ],
+      [
+        "Préparation",
+        "15 min"
+      ],
+      [
+        "Repos de la pâte",
+        "30 min"
+      ],
+      [
+        "Étalage",
+        "20 min"
+      ]
+    ],
+    "groups": [
+      {
+        "t": "Pâte",
+        "i": [
+          "200 g de farine T55",
+          "1 œuf",
+          "50 ml d'eau (environ)",
+          "1 pincée de sel",
+          "fécule de maïs, pour fariner"
+        ]
+      }
+    ],
+    "steps": [
+      "## La pâte",
+      "Mélange la farine et le sel. Ajoute l'œuf, puis l'eau petit à petit, jusqu'à ce que la pâte se rassemble en boule.",
+      "Pétris 5 à 8 min, jusqu'à obtenir une pâte lisse et assez ferme. Si elle colle, ajoute un peu de farine ; si elle s'effrite, un peu d'eau.",
+      "Emballe-la dans du film et laisse-la reposer 30 min à température ambiante.",
+      "## L'étalage",
+      "Coupe la pâte en deux. Étale chaque morceau très finement au rouleau ou à la machine à pâtes, jusqu'à presque voir à travers (environ 1 mm).",
+      "Découpe des carrés de 8 à 9 cm.",
+      "Saupoudre chaque carré de fécule de maïs, empile-les et couvre d'un torchon humide le temps de les garnir.",
+      "## Pour quoi faire",
+      "Garnis-les tout de suite pour des [wontons au porc](#recette-r55)."
+    ],
+    "note": "La fécule de maïs empêche les feuilles de coller entre elles. Elles se congèlent bien, farinées et empilées dans un sac."
+  },
+  {
+    "chap": 4,
+    "id": "r55",
+    "name": "Wontons au porc",
+    "sub": "bouillon express au gingembre",
+    "saison": "Toutes",
+    "order": 275,
+    "meta": [
+      [
+        "Portions",
+        "4 personnes (environ 30 wontons)"
+      ],
+      [
+        "Préparation",
+        "40 min"
+      ],
+      [
+        "Bouillon",
+        "30 min de mijotage"
+      ],
+      [
+        "Cuisson",
+        "3 à 5 min"
+      ]
+    ],
+    "groups": [
+      {
+        "t": "Bouillon express",
+        "i": [
+          "1 cube de bouillon de volaille ou de légumes",
+          "1 l d'eau",
+          "3 cm de gingembre coupé grossièrement",
+          "les épluchures des oignons",
+          "les tiges de coriandre",
+          "1 trait de sauce soja"
+        ]
+      },
+      {
+        "t": "Farce",
+        "i": [
+          "300 g de porc haché",
+          "3 cm de gingembre haché",
+          "2 gousses d'ail hachées",
+          "½ oignon ciselé",
+          "1 cébette émincée (facultatif)",
+          "2 c.à.s de sauce soja",
+          "1 c.à.s d'huile de sésame"
+        ]
+      },
+      {
+        "t": "Pliage et service",
+        "i": [
+          "30 feuilles de raviolis, maison ou du commerce",
+          "1 petit bol d'eau",
+          "cébette émincée",
+          "huile pimentée (facultatif)",
+          "feuilles de coriandre"
+        ]
+      }
+    ],
+    "steps": [
+      "## Le bouillon",
+      "Mets l'eau, le cube, le gingembre, les épluchures d'oignon et les tiges de coriandre dans une casserole.",
+      "Laisse mijoter à feu doux le temps de préparer les wontons. Filtre et ajoute un trait de sauce soja à la fin.",
+      "## La farce",
+      "Mélange le porc, le gingembre, l'ail, l'oignon, la cébette, la sauce soja et l'huile de sésame.",
+      "## Le pliage",
+      "Prépare les feuilles : la [pâte à raviolis maison](#recette-r54) ou des feuilles du commerce.",
+      "Humidifie les bords d'une feuille avec un peu d'eau.",
+      "Forme un U avec ton index et ton pouce, pose la feuille au centre, ajoute une petite cuillère de farce et replie en faisant se chevaucher les deux côtés.",
+      "Appuie pour bien souder chaque bord.",
+      "## La cuisson",
+      "Plonge les wontons 3 à 5 min dans une grande casserole d'eau bouillante. Ils remontent à la surface quand ils sont cuits.",
+      "Égoutte-les et sers-les dans des bols de bouillon chaud, avec de la cébette, de la coriandre et un peu d'huile pimentée."
+    ],
+    "note": "Garde les épluchures d'oignon et les tiges de coriandre de la farce : ce sont elles qui parfument le bouillon."
   }
 ]
