@@ -2579,12 +2579,17 @@
         ]
       },
       {
-        "t": "Pliage et service",
+        "t": "Pliage",
         "i": [
           "30 feuilles de raviolis, maison ou du commerce",
-          "1 petit bol d'eau",
+          "1 petit bol d'eau"
+        ]
+      },
+      {
+        "t": "Toppings",
+        "i": [
+          "huile pimentée",
           "cébette émincée",
-          "huile pimentée (facultatif)",
           "feuilles de coriandre"
         ]
       }
@@ -2602,7 +2607,9 @@
       "Appuie pour bien souder chaque bord.",
       "## La cuisson",
       "Plonge les wontons 3 à 5 min dans une grande casserole d'eau bouillante. Ils remontent à la surface quand ils sont cuits.",
-      "Égoutte-les et sers-les dans des bols de bouillon chaud, avec de la cébette, de la coriandre et un peu d'huile pimentée."
+      "Égoutte-les et sers-les dans des bols de bouillon chaud.",
+      "## Les toppings",
+      "Termine avec une bonne cuillère d'huile pimentée, de la cébette et de la coriandre."
     ],
     "note": "Garde les épluchures d'oignon et les tiges de coriandre de la farce : ce sont elles qui parfument le bouillon."
   }
