@@ -2419,5 +2419,63 @@
       "Poche immédiatement."
     ],
     "note": "Le beurre pommade pour le craquelin doit être sorti suffisamment à l'avance pour avoir la bonne texture. Les œufs en 3 fois : ils doivent bien être incorporés au fur et à mesure. Ne jamais ouvrir le four pendant la cuisson des choux : c'est la vapeur qui les fait gonfler. La chantilly se fait en dernier et tout doit être froid, le bol et la crème : ça sera inratable."
+  },
+  {
+    "chap": 6,
+    "id": "r53",
+    "name": "Spanakopita",
+    "sub": "épinards, fêta & herbes en pâte filo",
+    "saison": "Été",
+    "order": 345,
+    "meta": [
+      [
+        "Portions",
+        "6 personnes"
+      ],
+      [
+        "Préparation",
+        "20 min"
+      ],
+      [
+        "Cuisson",
+        "7 min à la poêle + 15–20 min à 180 °C"
+      ]
+    ],
+    "groups": [
+      {
+        "t": "Farce",
+        "i": [
+          "700 g d'épinards",
+          "1 oignon",
+          "1 bouquet d'herbes (persil, aneth, coriandre, menthe)",
+          "1 fêta (200 g)",
+          "1 œuf"
+        ]
+      },
+      {
+        "t": "Montage",
+        "i": [
+          "10 feuilles de pâte filo",
+          "huile d'olive",
+          "1 c.à.s de sésame",
+          "miel"
+        ]
+      }
+    ],
+    "steps": [
+      "## La farce",
+      "Cisèle l'oignon. Lave bien les épinards et coupe-les grossièrement.",
+      "Fais-les cuire 6 à 7 min à la poêle avec l'oignon et un filet d'huile d'olive, jusqu'à ce que les épinards aient bien réduit. Laisse tiédir et presse pour enlever l'eau.",
+      "Ajoute l'œuf et un maximum d'herbes ciselées. Émiette la fêta avec les mains et mélange.",
+      "## Le montage",
+      "Préchauffe le four à 180 °C chaleur tournante.",
+      "Huile légèrement une feuille de filo, garnis-la d'un boudin de farce sur la longueur et roule-la. Recommence avec les autres feuilles.",
+      "Dispose les rouleaux en spirale dans un plat à tarte huilé.",
+      "Badigeonne d'un joli filet d'huile d'olive et parsème de sésame.",
+      "## La cuisson",
+      "Enfourne 15 à 20 min, jusqu'à ce que la filo soit bien dorée.",
+      "À la sortie du four, ajoute un filet de miel."
+    ],
+    "note": "Presse bien les épinards après cuisson : moins d'eau, c'est une filo croustillante."
   }
 ]
